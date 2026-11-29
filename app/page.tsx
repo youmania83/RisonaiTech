@@ -178,20 +178,32 @@ export default function HomePage() {
 
       <HomeAiAuditBanner />
 
-      <RoiCalculator />
+      <div className="cv-auto">
+        <RoiCalculator />
+      </div>
 
-      <HumanVsAi />
+      <div className="cv-auto">
+        <HumanVsAi />
+      </div>
 
-      <Services />
+      <div className="cv-auto">
+        <Services />
+      </div>
 
-      <ManagedAiServices />
+      <div className="cv-auto">
+        <ManagedAiServices />
+      </div>
 
-      <Pricing />
+      <div className="cv-auto">
+        <Pricing />
+      </div>
 
-      <CaseStudies />
+      <div className="cv-auto">
+        <CaseStudies />
+      </div>
 
       {/* AI search coverage - SEO links */}
-      <section className="py-20" style={{ backgroundColor: "var(--bg-secondary)" }}>
+      <section className="py-20 cv-auto" style={{ backgroundColor: "var(--bg-secondary)" }}>
         <div className="container-site">
           <div className="mx-auto max-w-5xl">
             <div className="max-w-3xl">
@@ -236,20 +248,32 @@ export default function HomePage() {
         </div>
       </section>
 
-      <VerificationSignals />
+      <div className="cv-auto">
+        <VerificationSignals />
+      </div>
 
-      <LeadershipAuthority />
+      <div className="cv-auto">
+        <LeadershipAuthority />
+      </div>
 
-      <TrustFramework />
+      <div className="cv-auto">
+        <TrustFramework />
+      </div>
 
-      <Testimonials />
+      <div className="cv-auto">
+        <Testimonials />
+      </div>
 
-      <Products />
+      <div className="cv-auto">
+        <Products />
+      </div>
 
-      <LeadMagnet />
+      <div className="cv-auto">
+        <LeadMagnet />
+      </div>
 
       {/* FAQ Section */}
-      <section className="py-20" style={{ backgroundColor: "var(--bg-secondary)" }}>
+      <section className="py-20 cv-auto" style={{ backgroundColor: "var(--bg-secondary)" }}>
         <div className="container-site">
           <div className="mx-auto max-w-3xl">
             <h2
@@ -273,7 +297,7 @@ export default function HomePage() {
       </section>
 
       {/* Trust signals */}
-      <section className="py-16" style={{ backgroundColor: "var(--bg)" }}>
+      <section className="py-16 cv-auto" style={{ backgroundColor: "var(--bg)" }}>
         <div className="container-site">
           <div className="mx-auto max-w-3xl">
             <h2

@@ -43,6 +43,7 @@ export default function StickyWhatsApp() {
           {/* Close button */}
           <button 
             onClick={() => setShowTooltip(false)}
+            aria-label="Close tooltip"
             className="absolute top-2.5 right-2.5 text-slate-400 hover:text-slate-200 p-0.5 rounded-full hover:bg-white/5 transition-colors"
           >
             <X size={12} />
@@ -80,6 +81,7 @@ export default function StickyWhatsApp() {
         href={whatsappUrl}
         target="_blank"
         rel="noopener noreferrer"
+        aria-label="Get AI Audit on WhatsApp"
         className="group flex items-center gap-2.5 rounded-full p-3.5 sm:px-5 sm:py-3.5 bg-[#25D366] text-white shadow-[0_8px_30px_rgba(37,211,102,0.3)] hover:shadow-[0_8px_40px_rgba(37,211,102,0.5)] transition-all duration-300 hover:scale-105"
       >
         <MessageCircle size={20} className="fill-white" />

@@ -143,6 +143,7 @@ export default function Pricing() {
                     href={getWhatsappLink(pkg.whatsappRef)}
                     target="_blank"
                     rel="noopener noreferrer"
+                    aria-label={`${pkg.ctaText} for ${pkg.name} on WhatsApp`}
                     className={`btn-primary w-full justify-center text-xs font-semibold py-3 ${
                       pkg.recommended
                         ? "bg-gradient-to-r from-indigo-500 to-fuchsia-500 hover:from-indigo-600 hover:to-fuchsia-600 border-none text-white"
@@ -165,6 +166,7 @@ export default function Pricing() {
                 href="https://wa.me/919050486448?text=Hi%20RisonAI%20Tech%2C%20I%20want%20to%20get%20a%20fixed%20quote%20for%20our%20automation%20project."
                 target="_blank"
                 rel="noopener noreferrer"
+                aria-label="Get Fixed Quote in 48 Hours via WhatsApp"
                 className="btn-primary"
               >
                 Get Fixed Quote in 48 Hours

@@ -82,10 +82,10 @@ export default function HumanVsAi() {
               }}
             >
               {/* Table Header */}
-              <div className="grid grid-cols-12 gap-4 px-6 py-4 bg-slate-50 border-b border-slate-200 text-xs font-bold uppercase tracking-wider text-slate-500">
+              <div className="grid grid-cols-12 gap-4 px-6 py-4 bg-slate-50 border-b border-slate-200 text-xs font-bold uppercase tracking-wider text-slate-700">
                 <div className="col-span-4 md:col-span-3">Comparison</div>
-                <div className="col-span-8 md:col-span-4 text-rose-600">Human Employee</div>
-                <div className="hidden md:block md:col-span-5 text-[#4F46E5]">AI Employee (System)</div>
+                <div className="col-span-8 md:col-span-4 text-rose-800">Human Employee</div>
+                <div className="hidden md:block md:col-span-5 text-[#3730A3]">AI Employee (System)</div>
               </div>
 
               {/* Table Rows */}
@@ -99,19 +99,19 @@ export default function HumanVsAi() {
 
                     {/* Human Column */}
                     <div className="col-span-8 md:col-span-4 space-y-1">
-                      <div className="flex items-start gap-2 text-rose-700">
-                        <X size={15} className="text-rose-500 shrink-0 mt-0.5" />
+                      <div className="flex items-start gap-2 text-rose-800">
+                        <X size={15} className="text-rose-600 shrink-0 mt-0.5" />
                         <span>{row.human}</span>
                       </div>
                     </div>
 
                     {/* AI Column (On mobile, stacks or shows helper label) */}
                     <div className="col-span-12 md:col-span-5 space-y-1 mt-3 md:mt-0 pt-3 md:pt-0 border-t border-dashed border-slate-100 md:border-t-0">
-                      <div className="md:hidden text-[9px] font-bold uppercase tracking-wider text-[#4F46E5] mb-1">
+                      <div className="md:hidden text-[9px] font-bold uppercase tracking-wider text-[#3730A3] mb-1">
                         AI Employee Solution:
                       </div>
                       <div className="flex items-start gap-2 text-slate-700">
-                        <Check size={15} className="text-emerald-600 shrink-0 mt-0.5" />
+                        <Check size={15} className="text-emerald-700 shrink-0 mt-0.5" />
                         <span>{row.ai}</span>
                       </div>
                     </div>
@@ -129,6 +129,7 @@ export default function HumanVsAi() {
                   href={`https://wa.me/919050486448?text=${whatsappMsg}`}
                   target="_blank"
                   rel="noopener noreferrer"
+                  aria-label="Hire Your First AI Employee via WhatsApp"
                   className="btn-primary"
                 >
                   <MessageCircle size={16} />

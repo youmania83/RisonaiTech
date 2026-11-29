@@ -92,6 +92,7 @@ export default function Services() {
                       href={`https://wa.me/919050486448?text=${waMsg}`}
                       target="_blank"
                       rel="noopener noreferrer"
+                      aria-label={`Discuss ${service.title} on WhatsApp`}
                       className="inline-flex items-center justify-center gap-1.5 rounded-lg border border-slate-200 bg-white px-4 py-2 w-full text-xs font-semibold text-slate-700 transition-all hover:bg-[#25D366]/5 hover:border-[#25D366]/20 hover:text-emerald-700 shadow-sm"
                     >
                       <MessageCircle size={13} className="text-[#25D366] fill-[#25D366]" />

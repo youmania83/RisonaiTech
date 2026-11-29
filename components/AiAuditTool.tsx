@@ -39,11 +39,11 @@ type AuditResult = {
 };
 
 const gradeColor: Record<AuditResult["grade"], string> = {
-  A: "#22c55e",
-  B: "#84cc16",
-  C: "#eab308",
-  D: "#f97316",
-  F: "#ef4444",
+  A: "#15803d",
+  B: "#3f6212",
+  C: "#a16207",
+  D: "#c2410c",
+  F: "#b91c1c",
 };
 
 const readinessLabel = (val: string) => val.charAt(0).toUpperCase() + val.slice(1);
@@ -262,8 +262,8 @@ Generated Timestamp: ${result.generatedAt}
               </div>
               
               <div>
-                <p className="text-xs uppercase tracking-wider text-slate-500">AI Visibility Score</p>
-                <p className="text-base font-bold text-[#84cc16] leading-none mt-1">Grade: B</p>
+                <p className="text-xs uppercase tracking-wider text-slate-600 font-semibold">AI Visibility Score</p>
+                <p className="text-base font-bold text-[#3f6212] leading-none mt-1">Grade: B</p>
               </div>
             </div>
           </div>

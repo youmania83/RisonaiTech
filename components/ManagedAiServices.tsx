@@ -361,6 +361,7 @@ export default function ManagedAiServices() {
                           href={getWhatsappLink(whatsappRef)}
                           target="_blank"
                           rel="noopener noreferrer"
+                          aria-label={`Discuss ${activePlan.name} Retainer on WhatsApp`}
                           className={`btn-primary w-full justify-center text-xs font-semibold py-3 ${
                             isRecommended
                               ? "bg-slate-900 text-white"

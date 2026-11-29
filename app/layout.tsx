@@ -825,14 +825,12 @@ export default function RootLayout({
             });
           `}
         </Script>
-        {/* Google Tag (gtag.js) loaded with optimal afterInteractive strategy and fetchpriority="low" */}
+        {/* Google Tag (gtag.js) loaded with lazyOnload strategy to prevent main-thread blocking */}
         <Script
           src={`https://www.googletagmanager.com/gtag/js?id=${process.env.NEXT_PUBLIC_GOOGLE_ADS_CONVERSION_ID || "AW-18229362372"}`}
-          strategy="afterInteractive"
-          // @ts-ignore
-          fetchpriority="low"
+          strategy="lazyOnload"
         />
-        <Script id="google-ads-init" strategy="afterInteractive">
+        <Script id="google-ads-init" strategy="lazyOnload">
           {`
             gtag('js', new Date());
             gtag('config', '${process.env.NEXT_PUBLIC_GOOGLE_ADS_CONVERSION_ID || "AW-18229362372"}', {

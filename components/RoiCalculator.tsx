@@ -78,7 +78,7 @@ export default function RoiCalculator() {
                     onChange={(e) => setLeadsMissed(parseInt(e.target.value))}
                     className="w-full h-1.5 rounded-lg bg-slate-200 appearance-none cursor-pointer accent-[#4F46E5]"
                   />
-                  <div className="flex justify-between text-[10px] text-slate-400 font-mono">
+                  <div className="flex justify-between text-[10px] text-slate-600 font-mono">
                     <span>1 lead</span>
                     <span>25 leads</span>
                     <span>50 leads</span>
@@ -91,7 +91,7 @@ export default function RoiCalculator() {
                     <label htmlFor="deal-value" className="text-sm font-semibold text-slate-700">
                       Average deal or booking value
                     </label>
-                    <span className="text-lg font-bold text-[#4F46E5]">{formatCurrency(dealValue)}</span>
+                    <span className="text-lg font-bold text-[#3730A3]">{formatCurrency(dealValue)}</span>
                   </div>
                   <input
                     id="deal-value"
@@ -103,7 +103,7 @@ export default function RoiCalculator() {
                     onChange={(e) => setDealValue(parseInt(e.target.value))}
                     className="w-full h-1.5 rounded-lg bg-slate-200 appearance-none cursor-pointer accent-[#4F46E5]"
                   />
-                  <div className="flex justify-between text-[10px] text-slate-400 font-mono">
+                  <div className="flex justify-between text-[10px] text-slate-600 font-mono">
                     <span>₹1,00,000</span>
                     <span>₹75,000</span>
                     <span>₹1,50,000</span>
@@ -111,8 +111,8 @@ export default function RoiCalculator() {
                 </div>
               </div>
 
-              <div className="mt-8 pt-6 border-t border-slate-100 text-xs text-slate-500 flex items-start gap-2">
-                <Sparkles size={14} className="text-[#4F46E5] shrink-0 mt-0.5" />
+              <div className="mt-8 pt-6 border-t border-slate-100 text-xs text-slate-600 flex items-start gap-2">
+                <Sparkles size={14} className="text-[#3730A3] shrink-0 mt-0.5" />
                 <span>Calculations assume a highly conservative 15% conversion rate on missed leads. In many service/healthcare businesses, qualified leads convert at 20-35%.</span>
               </div>
             </div>
@@ -127,15 +127,15 @@ export default function RoiCalculator() {
               }}
             >
               <div className="space-y-4 relative z-10">
-                <span className="text-[10px] font-bold uppercase tracking-[0.18em] text-[#4F46E5] bg-indigo-50 px-2.5 py-1 rounded-full border border-indigo-100 inline-block">
+                <span className="text-[10px] font-bold uppercase tracking-[0.18em] text-[#3730A3] bg-indigo-50 px-2.5 py-1 rounded-full border border-indigo-200 inline-block">
                   Estimated monthly loss
                 </span>
                 
                 <div>
-                  <p className="font-display text-4xl sm:text-5xl font-extrabold text-[#ef4444] tracking-tight">
+                  <p className="font-display text-4xl sm:text-5xl font-extrabold text-[#b91c1c] tracking-tight">
                     {formatCurrency(monthlyRevenueLoss)}
                   </p>
-                  <p className="text-xs text-slate-500 mt-1">Leakage due to slow manual workflows</p>
+                  <p className="text-xs text-slate-600 mt-1">Leakage due to slow manual workflows</p>
                 </div>
 
                 <div className="space-y-2 pt-4 border-t border-slate-100 text-xs text-slate-600">
@@ -145,11 +145,11 @@ export default function RoiCalculator() {
                   </div>
                   <div className="flex justify-between">
                     <span>Est. response speed lag:</span>
-                    <span className="text-orange-600 font-medium">45+ minutes</span>
+                    <span className="text-amber-800 font-semibold">45+ minutes</span>
                   </div>
                   <div className="flex justify-between">
                     <span>AI response speed:</span>
-                    <span className="text-emerald-600 font-medium">&lt; 10 seconds</span>
+                    <span className="text-emerald-800 font-semibold">&lt; 10 seconds</span>
                   </div>
                 </div>
               </div>
@@ -159,6 +159,7 @@ export default function RoiCalculator() {
                   href={`https://wa.me/919050486448?text=${whatsappMessage}`}
                   target="_blank"
                   rel="noopener noreferrer"
+                  aria-label="Calculate automation savings and discuss recovery on WhatsApp"
                   className="btn-primary w-full justify-center text-sm font-semibold"
                 >
                   <MessageCircle size={16} />

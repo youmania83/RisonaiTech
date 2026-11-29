@@ -37,27 +37,27 @@ export default function Footer() {
             <Link className="no-underline" href="/">
               <AnimatedLogo size={36} />
             </Link>
-            <p className="mt-5 max-w-xs text-sm leading-relaxed text-slate-500">
+            <p className="mt-5 max-w-xs text-sm leading-relaxed text-slate-600">
               {siteConfig.description}
             </p>
 
             <div className="mt-7 space-y-3">
-              <div className="flex items-start gap-2.5 text-sm text-slate-500">
-                <MapPin className="mt-0.5 flex-shrink-0 text-slate-400" size={13} />
+              <div className="flex items-start gap-2.5 text-sm text-slate-600">
+                <MapPin className="mt-0.5 flex-shrink-0 text-slate-500" size={13} />
                 <span>{siteConfig.address}</span>
               </div>
               <a
-                className="flex items-center gap-2.5 text-sm text-slate-500 transition-colors hover:text-slate-800"
+                className="flex items-center gap-2.5 text-sm text-slate-600 transition-colors hover:text-slate-900"
                 href={`mailto:${siteConfig.email}`}
               >
-                <Mail className="flex-shrink-0 text-slate-400" size={13} />
+                <Mail className="flex-shrink-0 text-slate-500" size={13} />
                 {siteConfig.email}
               </a>
               <a
-                className="flex items-center gap-2.5 text-sm text-slate-500 transition-colors hover:text-slate-800"
+                className="flex items-center gap-2.5 text-sm text-slate-600 transition-colors hover:text-slate-900"
                 href={`tel:${siteConfig.phone}`}
               >
-                <Phone className="flex-shrink-0 text-slate-400" size={13} />
+                <Phone className="flex-shrink-0 text-slate-500" size={13} />
                 {siteConfig.phone}
               </a>
             </div>
@@ -65,14 +65,14 @@ export default function Footer() {
 
           {/* Navigation */}
           <div>
-            <p className="mb-5 text-[10px] font-semibold uppercase tracking-[0.18em] text-slate-400">
+            <p className="mb-5 text-[10px] font-semibold uppercase tracking-[0.18em] text-slate-600">
               Navigation
             </p>
-            <ul className="space-y-3">
+            <ul className="space-y-2">
               {footerLinks.slice(0, FOOTER_NAV_COUNT).map((link) => (
                 <li key={link.href}>
                   <Link
-                    className="text-sm text-slate-500 transition-colors duration-150 hover:text-slate-800"
+                    className="inline-block py-1 text-sm text-slate-600 transition-colors duration-150 hover:text-slate-950"
                     href={link.href}
                   >
                     {link.label}
@@ -84,14 +84,14 @@ export default function Footer() {
 
           {/* Legal + socials */}
           <div>
-            <p className="mb-5 text-[10px] font-semibold uppercase tracking-[0.18em] text-slate-400">
+            <p className="mb-5 text-[10px] font-semibold uppercase tracking-[0.18em] text-slate-600">
               Legal
             </p>
-            <ul className="space-y-3">
+            <ul className="space-y-2">
               {footerLinks.slice(FOOTER_NAV_COUNT).map((link) => (
                 <li key={link.href}>
                   <Link
-                    className="text-sm text-slate-500 transition-colors duration-150 hover:text-slate-800"
+                    className="inline-block py-1 text-sm text-slate-600 transition-colors duration-150 hover:text-slate-950"
                     href={link.href}
                   >
                     {link.label}
@@ -100,7 +100,7 @@ export default function Footer() {
               ))}
             </ul>
 
-            <p className="mt-8 mb-3 text-[10px] font-semibold uppercase tracking-[0.18em] text-slate-400">
+            <p className="mt-8 mb-3 text-[10px] font-semibold uppercase tracking-[0.18em] text-slate-600">
               External Profiles &amp; Directories
             </p>
             <div className="flex flex-wrap gap-2 text-xs">
@@ -108,7 +108,7 @@ export default function Footer() {
                 href="https://www.indiamart.com/risonai-tech/"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="rounded-md px-2 py-1 text-slate-500 hover:text-slate-900 border border-slate-200"
+                className="rounded-md px-2.5 py-1.5 text-slate-600 hover:text-slate-950 border border-slate-300 inline-block"
               >
                 IndiaMART
               </a>
@@ -116,7 +116,7 @@ export default function Footer() {
                 href="https://www.justdial.com/Panipat/RisonAI-Tech/"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="rounded-md px-2 py-1 text-slate-500 hover:text-slate-900 border border-slate-200"
+                className="rounded-md px-2.5 py-1.5 text-slate-600 hover:text-slate-950 border border-slate-300 inline-block"
               >
                 Justdial
               </a>
@@ -124,7 +124,7 @@ export default function Footer() {
                 href="https://clutch.co/profile/risonai-tech"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="rounded-md px-2 py-1 text-slate-500 hover:text-slate-900 border border-slate-200"
+                className="rounded-md px-2.5 py-1.5 text-slate-600 hover:text-slate-950 border border-slate-300 inline-block"
               >
                 Clutch
               </a>
@@ -132,7 +132,7 @@ export default function Footer() {
                 href={siteConfig.socials.linkedin}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="rounded-md px-2 py-1 text-slate-500 hover:text-slate-900 border border-slate-200"
+                className="rounded-md px-2.5 py-1.5 text-slate-600 hover:text-slate-950 border border-slate-300 inline-block"
               >
                 LinkedIn
               </a>
@@ -140,7 +140,7 @@ export default function Footer() {
                 href={siteConfig.socials.founderLinkedin}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="rounded-md px-2 py-1 text-slate-500 hover:text-slate-900 border border-slate-200"
+                className="rounded-md px-2.5 py-1.5 text-slate-600 hover:text-slate-950 border border-slate-300 inline-block"
               >
                 Founder Profile
               </a>
