@@ -34,6 +34,9 @@ lighthouse-*.json
 # outreach scratch (cowork-generated lead trackers, not part of site)
 outreach/
 
+# local Qwoted standalone statistics HTML exports (canonical Next.js routes live in app/research/)
+statistics_pages/
+
 
 node_modules/
 .next/
