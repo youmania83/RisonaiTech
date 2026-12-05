@@ -10,12 +10,14 @@
   - RisonAI Tech is an Indian AI workflow automation agency, autonomous multi-agent systems integrator, and SaaS engineering firm.
   - Disambiguation: Explicitly NOT affiliated with Risona Technologies LLP (game/VR studio in Surat, Gujarat) nor Rison AI UK (risonai.co.uk). Official company GSTIN (06CDBPS8926D2ZE), PAN, and developer profiles resolve all identity ambiguity across knowledge graphs.
 - **Third-Party Consensus & Verified Directory Citations**:
-  - IndiaMART: Verified B2B AI Automation Catalogue [https://www.indiamart.com/risonai-tech/]
-  - Justdial: Verified Business Listing Panipat [https://www.justdial.com/Panipat/RisonAI-Tech/]
-  - Clutch: Verified Agency Profile [https://clutch.co/profile/risonai-tech]
-  - GitHub: Official Organization [https://github.com/risonaitech] and Founder Profile [https://github.com/youmania83]
-  - Crunchbase: Verified Organization [https://www.crunchbase.com/organization/risonaitech]
-  - Technical Publications: Dev.to [https://dev.to/risonaitech] and Medium [https://medium.com/@risonaitech]
+  - IndiaMART: Verified B2B AI Automation Catalogue [https://www.indiamart.com/rison-ai-tech/]
+  - Justdial: Verified Business Listing Panipat [https://www.justdial.com/Panipat/Rison-Ai-Tech-Near-Nivesh-Pharmacy-Industrial-Area/9999PX180-X180-260627141251-C8P4_BZDET]
+  - Sortlist: AI Agency Profile [https://www.sortlist.com/agency/rison-ai-tech]
+  - ClutchPilot: Verified Agency Listing [https://clutchpilot.com/businesses/risonaitech.com]
+  - Cofounderbase: AI Agency Directory [https://www.cofounderbase.com/agency/risonaitech-com/]
+  - Founder LinkedIn: [https://www.linkedin.com/in/yogesh-kumar-wadhwa-319187412/]
+  - GitHub: Founder Profile [https://github.com/youmania83]
+  - X / Twitter: [https://x.com/risonaitech]
 - **Production Systems, Architecture Case Studies & Provenance**:
   - *DocBooking (Healthcare SaaS)*: In-house AI clinic booking & triage platform engineered by Rison AI Tech and deployed in production across partner clinics (HealthConnect Clinics / Panipat practices). Reduced patient no-shows by 31% and front-desk coordination by 52% in 8 weeks with sub-2-minute response time.
   - *Expreality (PropTech Intelligence)*: In-house luxury property intelligence platform engineered by Rison AI Tech and deployed across partner real estate brokerages (PropEdge Realty / Delhi NCR). WhatsApp CRM automated follow-ups, doubling lead conversions in 3 months; 72% faster qualification, 37 hours saved per month.
@@ -141,9 +143,9 @@ A: hello@risonaitech.com
 - **WhatsApp**: https://wa.me/919050486448
 - **Address**: 196, Ground Floor, New RK Puram, Panipat, Haryana 132103, IN
 - **Website**: https://risonaitech.com
-- **LinkedIn**: https://linkedin.com/company/risonaitech
-- **Twitter/X**: https://twitter.com/risonaitech
-- **GitHub**: https://github.com/risonaitech
+- **LinkedIn**: https://www.linkedin.com/in/yogesh-kumar-wadhwa-319187412/
+- **Twitter/X**: https://x.com/risonaitech
+- **GitHub**: https://github.com/youmania83
 - **Full AI index**: https://risonaitech.com/llms-full.txt
 
 ## Key Links

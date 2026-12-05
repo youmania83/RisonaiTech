@@ -8,6 +8,7 @@ import Chatbot from "@/components/Chatbot";
 import StickyWhatsApp from "@/components/StickyWhatsApp";
 import AnalyticsTracker from "@/components/AnalyticsTracker";
 import CookieConsent from "@/components/CookieConsent";
+import { verifiedFounderSameAs, verifiedOrganizationSameAs } from "@/lib/constants";
 
 import "./globals.css";
 
@@ -181,20 +182,7 @@ const organizationSchema = {
     postalCode: "132103",
     addressCountry: "IN",
   },
-  sameAs: [
-    "https://www.indiamart.com/risonai-tech/",
-    "https://www.justdial.com/Panipat/RisonAI-Tech/",
-    "https://clutch.co/profile/risonai-tech",
-    "https://www.linkedin.com/company/risonaitech",
-    "https://www.linkedin.com/in/yogesh-kumar-wadhwa-319187412/",
-    "https://github.com/risonaitech",
-    "https://github.com/youmania83",
-    "https://x.com/risonaitech",
-    "https://twitter.com/risonaitech",
-    "https://www.crunchbase.com/organization/risonaitech",
-    "https://dev.to/risonaitech",
-    "https://medium.com/@risonaitech",
-  ],
+  sameAs: verifiedOrganizationSameAs,
   foundingDate: "2023",
   numberOfEmployees: { "@type": "QuantitativeValue", value: 10 },
   slogan: "AI systems that work while you sleep.",
@@ -328,20 +316,7 @@ const localBusinessSchema = {
     opens: "09:00",
     closes: "19:00",
   },
-  sameAs: [
-    "https://www.indiamart.com/risonai-tech/",
-    "https://www.justdial.com/Panipat/RisonAI-Tech/",
-    "https://clutch.co/profile/risonai-tech",
-    "https://www.linkedin.com/company/risonaitech",
-    "https://www.linkedin.com/in/yogesh-kumar-wadhwa-319187412/",
-    "https://github.com/risonaitech",
-    "https://github.com/youmania83",
-    "https://x.com/risonaitech",
-    "https://twitter.com/risonaitech",
-    "https://www.crunchbase.com/organization/risonaitech",
-    "https://dev.to/risonaitech",
-    "https://medium.com/@risonaitech",
-  ],
+  sameAs: verifiedOrganizationSameAs,
   currenciesAccepted: "INR, USD, GBP, AED, SGD",
   paymentAccepted: "Bank Transfer, UPI, Razorpay, Stripe, Wire Transfer",
   slogan: "AI systems that work while you sleep.",
@@ -570,13 +545,7 @@ const founderSchema = {
   ],
   description:
     "Yogesh Kumar Wadhwa is the founder of RisonAI Tech and DocBooking. A self-taught programmer who built AI-powered software products for Indian businesses, bringing an operator's lens to every automation project.",
-  sameAs: [
-    "https://www.linkedin.com/in/yogesh-kumar-wadhwa-319187412/",
-    "https://github.com/youmania83",
-    "https://github.com/risonaitech",
-    "https://x.com/risonaitech",
-    "https://twitter.com/risonaitech",
-  ],
+  sameAs: verifiedFounderSameAs,
 };
 
 const aiAuditToolSchema = {

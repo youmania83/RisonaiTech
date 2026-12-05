@@ -28,14 +28,37 @@ export const siteConfig = {
   whatsappUrl:
     "https://wa.me/919050486448?text=Hi%20Rison%20AI%20Tech%2C%20I%20want%20to%20discuss%20a%20project.",
   socials: {
-    linkedin: "https://www.linkedin.com/company/risonaitech",
     founderLinkedin: "https://www.linkedin.com/in/yogesh-kumar-wadhwa-319187412/",
-    github: "https://github.com/risonaitech",
+    github: "https://github.com/youmania83",
     founderGithub: "https://github.com/youmania83",
     twitter: "https://x.com/risonaitech",
-    crunchbase: "https://www.crunchbase.com/organization/risonaitech",
+    indiamart: "https://www.indiamart.com/rison-ai-tech/",
+    justdial:
+      "https://www.justdial.com/Panipat/Rison-Ai-Tech-Near-Nivesh-Pharmacy-Industrial-Area/9999PX180-X180-260627141251-C8P4_BZDET",
+    sortlist: "https://www.sortlist.com/agency/rison-ai-tech",
+    clutchpilot: "https://clutchpilot.com/businesses/risonaitech.com",
+    cofounderbase: "https://www.cofounderbase.com/agency/risonaitech-com/",
   },
 };
+
+export const verifiedOrganizationProfiles = [
+  { label: "IndiaMART", href: siteConfig.socials.indiamart, note: "B2B Catalogue" },
+  { label: "Justdial", href: siteConfig.socials.justdial, note: "Business Directory Panipat" },
+  { label: "Sortlist", href: siteConfig.socials.sortlist, note: "AI Agency Profile" },
+  { label: "ClutchPilot", href: siteConfig.socials.clutchpilot, note: "Verified Agency Listing" },
+  { label: "Cofounderbase", href: siteConfig.socials.cofounderbase, note: "AI Agency Directory" },
+  { label: "Founder LinkedIn", href: siteConfig.socials.founderLinkedin, note: "Founder Profile" },
+  { label: "GitHub", href: siteConfig.socials.github, note: "Open-Source Code Repos" },
+  { label: "Twitter / X", href: siteConfig.socials.twitter, note: "Official Updates" },
+] as const;
+
+export const verifiedOrganizationSameAs = verifiedOrganizationProfiles.map((p) => p.href);
+
+export const verifiedFounderSameAs = [
+  siteConfig.socials.founderLinkedin,
+  siteConfig.socials.founderGithub,
+  siteConfig.socials.twitter,
+];
 
 // ─── Nav ────────────────────────────────────────────────────────────────────
 export const navLinks = [

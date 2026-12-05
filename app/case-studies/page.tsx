@@ -16,6 +16,7 @@ import {
 } from "lucide-react";
 import Reveal from "@/components/Reveal";
 import CTA from "@/components/CTA";
+import { verifiedOrganizationProfiles } from "@/lib/constants";
 
 const BASE_URL = "https://risonaitech.com";
 
@@ -485,42 +486,18 @@ export default function CaseStudiesPage() {
                 RisonAI Tech maintains official external technical profiles and directory citations to eliminate knowledge graph ambiguity:
               </p>
               <div className="mt-6 grid sm:grid-cols-2 md:grid-cols-4 gap-4">
-                <a
-                  href="https://www.indiamart.com/risonai-tech/"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="rounded-xl border border-slate-200 bg-white p-4 hover:border-slate-400 transition-all text-center block"
-                >
-                  <span className="font-bold text-sm text-brand-dark block">IndiaMART</span>
-                  <span className="text-xs text-brand-gray mt-1 block">B2B Catalogue</span>
-                </a>
-                <a
-                  href="https://www.justdial.com/Panipat/RisonAI-Tech/"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="rounded-xl border border-slate-200 bg-white p-4 hover:border-slate-400 transition-all text-center block"
-                >
-                  <span className="font-bold text-sm text-brand-dark block">Justdial</span>
-                  <span className="text-xs text-brand-gray mt-1 block">Business Directory Panipat</span>
-                </a>
-                <a
-                  href="https://github.com/risonaitech"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="rounded-xl border border-slate-200 bg-white p-4 hover:border-slate-400 transition-all text-center block"
-                >
-                  <span className="font-bold text-sm text-brand-dark block">GitHub</span>
-                  <span className="text-xs text-brand-gray mt-1 block">Open-Source Code Repos</span>
-                </a>
-                <a
-                  href="https://clutch.co/profile/risonai-tech"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="rounded-xl border border-slate-200 bg-white p-4 hover:border-slate-400 transition-all text-center block"
-                >
-                  <span className="font-bold text-sm text-brand-dark block">Clutch</span>
-                  <span className="text-xs text-brand-gray mt-1 block">Agency Profile</span>
-                </a>
+                {verifiedOrganizationProfiles.map((profile) => (
+                  <a
+                    key={profile.label}
+                    href={profile.href}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="rounded-xl border border-slate-200 bg-white p-4 hover:border-slate-400 transition-all text-center block"
+                  >
+                    <span className="font-bold text-sm text-brand-dark block">{profile.label}</span>
+                    <span className="text-xs text-brand-gray mt-1 block">{profile.note}</span>
+                  </a>
+                ))}
               </div>
             </div>
           </div>

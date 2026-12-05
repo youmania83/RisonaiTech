@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { ArrowUpRight } from "lucide-react";
+import { siteConfig } from "@/lib/constants";
 
 const verificationItems = [
   {
@@ -9,7 +10,7 @@ const verificationItems = [
   },
   {
     label: "Public engineering profile",
-    href: "https://github.com/risonaitech",
+    href: siteConfig.socials.github,
     note: "Referenceable engineering identity and deployment history.",
     external: true,
   },

@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { MapPin, Mail, Phone } from "lucide-react";
 
-import { siteConfig } from "@/lib/constants";
+import { siteConfig, verifiedOrganizationProfiles } from "@/lib/constants";
 import AnimatedLogo from "@/components/AnimatedLogo";
 
 const footerLinks = [
@@ -104,70 +104,17 @@ export default function Footer() {
               External Profiles &amp; Directories
             </p>
             <div className="flex flex-wrap gap-2 text-xs">
-              <a
-                href="https://www.indiamart.com/risonai-tech/"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="rounded-md px-2.5 py-1.5 text-slate-600 hover:text-slate-950 border border-slate-300 inline-block"
-              >
-                IndiaMART
-              </a>
-              <a
-                href="https://www.justdial.com/Panipat/RisonAI-Tech/"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="rounded-md px-2.5 py-1.5 text-slate-600 hover:text-slate-950 border border-slate-300 inline-block"
-              >
-                Justdial
-              </a>
-              <a
-                href="https://clutch.co/profile/risonai-tech"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="rounded-md px-2.5 py-1.5 text-slate-600 hover:text-slate-950 border border-slate-300 inline-block"
-              >
-                Clutch
-              </a>
-              <a
-                href={siteConfig.socials.linkedin}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="rounded-md px-2.5 py-1.5 text-slate-600 hover:text-slate-950 border border-slate-300 inline-block"
-              >
-                LinkedIn
-              </a>
-              <a
-                href={siteConfig.socials.founderLinkedin}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="rounded-md px-2.5 py-1.5 text-slate-600 hover:text-slate-950 border border-slate-300 inline-block"
-              >
-                Founder Profile
-              </a>
-              <a
-                href={siteConfig.socials.github}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="rounded-md px-2 py-1 text-slate-500 hover:text-slate-900 border border-slate-200"
-              >
-                GitHub
-              </a>
-              <a
-                href={siteConfig.socials.twitter}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="rounded-md px-2 py-1 text-slate-500 hover:text-slate-900 border border-slate-200"
-              >
-                Twitter / X
-              </a>
-              <a
-                href={siteConfig.socials.crunchbase}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="rounded-md px-2 py-1 text-slate-500 hover:text-slate-900 border border-slate-200"
-              >
-                Crunchbase
-              </a>
+              {verifiedOrganizationProfiles.map((profile) => (
+                <a
+                  key={profile.label}
+                  href={profile.href}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="rounded-md px-2.5 py-1.5 text-slate-600 hover:text-slate-950 border border-slate-300 inline-block"
+                >
+                  {profile.label}
+                </a>
+              ))}
             </div>
           </div>
         </div>

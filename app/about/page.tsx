@@ -2,7 +2,12 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { ExternalLink, CheckCircle2 } from "lucide-react";
 import Reveal from "@/components/Reveal";
-import { aboutValues, stats } from "@/lib/constants";
+import {
+  aboutValues,
+  stats,
+  verifiedFounderSameAs,
+  verifiedOrganizationProfiles,
+} from "@/lib/constants";
 import CTA from "@/components/CTA";
 
 const BASE_URL = "https://risonaitech.com";
@@ -41,12 +46,7 @@ const founderSchema = {
     "LangGraph",
     "RAG architecture",
   ],
-  sameAs: [
-    "https://www.linkedin.com/in/yogesh-kumar-wadhwa-319187412/",
-    "https://github.com/youmania83",
-    "https://github.com/risonaitech",
-    "https://twitter.com/risonaitech",
-  ],
+  sameAs: verifiedFounderSameAs,
   alumniOf: {
     "@type": "Organization",
     name: "Self-taught — programming, AI/ML, and product engineering",
@@ -172,16 +172,7 @@ export default function AboutPage() {
                     <p className="text-xs font-semibold uppercase tracking-widest text-brand-gray mb-3">
                       Official profiles
                     </p>
-                    {[
-                      { label: "LinkedIn Profile", href: "https://www.linkedin.com/in/yogesh-kumar-wadhwa-319187412/" },
-                      { label: "Company LinkedIn", href: "https://www.linkedin.com/company/risonaitech" },
-                      { label: "GitHub (Founder)", href: "https://github.com/youmania83" },
-                      { label: "GitHub (Org)", href: "https://github.com/risonaitech" },
-                      { label: "IndiaMART Profile", href: "https://www.indiamart.com/risonai-tech/" },
-                      { label: "Justdial Profile", href: "https://www.justdial.com/Panipat/RisonAI-Tech/" },
-                      { label: "Clutch Profile", href: "https://clutch.co/profile/risonai-tech" },
-                      { label: "Twitter / X", href: "https://twitter.com/risonaitech" },
-                    ].map((link) => (
+                    {verifiedOrganizationProfiles.map((link) => (
                       <a
                         key={link.label}
                         href={link.href}

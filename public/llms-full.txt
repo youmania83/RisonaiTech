@@ -18,14 +18,14 @@
 - Phone / WhatsApp: +91 90504 86448
 - Entity Disambiguation Note: RisonAI Tech is an Indian AI workflow automation agency and software engineering firm. It is explicitly NOT affiliated with Risona Technologies LLP (game studio in Surat, Gujarat) nor Rison AI UK (risonai.co.uk). Identity is grounded by official GSTIN 06CDBPS8926D2ZE, founder developer repos, and verified B2B directories.
 - Verified External Directory Profiles:
-  - IndiaMART: https://www.indiamart.com/risonai-tech/
-  - Justdial: https://www.justdial.com/Panipat/RisonAI-Tech/
-  - Clutch: https://clutch.co/profile/risonai-tech
-  - GitHub Organization: https://github.com/risonaitech
-  - GitHub Founder: https://github.com/youmania83
-  - LinkedIn: https://linkedin.com/company/risonaitech
-  - X / Twitter: https://twitter.com/risonaitech
-  - Crunchbase: https://www.crunchbase.com/organization/risonaitech
+  - IndiaMART: https://www.indiamart.com/rison-ai-tech/
+  - Justdial: https://www.justdial.com/Panipat/Rison-Ai-Tech-Near-Nivesh-Pharmacy-Industrial-Area/9999PX180-X180-260627141251-C8P4_BZDET
+  - Sortlist: https://www.sortlist.com/agency/rison-ai-tech
+  - ClutchPilot: https://clutchpilot.com/businesses/risonaitech.com
+  - Cofounderbase: https://www.cofounderbase.com/agency/risonaitech-com/
+  - LinkedIn (Founder): https://www.linkedin.com/in/yogesh-kumar-wadhwa-319187412/
+  - GitHub (Founder): https://github.com/youmania83
+  - X / Twitter: https://x.com/risonaitech
   - Technical Engineering Writeups: https://risonaitech.com/case-studies
 
 ## 2. One-Paragraph Description

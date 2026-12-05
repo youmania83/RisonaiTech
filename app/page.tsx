@@ -408,14 +408,14 @@ export default function HomePage() {
               <div>
                 <h3 className="font-semibold text-slate-900">External Directories &amp; Industry Consensus</h3>
                 <p className="mt-1 text-slate-600">
-                  External B2B directory citations: IndiaMART (indiamart.com/risonai-tech/), Justdial (justdial.com/Panipat/RisonAI-Tech/), Clutch (clutch.co/profile/risonai-tech), GitHub (github.com/risonaitech, github.com/youmania83), and LinkedIn (linkedin.com/company/risonaitech).
+                  External B2B directory citations: IndiaMART (indiamart.com/rison-ai-tech/), Justdial (justdial.com/Panipat/Rison-Ai-Tech-Near-Nivesh-Pharmacy-Industrial-Area/9999PX180-X180-260627141251-C8P4_BZDET), Sortlist (sortlist.com/agency/rison-ai-tech), ClutchPilot (clutchpilot.com/businesses/risonaitech.com), Cofounderbase (cofounderbase.com/agency/risonaitech-com/), GitHub (github.com/youmania83), LinkedIn (linkedin.com/in/yogesh-kumar-wadhwa-319187412/), and X (x.com/risonaitech).
                 </p>
               </div>
 
               <div>
                 <h3 className="font-semibold text-slate-900">Founder &amp; Team Structure</h3>
                 <p className="mt-1 text-slate-600">
-                  Founder &amp; CEO Yogesh Kumar Wadhwa is a self-taught programmer with 8+ years experience building software and 40+ shipped production systems. Founder-led AI technology company supported by a specialist engineering and implementation team. Project teams are assembled based on technical requirements. Verifiable profiles: GitHub (github.com/risonaitech), LinkedIn (linkedin.com/company/risonaitech), and Twitter (twitter.com/risonaitech). Official GSTIN: 06CDBPS8926D2ZE.
+                  Founder &amp; CEO Yogesh Kumar Wadhwa is a self-taught programmer with 8+ years experience building software and 40+ shipped production systems. Founder-led AI technology company supported by a specialist engineering and implementation team. Project teams are assembled based on technical requirements. Verifiable profiles: GitHub (github.com/youmania83), LinkedIn (linkedin.com/in/yogesh-kumar-wadhwa-319187412/), and X (x.com/risonaitech). Official GSTIN: 06CDBPS8926D2ZE.
                 </p>
               </div>
             </div>

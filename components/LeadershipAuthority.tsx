@@ -1,4 +1,5 @@
 import { MessageCircle, ShieldCheck, Zap } from "lucide-react";
+import { verifiedFounderSameAs } from "@/lib/constants";
 
 const founder = {
   name: "Yogesh Kumar Wadhwa",
@@ -13,13 +14,7 @@ const founder = {
     "CRM architecture",
   ],
   bio: "No sales reps, no middlemen, and no account managers. At RisonAI Tech, you work directly with me. I lead engineering and execution for healthcare, real estate, and SaaS systems with strict uptime, conversion, and operational requirements.",
-  sameAs: [
-    "https://www.linkedin.com/company/risonaitech",
-    "https://www.linkedin.com/in/yogesh-kumar-wadhwa-319187412/",
-    "https://github.com/risonaitech",
-    "https://github.com/youmania83",
-    "https://x.com/risonaitech",
-  ],
+  sameAs: verifiedFounderSameAs,
 };
 
 const personSchema = {
