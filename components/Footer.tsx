@@ -116,6 +116,21 @@ export default function Footer() {
                 </a>
               ))}
             </div>
+            <div className="mt-4">
+              <a
+                href="https://techbehemoths.com/company/rison-ai-tech"
+                target="_blank"
+                rel="noopener"
+                data-techbehemoths-verification=""
+                className="inline-block opacity-95 hover:opacity-100 transition-opacity"
+              >
+                <img
+                  src="https://cdn.techbehemoths.com/public/static/validation/tb-verified-logo.svg"
+                  alt="TechBehemoths Verification"
+                  className="h-9 w-auto"
+                />
+              </a>
+            </div>
           </div>
         </div>
 
