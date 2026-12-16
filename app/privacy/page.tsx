@@ -3,9 +3,9 @@ import Link from "next/link";
 import { ShieldCheck, Mail, Phone, MapPin, CheckCircle2 } from "lucide-react";
 
 export const metadata: Metadata = {
-  title: "Privacy Policy | Risonai Tech",
+  title: "Privacy Policy",
   description:
-    "Privacy policy for Risonai Tech. Learn how we collect, use, store, and protect your personal data when you visit risonaitech.com or use our services.",
+    "Privacy policy for RisonAI Tech. Learn how we collect, use, store, and protect your personal data when you visit risonaitech.com or use our services.",
   alternates: { canonical: "/privacy" },
 };
 

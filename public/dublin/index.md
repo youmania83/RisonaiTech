@@ -9,12 +9,12 @@ last_updated: "2026-11-18"
 RisonAI Tech builds custom AI workflows, chatbots, and SaaS platforms for businesses in Dublin, Ireland.
 
 ### Target Industries
-- **undefined**: undefined
-- **undefined**: undefined
-- **undefined**: undefined
-- **undefined**: undefined
-- **undefined**: undefined
-- **undefined**: undefined
+- **SaaS & Tech Startups**: Tech startups and global SaaS teams in Silicon Docks automate customer onboarding, feature walk-throughs, and ticket triages, scaling operations without additional headcount.
+- **Finance & FinTech**: Financial institutions in the IFSC automate compliance auditing, KYC verification, credit scoring, and investment reporting pipelines with secure RAG databases.
+- **Real Estate & Housing**: Property developers in Dublin 2 and Sandyford automate lead qualifications, property status queries, and schedule site viewings over WhatsApp Business.
+- **Retail & E-commerce**: Dublin-based retailers automate shopping assistants, cart recovery flows, package tracking, and order support, boosting conversions by 25%.
+- **Logistics & Supply Chain**: Shipping and transport operations near Dublin Port automate dispatch schedules, driver availability tracking, and supplier communications.
+- **Healthcare & Biotech**: Private medical practices and clinical labs automate appointment booking, pre-visit checks, patient data updates, and lab result delivery.
 
 ### Local Coverage & Districts
 We serve clients across key districts including: Silicon Docks, IFSC, Sandyford, City Centre, Dublin 2, Dublin 4.

@@ -9,7 +9,7 @@ import {
 } from "@/lib/seo";
 
 export const metadata: Metadata = {
-  title: "AI Automation & SaaS Development in Jaipur — RisonAI Tech",
+  title: { absolute: "AI Automation & SaaS Development in Jaipur | RisonAI Tech" },
   description:
     "RisonAI Tech builds AI automation, SaaS products, CRM workflows, and chatbot systems for Jaipur startups, tourism tech companies, and Rajasthan enterprises. Fixed-price delivery from ₹30,000.",
   alternates: { canonical: "/jaipur" },
@@ -30,31 +30,30 @@ export const metadata: Metadata = {
 
 const localSchema = {
   "@context": "https://schema.org",
-  "@type": "LocalBusiness",
-  "@id": "https://risonaitech.com/jaipur#localbusiness",
+  "@type": ["Service", "ProfessionalService"],
+  "@id": "https://risonaitech.com/jaipur#service",
   name: "RisonAI Tech — Jaipur Services",
   url: "https://risonaitech.com/jaipur",
-  telephone: "+919050486448",
-  email: "hello@risonaitech.com",
+  provider: {
+    "@type": "Organization",
+    "@id": "https://risonaitech.com/#organization",
+    name: "RisonAI Tech",
+    telephone: "+919050486448",
+    email: "hello@risonaitech.com",
+    address: {
+      "@type": "PostalAddress",
+      streetAddress: "196, Ground Floor, New RK Puram",
+      addressLocality: "Panipat",
+      addressRegion: "Haryana",
+      postalCode: "132103",
+      addressCountry: "IN",
+    },
+  },
   description:
     "AI automation, SaaS development, CRM, and chatbot services for Jaipur startups, tourism tech companies, and Rajasthan enterprises — delivered remotely from RisonAI Tech's Panipat headquarters.",
   areaServed: {
     "@type": "City",
     name: "Jaipur",
-    "@id": "https://en.wikipedia.org/wiki/Jaipur",
-  },
-  address: {
-    "@type": "PostalAddress",
-    streetAddress: "196, Ground Floor, New RK Puram",
-    addressLocality: "Panipat",
-    addressRegion: "Haryana",
-    postalCode: "132103",
-    addressCountry: "IN",
-  },
-  geo: {
-    "@type": "GeoCoordinates",
-    latitude: 26.9124,
-    longitude: 75.7873,
   },
 };
 

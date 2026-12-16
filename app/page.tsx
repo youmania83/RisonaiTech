@@ -382,9 +382,17 @@ export default function HomePage() {
             <Link className="text-brand-purple underline underline-offset-2 hover:text-indigo-500 transition-colors" href="/#case-studies">
               proof of work
             </Link>
-            {" and "}
+            {", "}
             <Link className="text-brand-purple underline underline-offset-2 hover:text-indigo-500 transition-colors" href="/services">
               service benchmarks
+            </Link>
+            {", "}
+            <Link className="text-brand-purple underline underline-offset-2 hover:text-indigo-500 transition-colors" href="/research/enterprise-ai-agents-cx-statistics-2026">
+              2026 Enterprise AI &amp; CX Statistics
+            </Link>
+            {", and "}
+            <Link className="text-brand-purple underline underline-offset-2 hover:text-indigo-500 transition-colors" href="/research/ai-recruitment-hiring-statistics-2026">
+              2026 AI Recruitment Statistics
             </Link>
             {". Remote-first delivery."}
           </p>

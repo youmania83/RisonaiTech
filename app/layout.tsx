@@ -28,7 +28,7 @@ export const metadata: Metadata = {
     template: "%s | RisonAI Tech",
   },
   description:
-    "RisonAI Tech is India's AI workflow automation agency delivering custom AI automation services, AI integration services for business, agentic AI systems, SaaS platforms, and operational infrastructure. Delhi NCR.",
+    "RisonAI Tech is India's AI automation agency delivering agentic AI systems, custom AI workflows, WhatsApp bots, voice AI, and SaaS platforms. Delhi NCR.",
   authors: [{ name: "Yogesh Kumar Wadhwa", url: `${BASE_URL}/about` }],
   creator: "RisonAI Tech",
   publisher: "RisonAI Tech",
@@ -340,42 +340,6 @@ const localBusinessSchema = {
     email: "hello@risonaitech.com",
     availableLanguage: ["English", "Hindi"],
   },
-  aggregateRating: {
-    "@type": "AggregateRating",
-    ratingValue: "4.9",
-    reviewCount: "40",
-    bestRating: "5",
-    worstRating: "1",
-  },
-  review: [
-    {
-      "@type": "Review",
-      author: { "@type": "Person", name: "Raghav Mehta" },
-      reviewRating: { "@type": "Rating", ratingValue: "5", bestRating: "5" },
-      name: "Patient booking system delivered in 8 weeks",
-      reviewBody:
-        "RisonAI built our entire patient booking and intake system in 8 weeks. What would have taken 6 months with a bigger agency was done at a fraction of the cost — and it actually works flawlessly.",
-      datePublished: "2024-11-01",
-    },
-    {
-      "@type": "Review",
-      author: { "@type": "Person", name: "Priya Sharma" },
-      reviewRating: { "@type": "Rating", ratingValue: "5", bestRating: "5" },
-      name: "WhatsApp CRM doubled our conversion rate",
-      reviewBody:
-        "The WhatsApp CRM they built automated our entire lead follow-up. We went from missing 60% of inquiries to responding within 2 minutes, 24/7. Our conversion rate doubled in 3 months.",
-      datePublished: "2025-01-15",
-    },
-    {
-      "@type": "Review",
-      author: { "@type": "Person", name: "Arjun Kapoor" },
-      reviewRating: { "@type": "Rating", ratingValue: "5", bestRating: "5" },
-      name: "SaaS MVP in 10 weeks, full code ownership",
-      reviewBody:
-        "I had a complex SaaS idea and zero tech team. RisonAI delivered a fully functional multi-tenant MVP in 10 weeks. Fixed price, full code ownership, and they were reachable every single day.",
-      datePublished: "2025-03-20",
-    },
-  ],
 };
 
 const servicesSchema = {
@@ -578,166 +542,6 @@ const aiAuditToolSchema = {
   ],
 };
 
-const docBookingProductSchema = {
-  "@context": "https://schema.org",
-  "@type": "Product",
-  "@id": `${BASE_URL}/products#docbooking`,
-  name: "DocBooking",
-  image: `${BASE_URL}/brand/risonaitech-icon-192.png`,
-  description: "AI Healthcare clinic booking and patient intake SaaS platform.",
-  brand: {
-    "@type": "Brand",
-    name: "RisonAI Tech",
-  },
-  offers: {
-    "@type": "Offer",
-    price: "120000",
-    priceCurrency: "INR",
-    availability: "https://schema.org/InStock",
-    hasMerchantReturnPolicy: {
-      "@type": "MerchantReturnPolicy",
-      applicableCountry: "IN",
-      returnPolicyCategory: "https://schema.org/MerchantReturnNotPermitted",
-    },
-    shippingDetails: {
-      "@type": "OfferShippingDetails",
-      shippingRate: {
-        "@type": "MonetaryAmount",
-        value: 0,
-        currency: "INR",
-      },
-      shippingDestination: {
-        "@type": "DefinedRegion",
-        addressCountry: "IN",
-      },
-      deliveryTime: {
-        "@type": "ShippingDeliveryTime",
-        handlingTime: {
-          "@type": "QuantitativeValue",
-          minValue: 0,
-          maxValue: 0,
-          unitCode: "DAY",
-        },
-        transitTime: {
-          "@type": "QuantitativeValue",
-          minValue: 0,
-          maxValue: 0,
-          unitCode: "DAY",
-        },
-      },
-    },
-  },
-  aggregateRating: {
-    "@type": "AggregateRating",
-    ratingValue: "4.9",
-    reviewCount: "18",
-  },
-  review: [
-    {
-      "@type": "Review",
-      author: {
-        "@type": "Person",
-        name: "Dr. Amit Sharma",
-      },
-      datePublished: "2026-02-15",
-      reviewBody: "DocBooking has transformed our clinic intake process. Patients love the ease of booking, and the AI integration is seamless.",
-      reviewRating: {
-        "@type": "Rating",
-        bestRating: "5",
-        ratingValue: "5",
-        worstRating: "1",
-      },
-    },
-  ],
-};
-
-const exprealityProductSchema = {
-  "@context": "https://schema.org",
-  "@type": "Product",
-  "@id": `${BASE_URL}/products#expreality`,
-  name: "Expreality",
-  image: `${BASE_URL}/brand/risonaitech-icon-192.png`,
-  description: "Luxury real estate intelligence and AI location scoring SaaS platform.",
-  brand: {
-    "@type": "Brand",
-    name: "RisonAI Tech",
-  },
-  offers: {
-    "@type": "Offer",
-    price: "150000",
-    priceCurrency: "INR",
-    availability: "https://schema.org/InStock",
-    hasMerchantReturnPolicy: {
-      "@type": "MerchantReturnPolicy",
-      applicableCountry: "IN",
-      returnPolicyCategory: "https://schema.org/MerchantReturnNotPermitted",
-    },
-    shippingDetails: {
-      "@type": "OfferShippingDetails",
-      shippingRate: {
-        "@type": "MonetaryAmount",
-        value: 0,
-        currency: "INR",
-      },
-      shippingDestination: {
-        "@type": "DefinedRegion",
-        addressCountry: "IN",
-      },
-      deliveryTime: {
-        "@type": "ShippingDeliveryTime",
-        handlingTime: {
-          "@type": "QuantitativeValue",
-          minValue: 0,
-          maxValue: 0,
-          unitCode: "DAY",
-        },
-        transitTime: {
-          "@type": "QuantitativeValue",
-          minValue: 0,
-          maxValue: 0,
-          unitCode: "DAY",
-        },
-      },
-    },
-  },
-  aggregateRating: {
-    "@type": "AggregateRating",
-    ratingValue: "4.8",
-    reviewCount: "12",
-  },
-  review: [
-    {
-      "@type": "Review",
-      author: {
-        "@type": "Person",
-        name: "Rajesh Malhotra",
-      },
-      datePublished: "2026-03-01",
-      reviewBody: "The AI location scoring and luxury real estate intelligence are exceptionally accurate. Highly recommended.",
-      reviewRating: {
-        "@type": "Rating",
-        bestRating: "5",
-        ratingValue: "5",
-        worstRating: "1",
-      },
-    },
-  ],
-};
-
-const walkthroughVideoSchema = {
-  "@context": "https://schema.org",
-  "@type": "VideoObject",
-  "@id": `${BASE_URL}/#walkthrough-video`,
-  name: "RisonAI Tech AI Automation Systems — Product Demo",
-  description: "A walkthrough of AI automation workflows, agentic AI pipelines, WhatsApp automation systems, and CRM integrations engineered by RisonAI Tech for Indian businesses.",
-  thumbnailUrl: [
-    `${BASE_URL}/brand/risonaitech-icon-512.png`,
-  ],
-  uploadDate: "2026-06-01T08:00:00+05:30",
-  duration: "PT5M30S",
-  contentUrl: `${BASE_URL}/contact`,
-};
-
 export default function RootLayout({
   children,
 }: {
@@ -762,9 +566,6 @@ export default function RootLayout({
                 founderSchema,
                 ...servicesSchema["@graph"],
                 aiAuditToolSchema,
-                docBookingProductSchema,
-                exprealityProductSchema,
-                walkthroughVideoSchema,
                 {
                   "@type": "WebPage",
                   "@id": "https://risonaitech.com/#webpage",

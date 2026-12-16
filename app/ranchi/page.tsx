@@ -9,7 +9,7 @@ import {
 } from "@/lib/seo";
 
 export const metadata: Metadata = {
-  title: "AI Automation & SaaS Development in Ranchi — RisonAI Tech",
+  title: { absolute: "AI Automation & SaaS Development in Ranchi | RisonAI Tech" },
   description:
     "RisonAI Tech builds AI automation, SaaS products, WhatsApp chatbots, and CRM workflows for Ranchi businesses, Jharkhand startups, and government-adjacent enterprises. Fixed-price delivery from ₹30,000.",
   alternates: { canonical: "/ranchi" },
@@ -30,31 +30,30 @@ export const metadata: Metadata = {
 
 const localSchema = {
   "@context": "https://schema.org",
-  "@type": "LocalBusiness",
-  "@id": "https://risonaitech.com/ranchi#localbusiness",
+  "@type": ["Service", "ProfessionalService"],
+  "@id": "https://risonaitech.com/ranchi#service",
   name: "RisonAI Tech — Ranchi Services",
   url: "https://risonaitech.com/ranchi",
-  telephone: "+919050486448",
-  email: "hello@risonaitech.com",
+  provider: {
+    "@type": "Organization",
+    "@id": "https://risonaitech.com/#organization",
+    name: "RisonAI Tech",
+    telephone: "+919050486448",
+    email: "hello@risonaitech.com",
+    address: {
+      "@type": "PostalAddress",
+      streetAddress: "196, Ground Floor, New RK Puram",
+      addressLocality: "Panipat",
+      addressRegion: "Haryana",
+      postalCode: "132103",
+      addressCountry: "IN",
+    },
+  },
   description:
     "AI automation, SaaS development, CRM, and chatbot services for Ranchi businesses, healthcare providers, and Jharkhand enterprises — delivered remotely from RisonAI Tech's Panipat headquarters.",
   areaServed: {
     "@type": "City",
     name: "Ranchi",
-    "@id": "https://en.wikipedia.org/wiki/Ranchi",
-  },
-  address: {
-    "@type": "PostalAddress",
-    streetAddress: "196, Ground Floor, New RK Puram",
-    addressLocality: "Panipat",
-    addressRegion: "Haryana",
-    postalCode: "132103",
-    addressCountry: "IN",
-  },
-  geo: {
-    "@type": "GeoCoordinates",
-    latitude: 23.3441,
-    longitude: 85.3096,
   },
 };
 

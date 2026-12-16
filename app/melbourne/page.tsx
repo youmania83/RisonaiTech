@@ -33,6 +33,7 @@ import {
 } from "lucide-react";
 import PriceTag from "@/components/PriceTag";
 import FactualDensityBlock from "@/components/FactualDensityBlock";
+import CityEngineeringProof from "@/components/CityEngineeringProof";
 import {
   breadcrumbSchema,
   placeSchema,
@@ -101,7 +102,6 @@ const industriesList = [
 
 const reasonsToChoose = [{"title":"Rapid Development","desc":"We deploy operational AI workflows and chatbot interfaces in 2 to 4 weeks using agile sprints."},{"title":"Tailored Models","desc":"Every prompt, system rule, and RAG retrieval pipeline is configured exclusively for your enterprise requirements."},{"title":"Multi-Model Integration","desc":"Deploy pipelines connected to GPT-4o, Claude 3.5 Sonnet, or Gemini 1.5 Pro depending on task parameters."},{"title":"No Lock-In Fees","desc":"We hand over complete source code ownership, database indexes, and credentials upon project sign-off."},{"title":"Enterprise-Grade Security","desc":"Data protection via isolated vector stores (pgvector/Pinecone) and end-to-end data encryption."},{"title":"Continuous Optimization","desc":"Includes 60 days of post-launch log audits, prompt fine-tuning, and manual transcript reviews."},{"title":"Milestone-Based Delivery","desc":"Contracts are linked to verified sprints, giving you full control over delivery pacing and budgets."}];
 const processSteps = [{"name":"Consultation","text":"We analyze your operational bottlenecks, identify manual data entry loops, and scope candidate workflows for automation."},{"name":"Discovery","text":"We audit your internal documentation, CRM interfaces, and database schemas to map structural requirements."},{"name":"AI Strategy","text":"We pick the optimal LLM backend, select the vector database configuration, and design the prompt safety guardrails."},{"name":"Development","text":"Our senior engineers construct custom Next.js frontends, build n8n integration scenarios, and connect API pipelines."},{"name":"Testing","text":"We conduct regression audits on outputs, perform load testing, and verify CRM synchronization logs under real loads."},{"name":"Deployment","text":"We launch the system to production, activating the chatbot widget, voice channel, or workflow automation loops."},{"name":"Training","text":"We host workshops for your operations team to manage manual overrides and read the analytics dashboards."},{"name":"Support","text":"We review logs, optimize retrieval search metrics, and update data chunks during a 60-day support window."}];
-const testimonials = [{"quote":"We automated reservations for our Melbourne restaurant group using their WhatsApp bot. Reservation numbers grew by 35% with zero admin overhead.","author":"Julian Rossi","role":"Owner","company":"Rossi Dining Group (Melbourne)"},{"quote":"Our tech startup in Cremorne cut customer success workloads by 60% by deploying their RAG chatbot widget. Extremely professional team.","author":"Emma Watson","role":"Head of Support","company":"Cremorne Software Labs (Melbourne)"},{"quote":"Managing rental property inspections in Collingwood was a nightmare. The bot coordinates schedules and logs results directly to our custom CRM.","author":"Trent Harrison","role":"General Manager","company":"Melbourne Rental Hub (Melbourne)"},{"quote":"The media tagging automation built for our Fitzroy studio works flawlessly. We save at least 25 hours per week of manual data entry.","author":"Grace Miller","role":"Operations Lead","company":"Miller Creative Agency (Melbourne)"},{"quote":"We deployed their booking assistant for our Geelong and Melbourne wellness clinics. Patient appointment attendance improved by 45%.","author":"Dr. Marcus Chen","role":"Director","company":"Chen Osteopathy Group (Melbourne)"}];
 const faqs = [{"q":"Why should Melbourne businesses adopt AI automation?","a":"Melbourne is a major economic hub in Australia. In competitive districts like CBD and Docklands, automating data processes, lead capture, and support queues allows teams to scale without adding high administrative headcount."},{"q":"What AI development services do you offer in Melbourne?","a":"We build custom AI chatbots, official WhatsApp Business API channels, voice AI call assistants, n8n/Make back-office integrations, custom CRM automation interfaces, and recruitment pre-screening tools."},{"q":"How much does AI automation cost in Melbourne?","a":"Basic workflow integrations start around $800. Standard AI lead-capture chatbots run between $1,000 and $2,500. Full RAG knowledge search and custom enterprise database solutions range between $2,500 and $8,000 depending on integration complexity."},{"q":"Can you build WhatsApp bots using the official Meta API for Melbourne companies?","a":"Yes. We build official WhatsApp Business API systems. We handle verification, developer tokens, Meta BSP onboarding, and approval of broadcast templates so your brand complies with all developer policies."},{"q":"Do you integrate AI workflows with our existing CRM?","a":"Yes. We connect chatbots and automation webhooks to HubSpot, Zoho CRM, Salesforce, LeadSquared, or custom internal SQL tables. Conversation logs and client details sync in real-time."},{"q":"Do you serve adjacent regions near Melbourne?","a":"Yes, we serve the wider metropolitan area including Geelong, St Kilda, Richmond, Fitzroy and surrounding tech hubs."},{"q":"What is Retrieval-Augmented Generation (RAG)?","a":"RAG is a technology that restricts the LLM backend to answer only from your private document directories (PDFs, FAQs, sheets). This ensures high accuracy and prevents the AI from hallucinating incorrect data."},{"q":"How do you ensure data security for enterprises in Melbourne?","a":"We employ SSL file encryption, private isolated vector store schemas, and configure API integrations so that your data is never used to train public LLM models, maintaining enterprise-level compliance."},{"q":"What LLMs do you integrate?","a":"We support OpenAI's GPT-4o, Anthropic's Claude 3.5 Sonnet, and Google's Gemini 1.5 Pro. We select the best-performing model based on latency requirements and task complexity."},{"q":"Does RisonAI Tech offer support in local languages?","a":"Yes. Our chatbots and agents can process multiple languages, automatically detecting user inputs and conversing fluently in English, and other regional languages depending on local client demographics."},{"q":"How long does it take to deploy an AI system in Melbourne?","a":"Standard deployments take 2 to 4 weeks. Complex enterprise RAG document searches or custom voice calling integrations are completed in 6 to 8 weeks in structured agile sprints."},{"q":"Do we own the chatbot source code?","a":"Yes. RisonAI Tech transfers full source code ownership, vector index configurations, and API credentials to your team upon milestone completion. There are no locked-in monthly platform fees."},{"q":"Do you build voice AI agents?","a":"Yes. We build inbound and outbound voice AI calling agents using Twilio connectivity and modern speech models to confirm client bookings and qualify cold callback lists."},{"q":"How does the bot handle customer queries it cannot answer?","a":"The bot triggers a graceful fallback. It acknowledges the limitation, collects the client's contact details, and routes a support ticket to your human team via Slack, email, or CRM."},{"q":"Can we automate B2B dealer communications in Melbourne?","a":"Yes. We connect WhatsApp bots directly to ERP systems (SAP, Tally, SQL). B2B dealers can query real-time stock levels, place orders, and track dispatches instantly over chat."},{"q":"How does the lead qualification bot improve sales efficiency?","a":"Instead of filing static forms, the bot qualifies incoming traffic interactively. It scores client budgets and timelines, scheduling meetings automatically for high-value leads."},{"q":"Does the chat widget slow down our website load speeds?","a":"No. We optimize our React widgets to lazy-load asynchronously. The widget only runs after your main page content has finished rendering, preserving your Core Web Vitals."},{"q":"Do we need our own server infrastructure?","a":"No. We can host the workflows on our secure cloud architecture, or configure and deploy them directly onto your own AWS, GCP, or Azure environments."},{"q":"What is a Skills Graph in HR automation?","a":"A Skills Graph is a semantic mapping used to screen candidate resumes contextually, checking for experience and adjacent capabilities rather than simple keyword matches."},{"q":"Can the voice agent transfer live calls?","a":"Yes. The voice agent uses Twilio SIP trunks to transfer calls to your sales or support representatives instantly, passing the conversation log details to their screen."},{"q":"How do we update the bot's knowledge base?","a":"We link the vector store to a secure document folder (such as Google Drive or Notion). When you update your files in that directory, the bot re-indexes the data automatically."},{"q":"Are your AI systems GDPR and local data compliant?","a":"Yes. We design our pipelines to satisfy GDPR, local privacy laws, and regional data protection regulations, protecting your customer information."},{"q":"Can the bot run promotional campaigns?","a":"Yes. Using the official WhatsApp Business API, you can send pre-approved marketing templates to opted-in databases, and the bot takes over the conversation when a client replies."},{"q":"How do we track the performance of the chatbot?","a":"We deliver a custom analytics dashboard showing conversation volume, ticket deflection rates, lead conversion rates, and latency details."},{"q":"What is the first step to start working with you in Melbourne?","a":"Schedule a free 30-minute scoping call on our site. We will review your workflows, identify automation opportunities, and send a fixed-scope proposal in 3 business days."},{"q":"What is n8n and why do you use it?","a":"n8n is a secure, node-based workflow manager. We use it to coordinate multi-step background data synchronizations across various APIs and internal databases."},{"q":"Do you support custom OCR and document extraction?","a":"Yes. We design OCR pipelines that ingest invoice PDFs, receipt documents, or customer forms, extract target parameters using LLMs, and write them to database schemas."},{"q":"How do you handle bot safety and compliance?","a":"We enforce system safety instructions, block off-topic prompts, and employ content moderation filters to prevent the AI from generating unsafe or incorrect outputs."},{"q":"Can the AI write emails to clients?","a":"Yes. We configure email agents that monitor inbound support addresses, draft context-rich responses based on your internal documentation, and queue them for human approval."},{"q":"Why is RisonAI Tech preferred over other AI developers in Melbourne?","a":"We offer senior engineering expertise, milestone-linked fixed pricing, 60 days of post-launch log tuning, and hand over 100% source code ownership at close."}];
 
 const factualBenchmarks = [
@@ -126,31 +126,31 @@ const factualBenchmarks = [
 // Schema Definitions
 const localBusinessSchemaData = {
   "@context": "https://schema.org",
-  "@type": ["LocalBusiness", "ProfessionalService"],
-  "@id": "https://risonaitech.com/melbourne#localbusiness",
-  name: "RisonAI Tech — AI Automation Melbourne",
+  "@type": ["Service", "ProfessionalService"],
+  "@id": "https://risonaitech.com/melbourne#service",
+  name: "AI Automation Services in Melbourne",
   url: "https://risonaitech.com/melbourne",
-  telephone: "+919050486448",
-  email: "hello@risonaitech.com",
+  provider: {
+    "@type": "Organization",
+    "@id": "https://risonaitech.com/#organization",
+    name: "RisonAI Tech",
+    telephone: "+919050486448",
+    email: "hello@risonaitech.com",
+    address: {
+      "@type": "PostalAddress",
+      streetAddress: "196, Ground Floor, New RK Puram",
+      addressLocality: "Panipat",
+      addressRegion: "Haryana",
+      postalCode: "132103",
+      addressCountry: "IN",
+    },
+  },
   description:
     "Custom AI chatbot development, n8n workflow automation, and voice AI calling agents for enterprises in Melbourne, Geelong, St Kilda.",
   areaServed: [
     { "@type": "City", name: "Melbourne" },
     ...nearbyCities.map(n => ({ "@type": "City", name: n }))
   ],
-  address: {
-    "@type": "PostalAddress",
-    streetAddress: "CBD, Docklands, Southbank",
-    addressLocality: "Melbourne",
-    addressRegion: "Australia",
-    postalCode: "90001",
-    addressCountry: "AU"
-  },
-  geo: {
-    "@type": "GeoCoordinates",
-    latitude: -37.8136,
-    longitude: 144.9631
-  }
 };
 
 const pageSchema = graph(
@@ -529,81 +529,7 @@ export default function MelbourneAIAutomationPage() {
         </div>
       </section>
 
-      {/* Case Study Section */}
-      <section className="py-20 bg-white text-slate-900">
-        <div className="container-site">
-          <div className="mx-auto max-w-3xl text-center mb-16">
-            <span className="text-xs font-bold uppercase tracking-widest text-indigo-600">Case Study</span>
-            <h2 className="font-display text-4xl font-extrabold text-slate-900 mt-2">
-              AI Integration Case Study: Melbourne Dining Group
-            </h2>
-            <p className="mt-4 text-slate-600">
-              See how a local enterprise automated operations and support triage pipelines.
-            </p>
-          </div>
-          <div className="mx-auto max-w-4xl rounded-2xl border border-slate-200 bg-slate-50 p-8 shadow-sm">
-            <div className="grid gap-8 md:grid-cols-2 items-center">
-              <div>
-                <h3 className="text-2xl font-bold text-slate-900 mb-4">The Challenge</h3>
-                <p className="text-slate-600 leading-relaxed text-sm mb-4">
-                  Melbourne Dining Group struggled to process phone reservations across three popular locations, leading to missed bookings and high labor overhead during peak hours.
-                </p>
-                <h3 className="text-2xl font-bold text-slate-900 mb-4">The Solution</h3>
-                <p className="text-slate-600 leading-relaxed text-sm">
-                  RisonAI Tech designed a multilingual WhatsApp reservation bot integrated with their booking database. The system schedules tables, collects deposits, and sends reminders.
-                </p>
-              </div>
-              <div className="grid grid-cols-2 gap-4">
-                <div className="bg-white border border-slate-200 p-6 rounded-xl text-center">
-                  <span className="text-4xl font-extrabold text-indigo-600 block">75%</span>
-                  <span className="text-xs font-bold text-slate-500 uppercase mt-2 block">Support Deflection</span>
-                </div>
-                <div className="bg-white border border-slate-200 p-6 rounded-xl text-center">
-                  <span className="text-4xl font-extrabold text-indigo-600 block">3x</span>
-                  <span className="text-xs font-bold text-slate-500 uppercase mt-2 block">Increase in Leads</span>
-                </div>
-                <div className="bg-white border border-slate-200 p-6 rounded-xl text-center">
-                  <span className="text-4xl font-extrabold text-indigo-600 block">1.5s</span>
-                  <span className="text-xs font-bold text-slate-500 uppercase mt-2 block">Voice AI Latency</span>
-                </div>
-                <div className="bg-white border border-slate-200 p-6 rounded-xl text-center">
-                  <span className="text-4xl font-extrabold text-indigo-600 block">60%</span>
-                  <span className="text-xs font-bold text-slate-500 uppercase mt-2 block">Reduction in Audit Time</span>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      {/* Testimonials */}
-      <section className="py-20 bg-slate-50 text-slate-900 border-y border-slate-200">
-        <div className="container-site">
-          <div className="mx-auto max-w-3xl text-center mb-16">
-            <span className="text-xs font-bold uppercase tracking-widest text-indigo-600">Client Reviews</span>
-            <h2 className="font-display text-4xl font-extrabold text-slate-900 mt-2">
-              Feedback from Melbourne Business Leaders
-            </h2>
-            <p className="mt-4 text-slate-600">
-              Trusted by enterprise teams, startup founders, and operations leads across Melbourne.
-            </p>
-          </div>
-          <div className="grid gap-8 md:grid-cols-2 lg:grid-cols-3 max-w-6xl mx-auto">
-            {testimonials.map((t, idx) => (
-              <div className="bg-white border border-slate-200 p-6 rounded-xl shadow-sm flex flex-col justify-between" key={idx}>
-                <p className="text-slate-600 text-sm italic leading-relaxed mb-6">
-                  &ldquo;{t.quote}&rdquo;
-                </p>
-                <div>
-                  <h4 className="font-bold text-slate-900 text-base">{t.author}</h4>
-                  <span className="text-xs text-slate-500 block">{t.role}</span>
-                  <span className="text-xs font-semibold text-indigo-600 mt-1 block">{t.company}</span>
-                </div>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
+      <CityEngineeringProof city="Melbourne" regionLabel="Victoria & Australia" />
 
       {/* Factual Benchmarks Block */}
       <FactualDensityBlock

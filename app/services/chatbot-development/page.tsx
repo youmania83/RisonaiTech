@@ -535,6 +535,12 @@ export default function ChatbotDevelopmentPage() {
                 title: "WhatsApp Automation",
                 desc: "Production WhatsApp automation beyond basic chatbots — CRM sync, lead pipelines, broadcast campaigns.",
               },
+              {
+                href: "/research/enterprise-ai-agents-cx-statistics-2026",
+                tag: "Research",
+                title: "2026 Enterprise AI & CX Statistics",
+                desc: "42 verified statistics on enterprise AI adoption, support resolution rates, and ROI.",
+              },
             ].map((item) => (
               <Link
                 key={item.href}

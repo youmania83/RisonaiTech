@@ -4,9 +4,9 @@ import { ArrowRight, Calendar, Clock } from "lucide-react";
 import { breadcrumbSchema, graph } from "@/lib/seo";
 
 export const metadata: Metadata = {
-  title: { absolute: "AI Automation Blog — 2026 Guides on AI Agents, Chatbots & Workflows | RisonAI Tech" },
+  title: { absolute: "AI Automation Blog — 2026 Guides & Architecture | RisonAI Tech" },
   description:
-    "Practical 2026 guides on AI automation, agentic AI agents, WhatsApp chatbots, voice AI, AI resume screening & GEO optimization for Indian businesses — written by engineers who ship production systems.",
+    "2026 engineering guides on AI automation, autonomous agents, WhatsApp chatbots, voice AI, AI resume screening & GEO for businesses.",
   alternates: { canonical: "/blog" },
   authors: [{ name: "Yogesh Kumar Wadhwa", url: "https://risonaitech.com/about" }],
   openGraph: {
@@ -285,16 +285,21 @@ export default function BlogPage() {
         <div className="container-site">
           <div className="mx-auto max-w-3xl">
             <p className="mb-8 text-sm leading-relaxed text-slate-500 border-b border-slate-200/50 pb-8">
-              Over 17 guides covering{" "}
+              Engineering guides covering{" "}
               <Link href="/services/ai-automation" className="text-indigo-600 underline underline-offset-2 hover:text-indigo-800">AI automation</Link>,{" "}
               <Link href="/services/ai-agent" className="text-indigo-600 underline underline-offset-2 hover:text-indigo-800">agentic AI agents</Link>,{" "}
               <Link href="/services/whatsapp-automation" className="text-indigo-600 underline underline-offset-2 hover:text-indigo-800">WhatsApp automation</Link>,{" "}
               <Link href="/services/chatbot-development" className="text-indigo-600 underline underline-offset-2 hover:text-indigo-800">chatbot development</Link>,{" "}
               <Link href="/services/resume-screening" className="text-indigo-600 underline underline-offset-2 hover:text-indigo-800">AI resume screening</Link>,{" "}
-              and more — written by engineers who deploy these systems for Indian businesses.
+              and benchmark research in{" "}
+              <Link href="/research/enterprise-ai-agents-cx-statistics-2026" className="text-indigo-600 underline underline-offset-2 hover:text-indigo-800">2026 Enterprise AI CX Stats</Link>{" "}
+              and{" "}
+              <Link href="/research/ai-recruitment-hiring-statistics-2026" className="text-indigo-600 underline underline-offset-2 hover:text-indigo-800">2026 AI Recruitment Stats</Link>.
             </p>
             <div className="grid gap-6">
-            {posts.map((post) => (
+            {posts
+              .filter((post) => !("draft" in post && post.draft))
+              .map((post) => (
               <Link
                 key={post.slug}
                 href={`/blog/${post.slug}`}
@@ -311,11 +316,6 @@ export default function BlogPage() {
                   >
                     {post.category}
                   </span>
-                  {"draft" in post && post.draft && (
-                    <span className="text-[10px] font-bold uppercase tracking-wider px-2 py-0.5 rounded bg-amber-50 text-amber-700 border border-amber-200">
-                      Draft
-                    </span>
-                  )}
                   <span className="flex items-center gap-1.5 text-xs text-slate-400">
                     <Calendar size={11} />
                     {new Date(post.date).toLocaleDateString("en-IN", {

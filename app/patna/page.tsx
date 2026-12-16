@@ -9,7 +9,7 @@ import {
 } from "@/lib/seo";
 
 export const metadata: Metadata = {
-  title: "AI Automation & SaaS Development in Patna — RisonAI Tech",
+  title: { absolute: "AI Automation & SaaS Development in Patna | RisonAI Tech" },
   description:
     "RisonAI Tech builds AI automation, SaaS products, WhatsApp chatbots, and CRM systems for Patna businesses, Bihar startups, and education-sector enterprises. Fixed-price delivery from ₹30,000.",
   alternates: { canonical: "/patna" },
@@ -30,31 +30,30 @@ export const metadata: Metadata = {
 
 const localSchema = {
   "@context": "https://schema.org",
-  "@type": "LocalBusiness",
-  "@id": "https://risonaitech.com/patna#localbusiness",
+  "@type": ["Service", "ProfessionalService"],
+  "@id": "https://risonaitech.com/patna#service",
   name: "RisonAI Tech — Patna Services",
   url: "https://risonaitech.com/patna",
-  telephone: "+919050486448",
-  email: "hello@risonaitech.com",
+  provider: {
+    "@type": "Organization",
+    "@id": "https://risonaitech.com/#organization",
+    name: "RisonAI Tech",
+    telephone: "+919050486448",
+    email: "hello@risonaitech.com",
+    address: {
+      "@type": "PostalAddress",
+      streetAddress: "196, Ground Floor, New RK Puram",
+      addressLocality: "Panipat",
+      addressRegion: "Haryana",
+      postalCode: "132103",
+      addressCountry: "IN",
+    },
+  },
   description:
     "AI automation, SaaS development, CRM, and chatbot services for Patna businesses, coaching institutes, and Bihar enterprises — delivered remotely from RisonAI Tech's Panipat headquarters.",
   areaServed: {
     "@type": "City",
     name: "Patna",
-    "@id": "https://en.wikipedia.org/wiki/Patna",
-  },
-  address: {
-    "@type": "PostalAddress",
-    streetAddress: "196, Ground Floor, New RK Puram",
-    addressLocality: "Panipat",
-    addressRegion: "Haryana",
-    postalCode: "132103",
-    addressCountry: "IN",
-  },
-  geo: {
-    "@type": "GeoCoordinates",
-    latitude: 25.5941,
-    longitude: 85.1376,
   },
 };
 

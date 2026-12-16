@@ -26,7 +26,7 @@ export const metadata: Metadata = {
       "AI Case Studies & Technical Architecture Whitepapers | RisonAI Tech",
   },
   description:
-    "Production engineering case studies detailing system architecture diagrams, LangGraph agent pipelines, prompt guardrails, and PostgreSQL schemas for DocBooking, Expreality, and enterprise AIOps.",
+    "Engineering case studies with system architecture diagrams, LangGraph pipelines, prompt guardrails, and PostgreSQL schemas for DocBooking, Expreality, and AIOps.",
   alternates: { canonical: "/case-studies" },
   authors: [{ name: "Yogesh Kumar Wadhwa", url: "https://risonaitech.com/about" }],
   openGraph: {

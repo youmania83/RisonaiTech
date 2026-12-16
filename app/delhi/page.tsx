@@ -30,31 +30,30 @@ export const metadata: Metadata = {
 
 const localSchema = {
   "@context": "https://schema.org",
-  "@type": "LocalBusiness",
-  "@id": "https://risonaitech.com/delhi#localbusiness",
+  "@type": ["Service", "ProfessionalService"],
+  "@id": "https://risonaitech.com/delhi#service",
   name: "RisonAI Tech — Delhi Services",
   url: "https://risonaitech.com/delhi",
-  telephone: "+919050486448",
-  email: "hello@risonaitech.com",
+  provider: {
+    "@type": "Organization",
+    "@id": "https://risonaitech.com/#organization",
+    name: "RisonAI Tech",
+    telephone: "+919050486448",
+    email: "hello@risonaitech.com",
+    address: {
+      "@type": "PostalAddress",
+      streetAddress: "196, Ground Floor, New RK Puram",
+      addressLocality: "Panipat",
+      addressRegion: "Haryana",
+      postalCode: "132103",
+      addressCountry: "IN",
+    },
+  },
   description:
     "AI automation, SaaS, CRM, and chatbot development services for Delhi businesses, delivered remotely from RisonAI Tech's Panipat headquarters.",
   areaServed: {
     "@type": "City",
     name: "Delhi",
-    "@id": "https://en.wikipedia.org/wiki/Delhi",
-  },
-  address: {
-    "@type": "PostalAddress",
-    streetAddress: "196, Ground Floor, New RK Puram",
-    addressLocality: "Panipat",
-    addressRegion: "Haryana",
-    postalCode: "132103",
-    addressCountry: "IN",
-  },
-  geo: {
-    "@type": "GeoCoordinates",
-    latitude: 28.6139,
-    longitude: 77.209,
   },
 };
 

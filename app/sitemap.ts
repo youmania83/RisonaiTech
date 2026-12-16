@@ -25,8 +25,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
         if (fs.existsSync(pagePath)) {
           const pageContent = fs.readFileSync(pagePath, "utf-8");
-          // Skip pages that are just permanent redirects (legacy redirect pages)
-          if (pageContent.includes("permanentRedirect") || pageContent.includes("redirect(")) {
+          // Skip redirect stubs and explicitly noindexed pages (e.g. unpublished drafts)
+          if (
+            pageContent.includes("permanentRedirect") ||
+            pageContent.includes("redirect(") ||
+            /index:\s*false/.test(pageContent)
+          ) {
             continue;
           }
 

@@ -9,7 +9,7 @@ import {
 } from "@/lib/seo";
 
 export const metadata: Metadata = {
-  title: "AI Automation & SaaS Development in New Jersey — RisonAI Tech",
+  title: { absolute: "AI Automation & SaaS Development in New Jersey | RisonAI Tech" },
   description:
     "RisonAI Tech builds AI automation, SaaS products, healthcare tech, and enterprise chatbot systems for New Jersey startups and pharma/biotech companies. Fixed-price delivery from $539.",
   alternates: { canonical: "/new-jersey" },
@@ -30,31 +30,30 @@ export const metadata: Metadata = {
 
 const localSchema = {
   "@context": "https://schema.org",
-  "@type": "ProfessionalService",
+  "@type": ["Service", "ProfessionalService"],
   "@id": "https://risonaitech.com/new-jersey#service",
   name: "RisonAI Tech — New Jersey Services",
   url: "https://risonaitech.com/new-jersey",
-  telephone: "+919050486448",
-  email: "hello@risonaitech.com",
+  provider: {
+    "@type": "Organization",
+    "@id": "https://risonaitech.com/#organization",
+    name: "RisonAI Tech",
+    telephone: "+919050486448",
+    email: "hello@risonaitech.com",
+    address: {
+      "@type": "PostalAddress",
+      streetAddress: "196, Ground Floor, New RK Puram",
+      addressLocality: "Panipat",
+      addressRegion: "Haryana",
+      postalCode: "132103",
+      addressCountry: "IN",
+    },
+  },
   description:
     "AI automation, SaaS development, and enterprise chatbot services for New Jersey pharma, healthcare, and technology companies, delivered remotely by RisonAI Tech.",
   areaServed: {
-    "@type": "State",
+    "@type": "City",
     name: "New Jersey",
-    "@id": "https://en.wikipedia.org/wiki/New_Jersey",
-  },
-  address: {
-    "@type": "PostalAddress",
-    streetAddress: "196, Ground Floor, New RK Puram",
-    addressLocality: "Panipat",
-    addressRegion: "Haryana",
-    postalCode: "132103",
-    addressCountry: "IN",
-  },
-  geo: {
-    "@type": "GeoCoordinates",
-    latitude: 40.0583,
-    longitude: -74.4057,
   },
 };
 

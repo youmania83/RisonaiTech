@@ -9,12 +9,12 @@ last_updated: "2026-11-18"
 RisonAI Tech builds custom AI workflows, chatbots, and SaaS platforms for businesses in Chennai, India.
 
 ### Target Industries
-- **undefined**: undefined
-- **undefined**: undefined
-- **undefined**: undefined
-- **undefined**: undefined
-- **undefined**: undefined
-- **undefined**: undefined
+- **IT & SaaS Startups**: SaaS startups on OMR and Tidel Park automate support tickets, customer success workflows, and developer documentation search.
+- **Automotive & Mfg**: Industrial units in Guindy and Ambattur automate B2B dealer communications, order status checks, and shipping notifications.
+- **Healthcare & Research**: Hospitals in Chennai automate patient scheduling, intake documentations, and lab updates under strict compliance guidelines.
+- **Real Estate & Dev**: Developers in Adyar and Nungambakkam qualify buyer budgets and schedule property viewings automatically.
+- **Retail & Consumer Goods**: E-commerce brands in Chennai automate order updates, inventory queries, refund tickets, and cart recovery templates.
+- **Logistics & Transport**: Shipping hubs near Chennai Port automate container tracking, driver schedules, and supplier notifications over WhatsApp.
 
 ### Local Coverage & Districts
 We serve clients across key districts including: OMR, Guindy, Tidel Park, Siruseri, Nungambakkam, Adyar.

@@ -9,12 +9,12 @@ last_updated: "2026-11-18"
 RisonAI Tech builds custom AI workflows, chatbots, and SaaS platforms for businesses in Austin, USA.
 
 ### Target Industries
-- **undefined**: undefined
-- **undefined**: undefined
-- **undefined**: undefined
-- **undefined**: undefined
-- **undefined**: undefined
-- **undefined**: undefined
+- **Tech Startups & SaaS**: Startups in Silicon Hills automate client onboarding, feature walk-throughs, and ticket triages, scaling operations without additional headcount.
+- **Real Estate & Dev**: Developers in The Domain and East Austin qualify residential buyer parameters and schedule site visits automatically.
+- **Healthcare & Biotech**: Medical startups in Austin automate appointment scheduling, pre-visit instructions, and client intake documentation.
+- **Retail & E-commerce**: Austin e-commerce brands automate customer package tracking, checkout recovery codes, and retail size-guide answers.
+- **Finance & Wealth**: Financial planners in West Lake Hills automate investor reporting summaries, document audits, and portfolio queries.
+- **Hospitality & Tourism**: Boutique stays on South Congress automate room booking, concierge FAQs, and guest checkout details over WhatsApp.
 
 ### Local Coverage & Districts
 We serve clients across key districts including: Downtown, Silicon Hills, The Domain, East Austin, West Lake Hills, South Congress.

@@ -9,7 +9,7 @@ import {
 } from "@/lib/seo";
 
 export const metadata: Metadata = {
-  title: "AI Automation & SaaS Development in London — RisonAI Tech",
+  title: { absolute: "AI Automation & SaaS Development in London | RisonAI Tech" },
   description:
     "RisonAI Tech builds AI automation, SaaS products, and enterprise chatbot systems for London startups and enterprises. Production-grade delivery from £449.",
   alternates: { canonical: "/london" },
@@ -30,31 +30,30 @@ export const metadata: Metadata = {
 
 const localSchema = {
   "@context": "https://schema.org",
-  "@type": "ProfessionalService",
+  "@type": ["Service", "ProfessionalService"],
   "@id": "https://risonaitech.com/london#service",
   name: "RisonAI Tech — London Services",
   url: "https://risonaitech.com/london",
-  telephone: "+919050486448",
-  email: "hello@risonaitech.com",
+  provider: {
+    "@type": "Organization",
+    "@id": "https://risonaitech.com/#organization",
+    name: "RisonAI Tech",
+    telephone: "+919050486448",
+    email: "hello@risonaitech.com",
+    address: {
+      "@type": "PostalAddress",
+      streetAddress: "196, Ground Floor, New RK Puram",
+      addressLocality: "Panipat",
+      addressRegion: "Haryana",
+      postalCode: "132103",
+      addressCountry: "IN",
+    },
+  },
   description:
     "AI automation, SaaS development, and enterprise chatbot services for London fintech, enterprise, and startup companies, delivered remotely by RisonAI Tech.",
   areaServed: {
     "@type": "City",
     name: "London",
-    "@id": "https://en.wikipedia.org/wiki/London",
-  },
-  address: {
-    "@type": "PostalAddress",
-    streetAddress: "196, Ground Floor, New RK Puram",
-    addressLocality: "Panipat",
-    addressRegion: "Haryana",
-    postalCode: "132103",
-    addressCountry: "IN",
-  },
-  geo: {
-    "@type": "GeoCoordinates",
-    latitude: 51.5074,
-    longitude: -0.1278,
   },
 };
 

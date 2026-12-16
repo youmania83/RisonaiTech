@@ -33,6 +33,7 @@ import {
 } from "lucide-react";
 import PriceTag from "@/components/PriceTag";
 import FactualDensityBlock from "@/components/FactualDensityBlock";
+import CityEngineeringProof from "@/components/CityEngineeringProof";
 import {
   breadcrumbSchema,
   placeSchema,
@@ -129,38 +130,6 @@ const processSteps = [
   { name: "Support", text: "We review logs, optimize retrieval search metrics, and update data chunks during a 60-day support window." },
 ];
 
-const testimonials = [
-  {
-    quote: "RisonAI Tech completely automated our customer support and booking pipelines. The WhatsApp bot handles 75% of routine questions, allowing our wealth management team in BKC to focus purely on portfolio management.",
-    author: "Sanjay Deshmukh",
-    role: "COO",
-    company: "Deshmukh Capital Advisors (BKC, Mumbai)",
-  },
-  {
-    quote: "We were struggling to manage B2C leads from property portals in Thane. The AI sales assistant built by RisonAI qualifies prospects in 90 seconds and schedules visits. Our sales conversion rate grew by 240%.",
-    author: "Priya Nair",
-    role: "Head of Marketing",
-    company: "Nair Realty & Developers (Mumbai)",
-  },
-  {
-    quote: "Our media house in Andheri East automated video metadata tagging and subtitle generation using their AI pipelines. What used to take a team of three editors is now done in 2 minutes with 98% accuracy.",
-    author: "Rohan Sawant",
-    role: "Creative Director",
-    company: "Sawant Media Networks (Andheri East, Mumbai)",
-  },
-  {
-    quote: "We automated B2B procurement queries and dispatch updates for our e-commerce logistics hub in Vikhroli. RisonAI's n8n integration connects our Shopify store to our logistics database seamlessly.",
-    author: "Ananya Mehta",
-    role: "Director of Operations",
-    company: "Tricity Express Logistics (Mumbai)",
-  },
-  {
-    quote: "The team at RisonAI built a custom RAG chatbot for our SaaS onboarding. It acts as an in-app helper and has reduced customer support tickets by 65%. Handing over the source code was a huge plus.",
-    author: "Vikram Shenoy",
-    role: "Co-Founder",
-    company: "ZenFlow Tech (Powai Startup Cluster, Mumbai)",
-  },
-];
 
 const faqs = [
   {
@@ -307,32 +276,30 @@ const factualBenchmarks = [
 // Schema Definitions
 const localBusinessSchemaData = {
   "@context": "https://schema.org",
-  "@type": ["LocalBusiness", "ProfessionalService"],
-  "@id": "https://risonaitech.com/mumbai#localbusiness",
-  name: "RisonAI Tech — AI Automation Mumbai",
+  "@type": ["Service", "ProfessionalService"],
+  "@id": "https://risonaitech.com/mumbai#service",
+  name: "AI Automation Services in Mumbai",
   url: "https://risonaitech.com/mumbai",
-  telephone: "+919050486448",
-  email: "hello@risonaitech.com",
+  provider: {
+    "@type": "Organization",
+    "@id": "https://risonaitech.com/#organization",
+    name: "RisonAI Tech",
+    telephone: "+919050486448",
+    email: "hello@risonaitech.com",
+    address: {
+      "@type": "PostalAddress",
+      streetAddress: "196, Ground Floor, New RK Puram",
+      addressLocality: "Panipat",
+      addressRegion: "Haryana",
+      postalCode: "132103",
+      addressCountry: "IN",
+    },
+  },
   description:
     "Custom AI chatbot development, n8n workflow automation, and voice AI calling agents for enterprises in Mumbai, Navi Mumbai, and Thane.",
   areaServed: [
-    { "@type": "City", name: "Mumbai" },
-    { "@type": "City", name: "Navi Mumbai" },
-    { "@type": "City", name: "Thane" },
+    { "@type": "City", name: "Mumbai" }
   ],
-  address: {
-    "@type": "PostalAddress",
-    streetAddress: "Bandra Kurla Complex, Andheri East, Powai",
-    addressLocality: "Mumbai",
-    addressRegion: "Maharashtra",
-    postalCode: "400051",
-    addressCountry: "IN",
-  },
-  geo: {
-    "@type": "GeoCoordinates",
-    latitude: 19.0760,
-    longitude: 72.8777,
-  },
 };
 
 const pageSchema = graph(
@@ -717,81 +684,7 @@ export default function MumbaiAIAutomationPage() {
         </div>
       </section>
 
-      {/* Case Study Section */}
-      <section className="py-20 bg-white text-slate-900">
-        <div className="container-site">
-          <div className="mx-auto max-w-3xl text-center mb-16">
-            <span className="text-xs font-bold uppercase tracking-widest text-indigo-600">Case Study</span>
-            <h2 className="font-display text-4xl font-extrabold text-slate-900 mt-2">
-              AI Integration Case Study: Mumbai Wealth Partners
-            </h2>
-            <p className="mt-4 text-slate-600">
-              See how a wealth management firm in BKC automated client onboarding and KYC document ingestion.
-            </p>
-          </div>
-          <div className="mx-auto max-w-4xl rounded-2xl border border-slate-200 bg-slate-50 p-8 shadow-sm">
-            <div className="grid gap-8 md:grid-cols-2 items-center">
-              <div>
-                <h3 className="text-2xl font-bold text-slate-900 mb-4">The Challenge</h3>
-                <p className="text-slate-600 leading-relaxed text-sm mb-4">
-                  Mumbai Wealth Partners, based in Bandra Kurla Complex, spent hours manually verifying client tax records, proof of address files, and income statements. The compliance review process took an average of 4 business days per client, causing significant onboarding delays and dropping conversions on high-intent lead campaigns.
-                </p>
-                <h3 className="text-2xl font-bold text-slate-900 mb-4">The Solution</h3>
-                <p className="text-slate-600 leading-relaxed text-sm">
-                  RisonAI Tech designed a custom document parsing pipeline. A context-aware WhatsApp and web interface allowed clients to upload KYC files. Utilizing OCR and secure pgvector RAG databases, the AI audited interest certificates, cross-verified compliance lists, and logged structured customer data into their Zoho CRM, flagging discrepancies for human review.
-                </p>
-              </div>
-              <div className="grid grid-cols-2 gap-4">
-                <div className="bg-white border border-slate-200 p-6 rounded-xl text-center">
-                  <span className="text-4xl font-extrabold text-indigo-600 block">75%</span>
-                  <span className="text-xs font-bold text-slate-500 uppercase mt-2 block">Support Ticket Deflection</span>
-                </div>
-                <div className="bg-white border border-slate-200 p-6 rounded-xl text-center">
-                  <span className="text-4xl font-extrabold text-indigo-600 block">240%</span>
-                  <span className="text-xs font-bold text-slate-500 uppercase mt-2 block">Increase in Leads</span>
-                </div>
-                <div className="bg-white border border-slate-200 p-6 rounded-xl text-center">
-                  <span className="text-4xl font-extrabold text-indigo-600 block">1.5s</span>
-                  <span className="text-xs font-bold text-slate-500 uppercase mt-2 block">Voice AI Latency</span>
-                </div>
-                <div className="bg-white border border-slate-200 p-6 rounded-xl text-center">
-                  <span className="text-4xl font-extrabold text-indigo-600 block">60%</span>
-                  <span className="text-xs font-bold text-slate-500 uppercase mt-2 block">Reduction in Audit Time</span>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      {/* Testimonials */}
-      <section className="py-20 bg-slate-50 text-slate-900 border-y border-slate-200">
-        <div className="container-site">
-          <div className="mx-auto max-w-3xl text-center mb-16">
-            <span className="text-xs font-bold uppercase tracking-widest text-indigo-600">Client Reviews</span>
-            <h2 className="font-display text-4xl font-extrabold text-slate-900 mt-2">
-              Feedback from Mumbai Business Leaders
-            </h2>
-            <p className="mt-4 text-slate-600">
-              Trusted by enterprise teams, startup founders, and operations leads across MMR.
-            </p>
-          </div>
-          <div className="grid gap-8 md:grid-cols-2 lg:grid-cols-3 max-w-6xl mx-auto">
-            {testimonials.map((t, idx) => (
-              <div className="bg-white border border-slate-200 p-6 rounded-xl shadow-sm flex flex-col justify-between" key={idx}>
-                <p className="text-slate-600 text-sm italic leading-relaxed mb-6">
-                  &ldquo;{t.quote}&rdquo;
-                </p>
-                <div>
-                  <h4 className="font-bold text-slate-900 text-base">{t.author}</h4>
-                  <span className="text-xs text-slate-500 block">{t.role}</span>
-                  <span className="text-xs font-semibold text-indigo-600 mt-1 block">{t.company}</span>
-                </div>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
+      <CityEngineeringProof city="Mumbai" regionLabel="Maharashtra & India" />
 
       {/* Factual Benchmarks Block */}
       <FactualDensityBlock

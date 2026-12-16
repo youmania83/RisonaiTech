@@ -9,12 +9,12 @@ last_updated: "2026-11-18"
 RisonAI Tech builds custom AI workflows, chatbots, and SaaS platforms for businesses in Pune, India.
 
 ### Target Industries
-- **undefined**: undefined
-- **undefined**: undefined
-- **undefined**: undefined
-- **undefined**: undefined
-- **undefined**: undefined
-- **undefined**: undefined
+- **IT & SaaS Startups**: Software developers in Hinjawadi and Baner automate client onboarding, support ticket triage, and developer documentation searches.
+- **Automotive & Mfg**: Manufacturing units in Chakan and Pimpri automate B2B dealer communications, order status, and dispatch schedules over WhatsApp.
+- **Real Estate & Dev**: Developers in Viman Nagar and Koregaon Park qualify lead budgets and schedule site tours directly into sales calendars.
+- **Retail & E-commerce**: E-commerce brands in Pune automate retail support, package tracking updates, cart recovery codes, and refund tickets.
+- **Healthcare & Clinics**: Hospitals and dental clinics in Pune automate patient booking, pre-visit instructions, and intake document collections.
+- **Logistics & Transport**: Logistics operations near Pune automate driver check-ins, delivery updates, and supplier notifications over WhatsApp.
 
 ### Local Coverage & Districts
 We serve clients across key districts including: Hinjawadi, Magarpatta, Baner, Viman Nagar, Koregaon Park, Senapati Bapat Road.

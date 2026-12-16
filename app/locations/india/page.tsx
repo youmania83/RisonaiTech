@@ -8,9 +8,9 @@ import {
 } from "@/lib/seo";
 
 export const metadata: Metadata = {
-  title: "AI Automation & SaaS Development Company in India — RisonAI Tech",
+  title: { absolute: "AI Automation & SaaS Development Across India | RisonAI Tech" },
   description:
-    "RisonAI Tech is an AI automation and SaaS development company serving clients across India. Healthcare, real estate, startups, and SMBs. Remote delivery. Projects from ₹30,000.",
+    "AI automation and SaaS engineering for businesses across India — healthcare, real estate, startups, and SMBs. Remote-first delivery from ₹30,000.",
   alternates: { canonical: "/locations/india" },
   openGraph: {
     title: "AI Automation & SaaS Development Across India | RisonAI Tech",

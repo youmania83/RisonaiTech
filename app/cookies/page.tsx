@@ -4,9 +4,9 @@ import { Cookie, ShieldCheck, Settings2 } from "lucide-react";
 import CookieSettingsTrigger from "@/components/CookieSettingsTrigger";
 
 export const metadata: Metadata = {
-  title: "Cookies Policy | Risonai Tech",
+  title: "Cookies Policy",
   description:
-    "Cookies policy for Risonai Tech. Learn about the cookies, tracking technologies, and Google Consent Mode v2 controls on risonaitech.com and how to manage your preferences.",
+    "Cookies policy for RisonAI Tech explaining essential cookies, analytics, and Google Consent Mode v2 controls on risonaitech.com.",
   alternates: { canonical: "/cookies" },
 };
 

@@ -129,7 +129,7 @@ const nextConfig: NextConfig = {
           },
         ],
       },
-      // Prevent search engine indexing of LLM metadata files
+      // Prevent search engine indexing of LLM metadata and markdown shadow files
       {
         source: "/llms.txt",
         headers: [
@@ -141,6 +141,33 @@ const nextConfig: NextConfig = {
       },
       {
         source: "/llms-full.txt",
+        headers: [
+          {
+            key: "X-Robots-Tag",
+            value: "noindex, nofollow",
+          },
+        ],
+      },
+      {
+        source: "/index.md",
+        headers: [
+          {
+            key: "X-Robots-Tag",
+            value: "noindex, nofollow",
+          },
+        ],
+      },
+      {
+        source: "/:path*/index.md",
+        headers: [
+          {
+            key: "X-Robots-Tag",
+            value: "noindex, nofollow",
+          },
+        ],
+      },
+      {
+        source: "/directory-copy/:path*",
         headers: [
           {
             key: "X-Robots-Tag",

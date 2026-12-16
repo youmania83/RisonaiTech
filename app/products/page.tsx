@@ -10,7 +10,7 @@ import CTA from "@/components/CTA";
 export const metadata: Metadata = {
   title: { absolute: "Our Products — DocBooking & Expreality | RisonAI Tech" },
   description:
-    "RisonAI Tech has built DocBooking (AI clinic management SaaS for healthcare) and Expreality (property intelligence platform for real estate). In-house products shipped to production.",
+    "DocBooking (AI clinic management SaaS) and Expreality (real estate intelligence platform) engineered and shipped in-house by RisonAI Tech.",
   alternates: { canonical: "/products" },
   authors: [{ name: "Yogesh Kumar Wadhwa", url: "https://risonaitech.com/about" }],
   openGraph: {
@@ -28,9 +28,49 @@ export const metadata: Metadata = {
   },
 };
 
+const productsSchema = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://risonaitech.com/products#docbooking",
+      name: "DocBooking",
+      applicationCategory: "HealthApplication",
+      operatingSystem: "Web",
+      url: "https://docbooking.in",
+      description:
+        "AI healthcare clinic booking, patient intake, and WhatsApp follow-up SaaS platform engineered in-house by RisonAI Tech.",
+      creator: {
+        "@type": "Organization",
+        "@id": "https://risonaitech.com/#organization",
+        name: "RisonAI Tech",
+      },
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://risonaitech.com/products#expreality",
+      name: "Expreality",
+      applicationCategory: "BusinessApplication",
+      operatingSystem: "Web",
+      url: "https://risonaitech.com/products",
+      description:
+        "Real estate intelligence and AI location-scoring SaaS platform built for residential and commercial brokerage workflows.",
+      creator: {
+        "@type": "Organization",
+        "@id": "https://risonaitech.com/#organization",
+        name: "RisonAI Tech",
+      },
+    },
+  ],
+};
+
 export default function ProductsPage() {
   return (
     <>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(productsSchema) }}
+      />
       {/* Header */}
       <section className="pb-16 pt-36 bg-mesh" style={{ backgroundColor: "#05070F" }}>
         <div className="container-site">
@@ -129,6 +169,45 @@ export default function ProductsPage() {
                 </Reveal>
               );
             })}
+          </div>
+        </div>
+      </section>
+
+      {/* Engineering Standards Across In-House Platforms */}
+      <section className="py-16 border-t border-white/10" style={{ backgroundColor: "#05070F" }}>
+        <div className="container-site">
+          <div className="mx-auto max-w-4xl">
+            <h2 className="font-display text-2xl font-bold text-white sm:text-3xl">
+              How Our Production Platforms Prove Client Delivery
+            </h2>
+            <p className="mt-3 text-sm leading-relaxed text-white/65">
+              Rather than building speculative prototypes, RisonAI Tech runs commercial SaaS platforms in production before adapting the underlying architecture for enterprise clients. Every client platform inherits battle-tested patterns for authentication, multi-tenant data isolation, webhook reliability, WhatsApp Business API messaging, and LLM retrieval guardrails.
+            </p>
+            <div className="mt-8 grid gap-6 md:grid-cols-2">
+              <div className="rounded-xl border border-white/10 bg-white/5 p-6">
+                <h3 className="text-lg font-bold text-white">DocBooking — Healthcare SaaS Architecture</h3>
+                <p className="mt-2 text-sm leading-relaxed text-white/65">
+                  Multi-clinic scheduling, automated patient pre-intake via WhatsApp, appointment reminder workflows, and clinic operations dashboards engineered for active medical practices in India.
+                </p>
+              </div>
+              <div className="rounded-xl border border-white/10 bg-white/5 p-6">
+                <h3 className="text-lg font-bold text-white">Expreality — PropTech Intelligence Stack</h3>
+                <p className="mt-2 text-sm leading-relaxed text-white/65">
+                  AI-assisted micro-market scoring, structured property data indexing, instant buyer lead triage, and automated CRM synchronization built for high-volume real estate teams.
+                </p>
+              </div>
+            </div>
+            <div className="mt-8 flex flex-wrap gap-3">
+              <Link href="/case-studies" className="btn-outline text-sm">
+                Read Architecture Case Studies
+              </Link>
+              <Link href="/services/saas-development" className="btn-outline text-sm">
+                Custom SaaS Engineering Services
+              </Link>
+              <Link href="/tools/ai-search-audit" className="btn-outline text-sm">
+                Try Free AI Search Visibility Tool
+              </Link>
+            </div>
           </div>
         </div>
       </section>

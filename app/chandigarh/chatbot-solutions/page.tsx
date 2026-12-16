@@ -32,6 +32,7 @@ import {
 } from "lucide-react";
 import PriceTag from "@/components/PriceTag";
 import FactualDensityBlock from "@/components/FactualDensityBlock";
+import CityEngineeringProof from "@/components/CityEngineeringProof";
 import {
   breadcrumbSchema,
   placeSchema,
@@ -42,7 +43,7 @@ import {
 
 // 1 & 2. Metadata Configuration
 export const metadata: Metadata = {
-  title: "Chatbot Solutions in Chandigarh | AI Bots by RisonAI Tech",
+  title: { absolute: "Chatbot Solutions in Chandigarh | AI Bots by RisonAI Tech" },
   description:
     "RisonAI Tech builds custom AI chatbot solutions in Chandigarh. Website & WhatsApp bots, CRM integration, and 24/7 support. Get a free demo!",
   alternates: { canonical: "/chandigarh/chatbot-solutions" },
@@ -153,38 +154,6 @@ const processSteps = [
   { name: "Support", text: "We provide a 60-day post-launch optimization window to review logs, tune prompts, and refine vector data chunks." },
 ];
 
-const testimonials = [
-  {
-    quote: "RisonAI Tech built our patient intake and booking WhatsApp assistant in 4 weeks. It handles 80% of routine inquiries, allowing our receptionists to focus on critical patient care. Our booking numbers grew by 35% in three months.",
-    author: "Dr. Sandeep Sharma",
-    role: "Director",
-    company: "Tricity Dental Group (Sector 34, Chandigarh)",
-  },
-  {
-    quote: "Our real estate leads from Zirakpur and Mohali property campaigns were leaking because sales agents took hours to respond. RisonAI's CRM-integrated lead qualifying bot responded within seconds, qualifying intent and booking site visits. Conversion tripled.",
-    author: "Amit Bansal",
-    role: "Managing Partner",
-    company: "Bansal Infra Heights (Mohali)",
-  },
-  {
-    quote: "We automate B2B distributor communications for our manufacturing unit using their WhatsApp chatbot. Distributors check live stock availability, place orders, and download invoices in seconds. Highly recommended for Industrial Area businesses.",
-    author: "Harpreet Singh",
-    role: "Operations Lead",
-    company: "AgroTech Components (Industrial Area, Chandigarh)",
-  },
-  {
-    quote: "As an EdTech coaching center in Sector 15, handling admissions queries was overwhelming. The WhatsApp bot handles fee FAQs, syllabus inquiries, and even sends mock test samples. It has completely transformed our admissions desk.",
-    author: "Neha Malhotra",
-    role: "Founder",
-    company: "BrightMind Academy (Chandigarh)",
-  },
-  {
-    quote: "We deployed their website conversion bot on our SaaS landing page. It qualifies visitors based on their budget and team size, and schedules a call with our IT Park sales team. It performs 3x better than any static lead form we've used.",
-    author: "Rohan Kapoor",
-    role: "Head of Growth",
-    company: "Expreality Tech (IT Park, Chandigarh)",
-  },
-];
 
 const faqs = [
   {
@@ -311,33 +280,30 @@ const factualBenchmarks = [
 // Schema definitions
 const localBusinessSchemaData = {
   "@context": "https://schema.org",
-  "@type": ["LocalBusiness", "ProfessionalService"],
-  "@id": "https://risonaitech.com/chandigarh/chatbot-solutions#localbusiness",
-  name: "RisonAI Tech — Chatbot Solutions Chandigarh",
+  "@type": ["Service", "ProfessionalService"],
+  "@id": "https://risonaitech.com/chandigarh/chatbot-solutions#service",
+  name: "AI Automation Services in Chandigarh",
   url: "https://risonaitech.com/chandigarh/chatbot-solutions",
-  telephone: "+919050486448",
-  email: "hello@risonaitech.com",
+  provider: {
+    "@type": "Organization",
+    "@id": "https://risonaitech.com/#organization",
+    name: "RisonAI Tech",
+    telephone: "+919050486448",
+    email: "hello@risonaitech.com",
+    address: {
+      "@type": "PostalAddress",
+      streetAddress: "196, Ground Floor, New RK Puram",
+      addressLocality: "Panipat",
+      addressRegion: "Haryana",
+      postalCode: "132103",
+      addressCountry: "IN",
+    },
+  },
   description:
     "Custom AI chatbot development, WhatsApp automation, and conversational AI solutions for businesses in Chandigarh, Mohali, Panchkula, and the Tricity region.",
   areaServed: [
-    { "@type": "City", name: "Chandigarh" },
-    { "@type": "City", name: "Mohali" },
-    { "@type": "City", name: "Panchkula" },
-    { "@type": "City", name: "Zirakpur" },
+    { "@type": "City", name: "Chandigarh" }
   ],
-  address: {
-    "@type": "PostalAddress",
-    streetAddress: "IT Park Chandigarh, Sector 17, Industrial Area Phase 1",
-    addressLocality: "Chandigarh",
-    addressRegion: "Chandigarh",
-    postalCode: "160101",
-    addressCountry: "IN",
-  },
-  geo: {
-    "@type": "GeoCoordinates",
-    latitude: 30.7333,
-    longitude: 76.7794,
-  },
 };
 
 const pageSchema = graph(
@@ -758,81 +724,7 @@ export default function ChandigarhChatbotSolutions() {
         </div>
       </section>
 
-      {/* Case Study Section */}
-      <section className="py-20 bg-white text-slate-900">
-        <div className="container-site">
-          <div className="mx-auto max-w-3xl text-center mb-16">
-            <span className="text-xs font-bold uppercase tracking-widest text-indigo-600">Case Study</span>
-            <h2 className="font-display text-4xl font-extrabold text-slate-900 mt-2">
-              AI Chatbot Case Study: Tricity Retail Hub
-            </h2>
-            <p className="mt-4 text-slate-600">
-              See how a local Chandigarh-based multi-brand retailer automated operations and customer support.
-            </p>
-          </div>
-          <div className="mx-auto max-w-4xl rounded-2xl border border-slate-200 bg-slate-50 p-8 shadow-sm">
-            <div className="grid gap-8 md:grid-cols-2 items-center">
-              <div>
-                <h3 className="text-2xl font-bold text-slate-900 mb-4">The Challenge</h3>
-                <p className="text-slate-600 leading-relaxed text-sm mb-4">
-                  Tricity Retail Hub experienced high volumes of inbound WhatsApp and Facebook queries concerning shipping policies, store hours, order dispatch states, and product sizing options. Their customer support desk was overwhelmed, resulting in average response times of 4.5 hours. Low-intent leads were taking up 60% of agent time, preventing them from closing high-value sales.
-                </p>
-                <h3 className="text-2xl font-bold text-slate-900 mb-4">The Solution</h3>
-                <p className="text-slate-600 leading-relaxed text-sm">
-                  RisonAI Tech built and deployed a custom RAG-based AI assistant connected to the retail group&apos;s inventory database and CRM (Zoho). The bot was deployed on WhatsApp Business API and the website. It answered routine store/sizing questions, checked package locations using API hooks, and qualified leads, booking demo appointments automatically.
-                </p>
-              </div>
-              <div className="grid grid-cols-2 gap-4">
-                <div className="bg-white border border-slate-200 p-6 rounded-xl text-center">
-                  <span className="text-4xl font-extrabold text-indigo-600 block">70%</span>
-                  <span className="text-xs font-bold text-slate-500 uppercase mt-2 block">Fewer support tickets</span>
-                </div>
-                <div className="bg-white border border-slate-200 p-6 rounded-xl text-center">
-                  <span className="text-4xl font-extrabold text-indigo-600 block">3x</span>
-                  <span className="text-xs font-bold text-slate-500 uppercase mt-2 block">More lead conversions</span>
-                </div>
-                <div className="bg-white border border-slate-200 p-6 rounded-xl text-center">
-                  <span className="text-4xl font-extrabold text-indigo-600 block">80%</span>
-                  <span className="text-xs font-bold text-slate-500 uppercase mt-2 block">Faster response times</span>
-                </div>
-                <div className="bg-white border border-slate-200 p-6 rounded-xl text-center">
-                  <span className="text-4xl font-extrabold text-indigo-600 block">40%</span>
-                  <span className="text-xs font-bold text-slate-500 uppercase mt-2 block">Lower operational cost</span>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      {/* Testimonials */}
-      <section className="py-20 bg-slate-50 text-slate-900 border-y border-slate-200">
-        <div className="container-site">
-          <div className="mx-auto max-w-3xl text-center mb-16">
-            <span className="text-xs font-bold uppercase tracking-widest text-indigo-600">Client Reviews</span>
-            <h2 className="font-display text-4xl font-extrabold text-slate-900 mt-2">
-              What Local Business Owners Say
-            </h2>
-            <p className="mt-4 text-slate-600">
-              Trusted by startups, doctors, and manufacturers across Chandigarh, Mohali, and Panchkula.
-            </p>
-          </div>
-          <div className="grid gap-8 md:grid-cols-2 lg:grid-cols-3 max-w-6xl mx-auto">
-            {testimonials.map((t, idx) => (
-              <div className="bg-white border border-slate-200 p-6 rounded-xl shadow-sm flex flex-col justify-between" key={idx}>
-                <p className="text-slate-600 text-sm italic leading-relaxed mb-6">
-                  &ldquo;{t.quote}&rdquo;
-                </p>
-                <div>
-                  <h4 className="font-bold text-slate-900 text-base">{t.author}</h4>
-                  <span className="text-xs text-slate-500 block">{t.role}</span>
-                  <span className="text-xs font-semibold text-indigo-600 mt-1 block">{t.company}</span>
-                </div>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
+      <CityEngineeringProof city="Chandigarh" regionLabel="Chandigarh Tricity & North India" />
 
       {/* Factual Benchmarks Block */}
       <FactualDensityBlock

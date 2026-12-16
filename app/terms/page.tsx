@@ -3,9 +3,9 @@ import Link from "next/link";
 import { ShieldCheck, Scale, FileText, CheckCircle2 } from "lucide-react";
 
 export const metadata: Metadata = {
-  title: "Terms of Service | RisonAI Tech",
+  title: "Terms of Service",
   description:
-    "Terms of service for RisonAI Tech. Read our conditions governing our enterprise AI solutions, automation services, consulting engagements, and website usage.",
+    "Terms of service for RisonAI Tech covering enterprise AI solutions, automation engineering, consulting engagements, and website usage.",
   alternates: { canonical: "/terms" },
 };
 

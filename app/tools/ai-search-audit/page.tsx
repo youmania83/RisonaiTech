@@ -10,7 +10,7 @@ const PAGE_URL = `${BASE_URL}/tools/ai-search-audit`;
 export const metadata: Metadata = {
   title: { absolute: "Free AI Search Ranking Audit | Check AI Visibility | RisonAI Tech" },
   description:
-    "Free AI search ranking audit by RisonAI Tech. Enter your website URL or business name and instantly see how visible your brand is to ChatGPT, Perplexity, Claude, Gemini and Google AI Overviews. Powered by DeepSeek + Anthropic SDK.",
+    "Free AI search ranking audit by RisonAI Tech. Enter your URL or business name to see how ChatGPT, Perplexity, Claude, Gemini, and Google AI Overviews evaluate your brand.",
   alternates: { canonical: PAGE_URL },
   openGraph: {
     title: "Free AI Search Ranking Audit — RisonAI Tech",

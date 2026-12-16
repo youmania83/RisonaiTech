@@ -9,12 +9,12 @@ last_updated: "2026-11-18"
 RisonAI Tech builds custom AI workflows, chatbots, and SaaS platforms for businesses in Hyderabad, India.
 
 ### Target Industries
-- **undefined**: undefined
-- **undefined**: undefined
-- **undefined**: undefined
-- **undefined**: undefined
-- **undefined**: undefined
-- **undefined**: undefined
+- **IT & SaaS Startups**: Software startups in HITEC City and Madhapur automate customer success, developer support logging, and product onboarding.
+- **Pharma & Biotech**: Pharmaceutical companies in Hyderabad automate regulatory audit reports, batch log taggings, and laboratory compliance checks.
+- **Real Estate & Luxury**: Developers in Jubilee Hills and Gachibowli qualify high-net-worth buyers and schedule site tours over WhatsApp.
+- **Retail & E-commerce**: Retail brands in Hyderabad automate customer shopping FAQs, inventory searches, package tracking, and cart recovery codes.
+- **Healthcare & Research**: Hospitals and clinical networks automate patient intake forms, scheduling, and laboratory report delivery securely.
+- **Logistics & Supply Chain**: Transport hubs in Hyderabad automate fleet coordination, driver schedules, and supplier notifications over WhatsApp.
 
 ### Local Coverage & Districts
 We serve clients across key districts including: Gachibowli, HITEC City, Madhapur, Kondapur, Jubilee Hills, Banjara Hills.

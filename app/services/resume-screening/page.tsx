@@ -340,6 +340,9 @@ export default function ResumeScreeningPage() {
             <Link className="btn-outline text-sm" href="/gurgaon">
               Gurgaon tech recruitment
             </Link>
+            <Link className="btn-outline text-sm" href="/research/ai-recruitment-hiring-statistics-2026">
+              2026 AI Recruitment Statistics
+            </Link>
             <Link className="btn-outline text-sm" href="/contact">
               Hiring Scoping Call
             </Link>

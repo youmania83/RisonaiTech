@@ -3,9 +3,9 @@ import Link from "next/link";
 import { ShieldCheck, UserCheck, RefreshCw, FileText, Mail, Phone, MapPin, AlertCircle, CheckCircle2, Scale } from "lucide-react";
 
 export const metadata: Metadata = {
-  title: "DPDP Compliance & Data Protection Rights | RisonAI Tech",
+  title: "DPDP Compliance & Data Protection",
   description:
-    "Understand your rights as a Data Principal under India's Digital Personal Data Protection Act, 2023 and DPDP Rules, 2025. Submit access, correction, erasure, or grievance requests.",
+    "Data Principal rights under India's DPDP Act, 2023 and DPDP Rules, 2025. Submit access, correction, erasure, or grievance requests to RisonAI Tech.",
   alternates: { canonical: "/data-protection" },
 };
 

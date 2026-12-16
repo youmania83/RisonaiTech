@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import ContactForm from "@/components/ContactForm";
 
 export const metadata: Metadata = {
-  title: "Contact RisonAI Tech | Book a Free AI Strategy Session",
+  title: { absolute: "Contact RisonAI Tech | Book a Free AI Strategy Session" },
   description:
     "Speak directly with our engineering team. Get an architectural audit and a fixed-price AI automation proposal within 48 hours. Delhi NCR & Panipat.",
   alternates: { canonical: "/contact" },

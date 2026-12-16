@@ -9,7 +9,7 @@ import {
 } from "@/lib/seo";
 
 export const metadata: Metadata = {
-  title: "AI Automation & SaaS Development in Ahmedabad — RisonAI Tech",
+  title: { absolute: "AI Automation & SaaS Development in Ahmedabad | RisonAI Tech" },
   description:
     "RisonAI Tech builds AI automation, SaaS products, CRM workflows, and chatbot systems for Ahmedabad startups, GIFT City fintechs, and Gujarat enterprises. Fixed-price delivery from ₹30,000.",
   alternates: { canonical: "/ahmedabad" },
@@ -30,31 +30,30 @@ export const metadata: Metadata = {
 
 const localSchema = {
   "@context": "https://schema.org",
-  "@type": "LocalBusiness",
-  "@id": "https://risonaitech.com/ahmedabad#localbusiness",
+  "@type": ["Service", "ProfessionalService"],
+  "@id": "https://risonaitech.com/ahmedabad#service",
   name: "RisonAI Tech — Ahmedabad Services",
   url: "https://risonaitech.com/ahmedabad",
-  telephone: "+919050486448",
-  email: "hello@risonaitech.com",
+  provider: {
+    "@type": "Organization",
+    "@id": "https://risonaitech.com/#organization",
+    name: "RisonAI Tech",
+    telephone: "+919050486448",
+    email: "hello@risonaitech.com",
+    address: {
+      "@type": "PostalAddress",
+      streetAddress: "196, Ground Floor, New RK Puram",
+      addressLocality: "Panipat",
+      addressRegion: "Haryana",
+      postalCode: "132103",
+      addressCountry: "IN",
+    },
+  },
   description:
     "AI automation, SaaS development, CRM, and chatbot services for Ahmedabad startups, GIFT City fintech companies, and Gujarat enterprises — delivered remotely from RisonAI Tech's Panipat headquarters.",
   areaServed: {
     "@type": "City",
     name: "Ahmedabad",
-    "@id": "https://en.wikipedia.org/wiki/Ahmedabad",
-  },
-  address: {
-    "@type": "PostalAddress",
-    streetAddress: "196, Ground Floor, New RK Puram",
-    addressLocality: "Panipat",
-    addressRegion: "Haryana",
-    postalCode: "132103",
-    addressCountry: "IN",
-  },
-  geo: {
-    "@type": "GeoCoordinates",
-    latitude: 23.0225,
-    longitude: 72.5714,
   },
 };
 
