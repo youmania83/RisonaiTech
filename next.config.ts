@@ -58,6 +58,27 @@ const nextConfig: NextConfig = {
         destination: "/gurgaon",
         permanent: true,
       },
+      // Consolidate zero-click US city doorway clones to dedicated /locations/us hub
+      {
+        source: "/austin",
+        destination: "/locations/us",
+        permanent: true,
+      },
+      {
+        source: "/chicago",
+        destination: "/locations/us",
+        permanent: true,
+      },
+      {
+        source: "/seattle",
+        destination: "/locations/us",
+        permanent: true,
+      },
+      {
+        source: "/san-francisco",
+        destination: "/locations/us",
+        permanent: true,
+      },
       // Malformed or duplicated path redirects (e.g. external scrapers or GSC anomalies)
       {
         source: "/services/risonaitech.com/services/:path*",

@@ -109,149 +109,30 @@ const industriesList = [
   },
 ];
 
-const reasonsToChoose = [
-  { title: "Rapid Development", desc: "We deploy operational AI workflows and chatbot interfaces in 2 to 4 weeks using agile sprints." },
-  { title: "Tailored Models", desc: "Every prompt, system rule, and RAG retrieval pipeline is configured exclusively for your enterprise requirements." },
-  { title: "Multi-Model Integration", desc: "Deploy pipelines connected to GPT-4o, Claude 3.5 Sonnet, or Gemini 1.5 Pro depending on task parameters." },
-  { title: "No Lock-In Fees", desc: "We hand over complete source code ownership, database indexes, and credentials upon project sign-off." },
-  { title: "Enterprise-Grade Security", desc: "Data protection via isolated vector stores (pgvector/Pinecone) and end-to-end data encryption." },
-  { title: "Continuous Optimization", desc: "Includes 60 days of post-launch log audits, prompt fine-tuning, and manual transcript reviews." },
-  { title: "Milestone-Based Delivery", desc: "Contracts are linked to verified sprints, giving you full control over delivery pacing and budgets." },
-];
 
-const processSteps = [
-  { name: "Consultation", text: "We analyze your operational bottlenecks, identify manual data entry loops, and scope candidate workflows for automation." },
-  { name: "Discovery", text: "We audit your internal documentation, CRM interfaces, and database schemas to map structural requirements." },
-  { name: "AI Strategy", text: "We pick the optimal LLM backend, select the vector database configuration, and design the prompt safety guardrails." },
-  { name: "Development", text: "Our senior engineers construct custom Next.js frontends, build n8n integration scenarios, and connect API pipelines." },
-  { name: "Testing", text: "We conduct regression audits on outputs, perform load testing, and verify CRM synchronization logs under real loads." },
-  { name: "Deployment", text: "We launch the system to production, activating the chatbot widget, voice channel, or workflow automation loops." },
-  { name: "Training", text: "We host workshops for your operations team to manage manual overrides and read the analytics dashboards." },
-  { name: "Support", text: "We review logs, optimize retrieval search metrics, and update data chunks during a 60-day support window." },
-];
 
 
 const faqs = [
   {
-    q: "Why should Mumbai businesses adopt AI automation?",
-    a: "Mumbai is India's financial capital, where speed and operational scale determine market share. AI automation eliminates manual data entry, processes B2B vendor requests instantly, qualifies sales leads 24/7, and handles customer support queries at near-zero marginal cost, allowing local firms to outpace competitors.",
+    "q": "How do FinTech and BFSI teams control hallucination risk?",
+    "a": "Every answer is restricted to verified documents via RAG similarity thresholds, with deterministic handoffs to relationship managers whenever confidence drops."
   },
   {
-    q: "What is the difference between custom AI solutions and off-the-shelf software?",
-    a: "Off-the-shelf software uses generic templates that require you to change your workflow to fit the tool. Custom AI solutions from RisonAI Tech are designed around your specific processes, trained on your data (using RAG), integrated with your existing CRMs, and handed over to you with full source code ownership.",
+    "q": "Can D2C brands integrate Shopify order updates into WhatsApp?",
+    "a": "Yes. Automated webhooks pull shipment tracking, exchange eligibility, and COD verification straight into WhatsApp without agent intervention."
   },
   {
-    q: "How much does AI automation development cost in Mumbai?",
-    a: "Simple workflow automations or FAQ chatbots start around ₹30,000. Full lead-qualification or booking integrations with CRM databases typically range from ₹60,000 to ₹1,50,000. Advanced enterprise-grade systems featuring custom RAG document search, voice AI agents, and custom backend dashboards are priced between ₹1,50,000 and ₹4,00,000.",
+    "q": "What pricing applies for Mumbai enterprise automation projects?",
+    "a": "Single-channel WhatsApp/CRM automation starts at ₹30,000; full compliance-logged RAG and multi-system ERP pipelines range ₹75,000–₹3,50,000+."
   },
   {
-    q: "Do you build WhatsApp bots using the official Meta API?",
-    a: "Yes. All WhatsApp chatbots we develop utilize the official WhatsApp Business Cloud API. We handle the Meta developer account onboarding, phone number verification, template approval submissions, and BSP setup so your bot meets Meta compliance requirements.",
+    "q": "How fast can an engineering team ship an MVP or internal copilot?",
+    "a": "Most workflows move from kickoff to live staging within 2–3 weeks via fixed milestone sprints."
   },
   {
-    q: "What integrations do you support for CRM automation?",
-    a: "We support integrations with all major platforms including HubSpot, Zoho CRM, Salesforce, LeadSquared, Pipedrive, and custom internal SQL databases. We use n8n, Make, or custom Node.js/Python microservices to coordinate data syncs.",
-  },
-  {
-    q: "Does RisonAI Tech serve clients in Thane and Navi Mumbai?",
-    a: "Yes. We work extensively with businesses, logistics centers, and retail hubs located across Navi Mumbai, Thane, Kalyan-Dombivli, and the wider Mumbai Metropolitan Region (MMR).",
-  },
-  {
-    q: "What is Retrieval-Augmented Generation (RAG) and how does it work?",
-    a: "RAG is a technique that connects Large Language Models to your private documents. When a user asks a question, the system searches your secure database (using vector search), retrieves the relevant facts, and prompts the LLM to draft a response using only that verified data. This keeps answers accurate and prevents hallucinations.",
-  },
-  {
-    q: "How do you handle data privacy and security for financial clients?",
-    a: "Security is our highest priority. We store vector indexes in private, encrypted pgvector or Pinecone configurations, employ SSL encryption for all API connections, and follow data governance rules that ensure your customer data is never used to train public LLM models.",
-  },
-  {
-    q: "What models do you use to power your AI solutions?",
-    a: "We select the optimal model for each task: OpenAI's GPT-4o for complex logical reasoning, Anthropic's Claude 3.5 Sonnet for natural conversation, and Google's Gemini 1.5 Pro for processing large documents. We also deploy open-source models like Llama 3.1 for self-hosted, offline environments.",
-  },
-  {
-    q: "Can the chatbot speak Marathi and Gujarati?",
-    a: "Yes. All of our AI solutions support multilingual processing. They automatically detect the user's language and can converse fluently in English, Marathi, Gujarati, and Hindi, which is perfect for serving Mumbai's diverse customer demographics.",
-  },
-  {
-    q: "How long does a typical AI project take to deploy?",
-    a: "Workflow automations and simple website widgets take 2 to 4 weeks. AI sales assistants and booking bots with CRM integrations are completed in 4 to 6 weeks. Enterprise-scale RAG search systems and custom voice AI agents require 6 to 8 weeks.",
-  },
-  {
-    q: "Will we have to pay monthly licensing fees?",
-    a: "No. Unlike SaaS platforms, RisonAI Tech operates on a custom project delivery model. Once we sign off and hand over the source code, you only pay for your direct API usage (e.g. Meta template fees or OpenAI token costs) at cost, saving you thousands of dollars.",
-  },
-  {
-    q: "Do you build voice AI calling agents?",
-    a: "Yes. We build inbound and outbound voice AI calling agents using Twilio and speech-to-text / text-to-speech models. They can handle phone calls for booking confirmations, lead follow-ups, and NPS surveys, responding in under 1.5 seconds.",
-  },
-  {
-    q: "What happens if the AI bot fails to understand a customer?",
-    a: "We program our bots with graceful fallback scenarios. If the bot is unable to answer a query after a defined number of attempts, it captures the customer's contact details, logs a ticket in your CRM, and notifies a human agent via Slack or WhatsApp.",
-  },
-  {
-    q: "How does the HR and recruitment automation work?",
-    a: "Our recruitment assistant screens resumes automatically, evaluates candidate experience against your customized Skills Graph, conducts preliminary screening chats over WhatsApp, and schedules interviews for qualified candidates directly in your recruiter's calendar.",
-  },
-  {
-    q: "Do we get support after the chatbot or workflow goes live?",
-    a: "Yes. Every project includes a 60-day post-launch support and optimization window. We monitor conversation logs, refine prompt instructions, fix edge cases, and ensure your team is fully comfortable managing the system.",
-  },
-  {
-    q: "Can the AI automate logistics tracking for e-commerce?",
-    a: "Yes. We build custom API hooks that connect your order management system (like Shopify, WooCommerce, or Magento) to your logistics database. The bot automatically updates customers on package dispatch, real-time tracking, and ETA details via WhatsApp.",
-  },
-  {
-    q: "What is n8n and why do you use it for workflow automation?",
-    a: "n8n is a powerful node-based workflow automation tool that allows us to connect different apps and databases. We use it to coordinate complex multi-step processes, such as writing a WhatsApp inquiry to Zoho, creating a calendar event, and sending a Slack alert.",
-  },
-  {
-    q: "How do you test the safety of AI outputs?",
-    a: "We perform automated regression testing and prompt injections during our development phase. We enforce strict instructions (system prompts) and use content filtering APIs to prevent the bot from answering off-topic questions or generating unsafe content.",
-  },
-  {
-    q: "Can the chatbot take B2B distributor orders?",
-    a: "Yes. We can integrate the WhatsApp bot with your ERP (like SAP, Oracle, or Tally). B2B distributors can query product stock levels, view their customized pricing tiers, place orders, and check dispatch status directly over WhatsApp.",
-  },
-  {
-    q: "How does the lead qualification bot improve sales efficiency?",
-    a: "Instead of letting forms sit in a database, the bot starts an interactive chat with visitors, scoring their intent based on budget and timing. If the lead is qualified, the bot instantly schedules a meeting, ensuring your sales team only calls high-value prospects.",
-  },
-  {
-    q: "Does the chat widget slow down our website?",
-    a: "No. We write optimized, lightweight React widgets that load asynchronously. The script only executes after the primary content of your website has finished loading, keeping your Google PageSpeed and Core Web Vitals scores unaffected.",
-  },
-  {
-    q: "Do we need our own server to host the AI automation workflows?",
-    a: "We can host the workflows on our secure cloud servers, or configure and deploy them directly onto your own cloud infrastructure (such as AWS, GCP, or DigitalOcean) during the project handover phase.",
-  },
-  {
-    q: "What is a Skills Graph and how is it used in HR automation?",
-    a: "A Skills Graph is a semantic mapping of professional skills and their relationships. We use it to evaluate resumes beyond keyword matching. For example, if a resume list 'React', the AI infers experience in 'JavaScript' and 'Frontend Development'.",
-  },
-  {
-    q: "Can the AI voice agent transfer calls to a human?",
-    a: "Yes. If a customer asks to speak with a representative, the voice AI agent uses Twilio SIP trunking to route the call to your support desk or sales representative in real-time, transferring the call context to their screen.",
-  },
-  {
-    q: "How do we update the chatbot's knowledge base as our business changes?",
-    a: "We provide an admin panel or a linked document directory (like Google Drive or Notion). When you update your product FAQs or policy pages in the directory, the bot re-indexes the content automatically, keeping its answers up to date.",
-  },
-  {
-    q: "Are your AI chatbots GDPR and DPDP compliant?",
-    a: "Yes. We configure our data storage, chat logs, and API transmission methods to satisfy both international GDPR rules and India's Digital Personal Data Protection (DPDP) Act, ensuring customer privacy is fully protected.",
-  },
-  {
-    q: "Can the AI bot send promotional broadcast templates?",
-    a: "Yes. Using the official WhatsApp Business API, you can send pre-approved marketing templates to opted-in users. When they reply, the bot handles their follow-up questions or directs them to checkout pages automatically.",
-  },
-  {
-    q: "How do you measure the ROI of an AI automation project?",
-    a: "We measure success against your target KPIs: ticket deflection rates (e.g. 70% fewer support chats), lead qualification volumes (e.g. 3x more bookings), latency reductions, or hours of manual data entry eliminated.",
-  },
-  {
-    q: "How do we start working with RisonAI Tech in Mumbai?",
-    a: "Book a free 30-minute AI strategy session through our website. We will review your current business processes, identify high-priority automation opportunities, and provide a fixed-scope project proposal within 3 business days.",
-  },
+    "q": "Does RisonAI Tech hold full DPDP and audit-trail controls?",
+    "a": "Yes. All conversational logs, consent timestamps, and access controls align with India's DPDP Act, 2023 inside your cloud."
+  }
 ];
 
 const factualBenchmarks = [
@@ -402,70 +283,28 @@ export default function MumbaiAIAutomationPage() {
         </div>
       </section>
 
-      {/* Model Integration Benchmarks */}
-      <section className="py-20 bg-slate-900/30">
-        <div className="container-site">
-          <div className="mx-auto max-w-4xl text-center mb-12">
-            <h2 className="font-display text-3xl font-bold text-white">
-              Enterprise LLM Integrations
-            </h2>
-            <p className="mt-4 text-slate-400 font-medium">
-              We optimize and deploy the world&apos;s leading foundation models for Mumbai business operations.
-            </p>
-          </div>
-          <div className="mx-auto max-w-4xl overflow-x-auto rounded-xl border border-slate-800 bg-slate-950">
-            <table className="min-w-full divide-y divide-slate-800 text-left text-sm text-slate-300">
-              <thead className="bg-slate-900 font-semibold text-white">
-                <tr>
-                  <th className="px-6 py-4">AI Model</th>
-                  <th className="px-6 py-4">Max Context</th>
-                  <th className="px-6 py-4">Median Latency</th>
-                  <th className="px-6 py-4">Primary Application</th>
-                </tr>
-              </thead>
-              <tbody className="divide-y divide-slate-800">
-                <tr>
-                  <td className="px-6 py-4 font-medium text-white">GPT-4o (OpenAI)</td>
-                  <td className="px-6 py-4">128k Tokens</td>
-                  <td className="px-6 py-4">~1.1s</td>
-                  <td className="px-6 py-4">Structured database operations, API tool-calling</td>
-                </tr>
-                <tr>
-                  <td className="px-6 py-4 font-medium text-white">Claude 3.5 Sonnet (Anthropic)</td>
-                  <td className="px-6 py-4">200k Tokens</td>
-                  <td className="px-6 py-4">~1.4s</td>
-                  <td className="px-6 py-4">Natural language customer support, email drafts</td>
-                </tr>
-                <tr>
-                  <td className="px-6 py-4 font-medium text-white">Gemini 1.5 Pro (Google)</td>
-                  <td className="px-6 py-4">2M Tokens</td>
-                  <td className="px-6 py-4">~2.0s</td>
-                  <td className="px-6 py-4">Financial document audits, large context processing</td>
-                </tr>
-              </tbody>
-            </table>
-          </div>
-        </div>
-      </section>
-
-      {/* EEAT Introduction Section */}
+      {/* Regional Engineering Playbook (Unique Market Architecture) */}
       <section className="py-20 bg-white text-slate-900">
         <div className="container-site">
           <div className="mx-auto max-w-3xl">
-            <h2 className="font-display text-4xl font-extrabold text-slate-900 mb-6">
-              Driving Operational Speed with AI Automation in Mumbai
+            <span className="text-xs font-bold uppercase tracking-widest text-indigo-600">
+              Regional Engineering Focus
+            </span>
+            <h2 className="font-display text-3xl sm:text-4xl font-extrabold text-slate-900 mt-2 mb-6">
+              FinTech Governance & D2C Scale for Mumbai Teams
             </h2>
-            <div className="space-y-6 text-lg leading-relaxed text-slate-700">
-              <p>
-                Mumbai is a city of unmatched speed. From Bandra Kurla Complex (BKC) to Nariman Point, the city&apos;s commercial landscape is defined by enterprises scaling under tight turnaround windows. Yet, manual document processing, B2B supplier follow-ups, and customer relationship management tasks continue to drag down developer and operations teams.
-              </p>
-              <p>
-                <strong>What is Business AI Automation?</strong> It is the design of autonomous, API-driven workflows that eliminate manual data loops. Rather than managing spreadsheets, custom AI agents monitor inbox traffic, draft email follow-ups, qualify leads, ingest financial documents, and synchronize data directly to CRM endpoints automatically.
-              </p>
-              <p>
-                RisonAI Tech provides local businesses across Mumbai, Navi Mumbai, and Thane with senior-level software engineering and prompt architecture. By eliminating generic SaaS subscription costs and transferring 100% source code ownership at close, we allow local firms to establish robust AI infrastructures with full operational control.
-              </p>
+            <div className="space-y-5 text-base sm:text-lg leading-relaxed text-slate-700">
+              <p>Financial advisors in Bandra Kurla Complex (BKC), luxury developers across South Mumbai, and high-growth D2C consumer brands in Lower Parel and Andheri cannot afford unverified chatbot answers or slow ticket queues during peak campaigns.</p>
+              <p>We build deterministic tool-calling guardrails and Retrieval-Augmented Generation (RAG) layers that cross-check policy PDFs, KYC checklists, and Shopify order states before replying—keeping brand voice accurate while protecting compliance boundaries.</p>
             </div>
+            <ul className="mt-8 space-y-3 border-t border-slate-200 pt-6">
+              {["Strict compliance guardrails on KYC/wealth onboarding intake with audit-ready transcript logs", "Shopify and Unicommerce order-tracking bots over official Meta WhatsApp Business API", "Luxury brokerage micro-market scoring and instant site-tour scheduling for MMR projects"].map((item) => (
+                <li key={item} className="flex items-start gap-2.5 text-sm text-slate-700">
+                  <CheckCircle2 className="text-indigo-600 flex-shrink-0 mt-0.5" size={17} />
+                  <span>{item}</span>
+                </li>
+              ))}
+            </ul>
           </div>
         </div>
       </section>
@@ -501,185 +340,6 @@ export default function MumbaiAIAutomationPage() {
                 </div>
               );
             })}
-          </div>
-        </div>
-      </section>
-
-      {/* Services Breakdown */}
-      <section className="py-20 bg-white text-slate-900">
-        <div className="container-site">
-          <div className="mx-auto max-w-3xl text-center mb-16">
-            <span className="text-xs font-bold uppercase tracking-widest text-indigo-600 font-semibold">Our AI Capabilities</span>
-            <h2 className="font-display text-4xl font-extrabold text-slate-900 mt-2">
-              AI Chatbots, Voice Agents & n8n Workflows
-            </h2>
-            <p className="mt-4 text-slate-600 text-lg">
-              We build custom interfaces and background pipelines that connect your tools together.
-            </p>
-          </div>
-          <div className="grid gap-8 md:grid-cols-3">
-            <div className="bg-slate-50 rounded-2xl border border-slate-200 p-8">
-              <div className="h-10 w-10 bg-indigo-100 text-indigo-600 rounded-lg flex items-center justify-center mb-6">
-                <MessageSquare size={20} />
-              </div>
-              <h3 className="text-2xl font-bold text-slate-900 mb-3">AI Chatbots</h3>
-              <p className="text-slate-600 text-sm leading-relaxed mb-4">
-                We build context-aware website chat widgets and official WhatsApp Business API chatbots. Using RAG, bots answer product inquiries, check order statuses, and qualifying leads 24/7.
-              </p>
-              <ul className="space-y-2 text-sm text-slate-700">
-                <li className="flex items-center gap-2">✔ Lazy-loaded website scripts</li>
-                <li className="flex items-center gap-2">✔ Official Meta API onboarding</li>
-                <li className="flex items-center gap-2">✔ English, Hindi, and Marathi</li>
-              </ul>
-            </div>
-            <div className="bg-slate-50 rounded-2xl border border-slate-200 p-8">
-              <div className="h-10 w-10 bg-indigo-100 text-indigo-600 rounded-lg flex items-center justify-center mb-6">
-                <Phone size={20} />
-              </div>
-              <h3 className="text-2xl font-bold text-slate-900 mb-3">Voice AI Agents</h3>
-              <p className="text-slate-600 text-sm leading-relaxed mb-4">
-                Deploy automated inbound and outbound calling agents using Twilio SIP connectivity. Voice agents confirm calendar bookings, handle lead qualifications, and conduct surveys with low response lag.
-              </p>
-              <ul className="space-y-2 text-sm text-slate-700">
-                <li className="flex items-center gap-2">✔ Near-human conversation lag</li>
-                <li className="flex items-center gap-2">✔ Live representative handoffs</li>
-                <li className="flex items-center gap-2">✔ Real-time call log summaries</li>
-              </ul>
-            </div>
-            <div className="bg-slate-50 rounded-2xl border border-slate-200 p-8">
-              <div className="h-10 w-10 bg-indigo-100 text-indigo-600 rounded-lg flex items-center justify-center mb-6">
-                <Layers size={20} />
-              </div>
-              <h3 className="text-2xl font-bold text-slate-900 mb-3">Workflow Automation</h3>
-              <p className="text-slate-600 text-sm leading-relaxed mb-4">
-                We build background data pipelines using n8n and custom microservices. Sync information across webhooks, parse document attachments, and automate repetitive billing or dispatch notifications.
-              </p>
-              <ul className="space-y-2 text-sm text-slate-700">
-                <li className="flex items-center gap-2">✔ Custom n8n node development</li>
-                <li className="flex items-center gap-2">✔ Multi-step error handling loops</li>
-                <li className="flex items-center gap-2">✔ Self-hosted or cloud configs</li>
-              </ul>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      {/* Operational Automations */}
-      <section className="py-20 bg-slate-950 text-white">
-        <div className="container-site">
-          <div className="mx-auto max-w-3xl text-center mb-16">
-            <h2 className="font-display text-4xl font-extrabold">
-              Core Automation Solutions
-            </h2>
-            <p className="mt-4 text-slate-400 text-lg">
-              We connect your CRM, databases, and client-facing interfaces to run business operations 24/7.
-            </p>
-          </div>
-          <div className="grid gap-8 md:grid-cols-2 lg:grid-cols-3">
-            <div className="bg-slate-900 border border-slate-800 p-6 rounded-xl">
-              <Layers className="text-indigo-400 mb-4" size={28} />
-              <h3 className="text-xl font-bold mb-2">CRM Automation</h3>
-              <p className="text-slate-400 text-sm leading-relaxed">
-                Connect your pipelines to HubSpot, Zoho, or custom backends. Synchronize chat transcripts, update deal stages, and generate lead profiles automatically.
-              </p>
-            </div>
-            <div className="bg-slate-900 border border-slate-800 p-6 rounded-xl">
-              <Target className="text-indigo-400 mb-4" size={28} />
-              <h3 className="text-xl font-bold mb-2">Lead Qualification</h3>
-              <p className="text-slate-400 text-sm leading-relaxed">
-                Filter out unqualified prospects. Chatbots and voice agents interact with leads, scoring intent based on budget and timing requirements before notifying sales.
-              </p>
-            </div>
-            <div className="bg-slate-900 border border-slate-800 p-6 rounded-xl">
-              <Calendar className="text-indigo-400 mb-4" size={28} />
-              <h3 className="text-xl font-bold mb-2">Appointment Booking</h3>
-              <p className="text-slate-400 text-sm leading-relaxed">
-                Integrate with Calendly or Google Calendar. The system checks employee availability, blocks meeting times, and sends confirmation templates over WhatsApp.
-              </p>
-            </div>
-            <div className="bg-slate-900 border border-slate-800 p-6 rounded-xl">
-              <Activity className="text-indigo-400 mb-4" size={28} />
-              <h3 className="text-xl font-bold mb-2">Support Automation</h3>
-              <p className="text-slate-400 text-sm leading-relaxed">
-                Ingest FAQ databases, policy lists, and contract documents into pgvector vector indexes, answering 75% of customer support queries without human queue delays.
-              </p>
-            </div>
-            <div className="bg-slate-900 border border-slate-800 p-6 rounded-xl">
-              <UserCheck className="text-indigo-400 mb-4" size={28} />
-              <h3 className="text-xl font-bold mb-2">Recruitment Screening</h3>
-              <p className="text-slate-400 text-sm leading-relaxed">
-                Automate first-pass HR resume screening. Read applicant files, construct Skills Graph matches, and run preliminary screening questions via interactive chats.
-              </p>
-            </div>
-            <div className="bg-slate-900 border border-slate-800 p-6 rounded-xl">
-              <Shield className="text-indigo-400 mb-4" size={28} />
-              <h3 className="text-xl font-bold mb-2">Custom AI Solutions</h3>
-              <p className="text-slate-400 text-sm leading-relaxed">
-                We build customized enterprise integrations, automated invoice ingestion, OCR parsing, and custom dashboards matching your exact database schema.
-              </p>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      {/* Trust Section */}
-      <section className="py-20 bg-white text-slate-900">
-        <div className="container-site">
-          <div className="mx-auto max-w-3xl text-center mb-16">
-            <span className="text-xs font-bold uppercase tracking-widest text-indigo-600 font-semibold">Why Work With Us</span>
-            <h2 className="font-display text-4xl font-extrabold text-slate-900 mt-2">
-              Why Choose RisonAI Tech
-            </h2>
-            <p className="mt-4 text-slate-600 text-lg">
-              Transparent, milestone-based code deliveries that establish long-term software assets.
-            </p>
-          </div>
-          <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3 max-w-5xl mx-auto">
-            {reasonsToChoose.map((rc) => (
-              <div className="flex items-start gap-3 bg-slate-50 border border-slate-200 p-5 rounded-lg" key={rc.title}>
-                <CheckCircle2 className="text-indigo-600 mt-1 flex-shrink-0" size={18} />
-                <div>
-                  <h4 className="font-bold text-slate-900">{rc.title}</h4>
-                  <p className="text-slate-600 text-sm mt-1 leading-relaxed">{rc.desc}</p>
-                </div>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      {/* Development Process */}
-      <section className="py-20 bg-slate-950 text-white">
-        <div className="container-site">
-          <div className="mx-auto max-w-3xl text-center mb-16">
-            <span className="text-xs font-bold uppercase tracking-widest text-indigo-400">Our Methodology</span>
-            <h2 className="font-display text-4xl font-extrabold mt-2">
-              Our 8-Step Integration Process
-            </h2>
-            <p className="mt-4 text-slate-400">
-              How we take your business process from initial discovery to active cloud production.
-            </p>
-          </div>
-          <div className="relative max-w-4xl mx-auto">
-            <div className="absolute left-1/2 top-0 bottom-0 w-0.5 bg-indigo-900/50 -translate-x-1/2 hidden md:block" />
-            <div className="space-y-12">
-              {processSteps.map((step, idx) => {
-                const isEven = idx % 2 === 0;
-                return (
-                  <div className={`flex flex-col md:flex-row items-center relative ${isEven ? "" : "md:flex-row-reverse"}`} key={step.name}>
-                    <div className="absolute left-1/2 -translate-x-1/2 h-10 w-10 rounded-full bg-indigo-600 border-4 border-slate-950 flex items-center justify-center font-bold text-white z-10 hidden md:flex">
-                      {idx + 1}
-                    </div>
-                    <div className="w-full md:w-5/12 bg-slate-900 border border-slate-800 p-6 rounded-xl">
-                      <span className="text-xs font-bold text-indigo-400 uppercase">Step {idx + 1}</span>
-                      <h3 className="text-xl font-bold text-white mt-1 mb-2">{step.name}</h3>
-                      <p className="text-slate-400 text-sm leading-relaxed">{step.text}</p>
-                    </div>
-                    <div className="w-2/12 hidden md:block" />
-                  </div>
-                );
-              })}
-            </div>
           </div>
         </div>
       </section>
@@ -721,95 +381,33 @@ export default function MumbaiAIAutomationPage() {
         </div>
       </section>
 
-      {/* Conversion Actions */}
-      <section className="py-20 bg-[#090C18] text-white text-center relative overflow-hidden" id="demo">
-        <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_bottom,_var(--tw-gradient-stops))] from-indigo-900/30 via-transparent to-transparent pointer-events-none" />
-        <div className="container-site relative z-10 max-w-4xl mx-auto">
-          <h2 className="font-display text-4xl font-extrabold sm:text-5xl">
-            Accelerate Your Operations Today
+      {/* Final CTA & Internal Resources */}
+      <section className="py-20 bg-[#090C18] text-white text-center">
+        <div className="container-site max-w-3xl mx-auto">
+          <h2 className="font-display text-3xl sm:text-4xl font-extrabold">
+            Discuss Your Architecture With Senior Engineers
           </h2>
-          <p className="mt-4 text-slate-300 max-w-2xl mx-auto">
-            Book one of our technical scoping sessions to review process mapping and qualify system ROI.
+          <p className="mt-4 text-slate-300 text-sm sm:text-base">
+            Book a 30-minute scoping session to review workflows, cloud hosting, and fixed-scope delivery milestones.
           </p>
-          <div className="mt-10 grid gap-4 sm:grid-cols-2 md:grid-cols-3 justify-center text-left">
-            <div className="bg-slate-900/60 border border-slate-800 p-6 rounded-xl hover:border-indigo-500/50 transition-colors">
-              <span className="text-indigo-400 font-bold block mb-2">01. Free Scoping Call</span>
-              <p className="text-xs text-slate-400 mb-4 leading-relaxed">Book a 30-minute video session to audit your manual data entries and map API workflows.</p>
-              <Link className="text-indigo-400 text-xs font-semibold flex items-center gap-1 hover:text-indigo-300" href="/contact">
-                Schedule Session <ArrowRight size={12} />
-              </Link>
-            </div>
-            <div className="bg-slate-900/60 border border-slate-800 p-6 rounded-xl hover:border-indigo-500/50 transition-colors">
-              <span className="text-indigo-400 font-bold block mb-2">02. Chatbot Sandbox</span>
-              <p className="text-xs text-slate-400 mb-4 leading-relaxed">Test a live context-aware RAG assistant trained on financial compliance FAQs.</p>
-              <Link className="text-indigo-400 text-xs font-semibold flex items-center gap-1 hover:text-indigo-300" href="/contact">
-                Try Sandbox <ArrowRight size={12} />
-              </Link>
-            </div>
-            <div className="bg-slate-900/60 border border-slate-800 p-6 rounded-xl hover:border-indigo-500/50 transition-colors">
-              <span className="text-indigo-400 font-bold block mb-2">03. Voice AI Sandbox</span>
-              <p className="text-xs text-slate-400 mb-4 leading-relaxed">Request an automated call from our voice assistant to verify conversation latency.</p>
-              <Link className="text-indigo-400 text-xs font-semibold flex items-center gap-1 hover:text-indigo-300" href="/contact">
-                Try Phone Agent <ArrowRight size={12} />
-              </Link>
-            </div>
-            <div className="bg-slate-900/60 border border-slate-800 p-6 rounded-xl hover:border-indigo-500/50 transition-colors">
-              <span className="text-indigo-400 font-bold block mb-2">04. Itemized Pricing PDF</span>
-              <p className="text-xs text-slate-400 mb-4 leading-relaxed">Download our guide containing detailed pricing brackets for n8n integrations.</p>
-              <Link className="text-indigo-400 text-xs font-semibold flex items-center gap-1 hover:text-indigo-300" href="/contact">
-                Download PDF <ArrowRight size={12} />
-              </Link>
-            </div>
-            <div className="bg-slate-900/60 border border-slate-800 p-6 rounded-xl hover:border-indigo-500/50 transition-colors">
-              <span className="text-indigo-400 font-bold block mb-2">05. Estimate Scopes</span>
-              <p className="text-xs text-slate-400 mb-4 leading-relaxed">Utilize our interactive project intake tool to get a fixed-scope budget estimate.</p>
-              <Link className="text-indigo-400 text-xs font-semibold flex items-center gap-1 hover:text-indigo-300" href="/contact">
-                Request Estimate <ArrowRight size={12} />
-              </Link>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      {/* Internal Linking & Resources */}
-      <section className="bg-slate-50 py-16 text-slate-900 border-t border-slate-200">
-        <div className="container-site">
-          <h2 className="font-display text-2xl font-bold text-slate-900">
-            Related services and locations
-          </h2>
-          <div className="mt-6 flex flex-wrap gap-3">
-            <Link className="btn-outline text-sm border-slate-300 hover:border-slate-400 text-slate-700 px-4 py-2 rounded-lg" href="/">
-              Home
+          <div className="mt-8 flex flex-wrap justify-center gap-4">
+            <Link className="btn-primary inline-flex items-center gap-2" href="/contact">
+              Schedule Strategy Call <ArrowRight size={16} />
             </Link>
-            <Link className="btn-outline text-sm border-slate-300 hover:border-slate-400 text-slate-700 px-4 py-2 rounded-lg" href="/services/ai-automation">
-              AI Automation Systems
-            </Link>
-            <Link className="btn-outline text-sm border-slate-300 hover:border-slate-400 text-slate-700 px-4 py-2 rounded-lg" href="/services/ai-agent">
-              Voice AI Agents
-            </Link>
-            <Link className="btn-outline text-sm border-slate-300 hover:border-slate-400 text-slate-700 px-4 py-2 rounded-lg" href="/services/chatbot-development">
-              Chatbot Development
-            </Link>
-            <Link className="btn-outline text-sm border-slate-300 hover:border-slate-400 text-slate-700 px-4 py-2 rounded-lg" href="/services/resume-screening">
-              HR Automation
-            </Link>
-            <Link className="btn-outline text-sm border-slate-300 hover:border-slate-400 text-slate-700 px-4 py-2 rounded-lg" href="/blog">
-              Blog
-            </Link>
-            <Link className="btn-outline text-sm border-slate-300 hover:border-slate-400 text-slate-700 px-4 py-2 rounded-lg" href="/contact">
-              Contact
+            <Link className="btn-outline inline-flex items-center gap-2 text-white border-slate-700 hover:bg-slate-800" href="/services/ai-automation">
+              Explore AI Services
             </Link>
           </div>
-          <div className="mt-8 border-t border-slate-200 pt-8">
-            <p className="text-xs font-semibold uppercase tracking-wider text-slate-500 mb-4">External Reference Sources</p>
-            <div className="flex flex-wrap gap-x-6 gap-y-2 text-sm text-slate-600">
-              <a href="https://openai.com" target="_blank" rel="noopener noreferrer" className="hover:text-indigo-600 flex items-center gap-1">OpenAI <Search size={12} /></a>
-              <a href="https://cloud.google.com/ai" target="_blank" rel="noopener noreferrer" className="hover:text-indigo-600 flex items-center gap-1">Google Cloud AI <Search size={12} /></a>
-              <a href="https://www.microsoft.com/ai" target="_blank" rel="noopener noreferrer" className="hover:text-indigo-600 flex items-center gap-1">Microsoft AI <Search size={12} /></a>
-              <a href="https://www.anthropic.com" target="_blank" rel="noopener noreferrer" className="hover:text-indigo-600 flex items-center gap-1">Anthropic <Search size={12} /></a>
-              <a href="https://ai.meta.com" target="_blank" rel="noopener noreferrer" className="hover:text-indigo-600 flex items-center gap-1">Meta AI <Search size={12} /></a>
-              <a href="https://www.nvidia.com/ai" target="_blank" rel="noopener noreferrer" className="hover:text-indigo-600 flex items-center gap-1">NVIDIA AI <Search size={12} /></a>
-            </div>
+          <div className="mt-10 pt-8 border-t border-slate-800 flex flex-wrap justify-center gap-3 text-xs">
+            <Link className="text-slate-300 hover:text-white underline underline-offset-4" href="/services/ai-agent">AI Agent Development</Link>
+            <span className="text-slate-600">·</span>
+            <Link className="text-slate-300 hover:text-white underline underline-offset-4" href="/services/whatsapp-automation">WhatsApp Automation</Link>
+            <span className="text-slate-600">·</span>
+            <Link className="text-slate-300 hover:text-white underline underline-offset-4" href="/services/saas-development">SaaS Engineering</Link>
+            <span className="text-slate-600">·</span>
+            <Link className="text-slate-300 hover:text-white underline underline-offset-4" href="/case-studies">Case Studies</Link>
+            <span className="text-slate-600">·</span>
+            <Link className="text-slate-300 hover:text-white underline underline-offset-4" href="/tools/ai-search-audit">Free AI Search Audit</Link>
           </div>
         </div>
       </section>

@@ -371,6 +371,10 @@ export default function HomePage() {
               Los Angeles
             </Link>
             {", "}
+            <Link className="text-brand-purple underline underline-offset-2 hover:text-indigo-500 transition-colors" href="/locations/us">
+              United States
+            </Link>
+            {", "}
             <Link className="text-brand-purple underline underline-offset-2 hover:text-indigo-500 transition-colors" href="/ranchi">
               Ranchi
             </Link>

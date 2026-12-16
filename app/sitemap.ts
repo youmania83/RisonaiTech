@@ -50,7 +50,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
           } else if (currentRoute.startsWith("/tools")) {
             priority = 0.9;
             changeFrequency = "weekly";
-          } else if (["/delhi", "/gurgaon", "/panipat", "/jaipur", "/ahmedabad", "/indore", "/chandigarh", "/london", "/new-york", "/new-jersey", "/mumbai", "/dublin", "/sydney", "/melbourne", "/san-francisco", "/chicago", "/austin", "/seattle", "/los-angeles", "/houston", "/pune", "/hyderabad", "/chennai", "/noida", "/ranchi", "/patna"].includes(currentRoute)) {
+          } else if (["/delhi", "/gurgaon", "/panipat", "/jaipur", "/ahmedabad", "/indore", "/chandigarh", "/london", "/new-york", "/new-jersey", "/mumbai", "/dublin", "/sydney", "/melbourne", "/los-angeles", "/houston", "/pune", "/hyderabad", "/chennai", "/noida", "/ranchi", "/patna"].includes(currentRoute)) {
             priority = 0.8;
             changeFrequency = "monthly";
           } else if (currentRoute === "/case-studies") {
@@ -93,12 +93,21 @@ export default function sitemap(): MetadataRoute.Sitemap {
     });
   }
 
-  // Add locations/india explicitly (as locations/ is skipped in scanDirectory)
+  // Add locations/india and locations/us explicitly (as locations/ is skipped in scanDirectory)
   const indiaPath = path.join(appDir, "locations", "india", "page.tsx");
   if (fs.existsSync(indiaPath)) {
     sitemapEntries.push({
       url: `${BASE_URL}/locations/india`,
       lastModified: fs.statSync(indiaPath).mtime,
+      changeFrequency: "monthly",
+      priority: 0.8,
+    });
+  }
+  const usPath = path.join(appDir, "locations", "us", "page.tsx");
+  if (fs.existsSync(usPath)) {
+    sitemapEntries.push({
+      url: `${BASE_URL}/locations/us`,
+      lastModified: fs.statSync(usPath).mtime,
       changeFrequency: "monthly",
       priority: 0.8,
     });
