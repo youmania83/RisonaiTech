@@ -414,7 +414,7 @@ export default function ChandigarhChatbotSolutions() {
             <Link className="btn-primary inline-flex items-center gap-2" href="/contact">
               Schedule Strategy Call <ArrowRight size={16} />
             </Link>
-            <Link className="btn-outline inline-flex items-center gap-2 text-white border-slate-700 hover:bg-slate-800" href="/services/chatbot-development">
+            <Link className="btn-outline inline-flex items-center gap-2" href="/services/chatbot-development">
               Explore Chatbot Services
             </Link>
           </div>

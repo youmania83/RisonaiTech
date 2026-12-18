@@ -144,9 +144,9 @@ export default function Pricing() {
                     target="_blank"
                     rel="noopener noreferrer"
                     aria-label={`${pkg.ctaText} for ${pkg.name} on WhatsApp`}
-                    className={`btn-primary w-full justify-center text-xs font-semibold py-3 ${
+                    className={`w-full justify-center text-xs font-semibold py-3 ${
                       pkg.recommended
-                        ? "bg-gradient-to-r from-indigo-500 to-fuchsia-500 hover:from-indigo-600 hover:to-fuchsia-600 border-none text-white"
+                        ? "btn-primary bg-gradient-to-r from-indigo-500 to-fuchsia-500 hover:from-indigo-600 hover:to-fuchsia-600 border-none text-white"
                         : "btn-outline border-slate-200 text-slate-700 bg-white hover:bg-slate-50 hover:border-slate-300 shadow-sm"
                     }`}
                   >

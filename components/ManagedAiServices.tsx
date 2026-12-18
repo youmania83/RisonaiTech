@@ -327,7 +327,10 @@ export default function ManagedAiServices() {
                       }}
                     >
                       {isRecommended && (
-                        <div className="absolute -top-3.5 left-1/2 -translate-x-1/2 px-3.5 py-1 rounded-full text-[10px] font-bold uppercase tracking-wider bg-slate-900 text-white flex items-center gap-1.5 shadow-md">
+                        <div
+                          className="absolute -top-3.5 left-1/2 -translate-x-1/2 px-3.5 py-1 rounded-full text-[10px] font-bold uppercase tracking-wider flex items-center gap-1.5 shadow-md"
+                          style={{ backgroundColor: "#111111", color: "#FFFFFF" }}
+                        >
                           Most Active
                         </div>
                       )}
@@ -362,9 +365,9 @@ export default function ManagedAiServices() {
                           target="_blank"
                           rel="noopener noreferrer"
                           aria-label={`Discuss ${activePlan.name} Retainer on WhatsApp`}
-                          className={`btn-primary w-full justify-center text-xs font-semibold py-3 ${
+                          className={`w-full justify-center text-xs font-semibold py-3 ${
                             isRecommended
-                              ? "bg-slate-900 text-white"
+                              ? "btn-primary"
                               : "btn-outline border-slate-200 text-slate-700 bg-white hover:bg-slate-50 shadow-sm"
                           }`}
                         >
