@@ -27,50 +27,48 @@ export const metadata: Metadata = {
   alternates: { canonical: "/" },
 };
 
-const faqItems = [
+const faqItems: { q: string; a: string; showCta?: boolean }[] = [
   {
-    q: "What does RisonAI Tech specialize in?",
-    a: "We are an AI Automation & AI Systems Infrastructure Company. We build AI workflows, operational infrastructure, and scalable SaaS platforms that reduce manual work and increase business efficiency.",
+    q: "What is AI automation and how is it different from regular automation?",
+    a: "Regular automation follows fixed rules (if X, then Y). AI automation uses language models to understand text, voice, and documents, so it can handle messy, unpredictable tasks like replying to customer queries or sorting resumes.",
   },
   {
-    q: "How does AI automation reduce operational costs?",
-    a: "By replacing repetitive manual tasks like lead qualification, data entry, customer support triage, and AI-powered resume screening with intelligent AI agents and API integrations, businesses often save thousands of manual hours annually and cut first-pass screening time by 70-80%.",
+    q: "Which business tasks can I automate with AI?",
+    a: "Customer support, lead qualification, appointment booking, WhatsApp replies, invoice and document processing, resume screening, follow-up emails, and report generation.",
   },
   {
-    q: "How long does it take to deploy an AI system?",
-    a: "A targeted AI workflow automation takes 2–4 weeks. Full SaaS platforms or comprehensive CRM automation infrastructure typically take 8–16 weeks. We deliver in iterative 2-week sprints.",
+    q: "How much does AI automation cost for a small business?",
+    a: "Costs depend on complexity. Targeted website chatbots start at ₹20,000 ($359 internationally), WhatsApp automation starts at ₹25,000 ($449), core AI workflow pipelines start at ₹30,000 ($539), autonomous AI agents and custom CRM builds start at ₹40,000 ($719), and full multi-tenant SaaS platforms start at ₹1,20,000 ($2,159)—plus low monthly API usage. We share a fixed quote after a free consultation.",
+    showCta: true,
   },
   {
-    q: "Are the AI Customer Support Agents trained on our data?",
-    a: "Yes. We use Retrieval-Augmented Generation (RAG) architecture to train the AI strictly on your company's knowledge base, ensuring accurate, context-aware responses without hallucination.",
+    q: "Will AI automation replace my employees?",
+    a: "It mainly removes repetitive work such as data entry, follow-ups, and FAQs. Your team then spends more time on sales, relationships, and decisions that need human judgment.",
   },
   {
-    q: "Do you build internal operations dashboards?",
-    a: "Absolutely. We engineer custom internal tools and performance dashboards that connect to your AI systems, giving your operations team full visibility and control.",
+    q: "How long does it take to set up AI automation?",
+    a: "Simple automations and focused chatbots go live in 1 to 2 weeks via our sprint model. Larger custom workflows usually take 2 to 4 weeks, and multi-system enterprise or SaaS integrations take 4 to 8 weeks depending on testing.",
   },
   {
-    q: "Do clients own the AI system infrastructure?",
-    a: "Yes. We operate on a full-ownership model. At project close, you receive the complete source code, deployment configurations, and system documentation. No vendor lock-in.",
+    q: "Is my business data safe when using AI tools?",
+    a: "Yes, if the system is built properly. We use secure APIs, restrict access, isolate vector databases inside your cloud, avoid storing sensitive data unnecessarily, and configure setups so your data isn't used to train public models.",
   },
   {
-    q: "Can RisonAI Tech integrate AI into our existing CRM?",
-    a: "Yes. We build custom API middleware to integrate LLM capabilities directly into existing operational hubs like HubSpot, Zoho, or Salesforce to automate data entry and lead scoring.",
+    q: "Can AI automation connect with my existing tools (WhatsApp, CRM, Google Sheets, website)?",
+    a: "Yes. Most setups integrate with WhatsApp Business API, Google Workspace, HubSpot, Zoho, Salesforce, payment gateways, and websites through custom APIs or tools like n8n and Make.",
   },
   {
-    q: "Do you build agentic AI systems with skills graphs and contextual evaluation?",
-    a: "Yes. For complex automation, we build agentic AI systems with Skills Graph memory, contextual evaluation loops, tool use, and human-in-the-loop controls so the system can act reliably across multi-step business workflows.",
+    q: "What are AI agents, and do I need one?",
+    a: "An AI agent is an AI that completes multi-step tasks on its own, such as researching a lead, drafting an email, and updating your CRM. You need one if your process has several steps that currently take staff time.",
   },
   {
-    q: "What is the typical ROI on an AI automation project?",
-    a: "Our clients typically see a 3× increase in operational efficiency, a 60% reduction in customer response times, and significant savings in administrative overhead within the first quarter of deployment.",
+    q: "How do I know if my business is ready for AI automation?",
+    a: "If you have repetitive tasks, high message or lead volume, or staff spending hours on manual work, you're ready. You don't need technical knowledge, just a clear process to automate.",
+    showCta: true,
   },
   {
-    q: "What is the minimum engagement size?",
-    a: "Our targeted automation projects start at ₹20,000. Comprehensive operational transformation and SaaS engineering projects typically start at ₹1,20,000+.",
-  },
-  {
-    q: "How do we begin the transformation process?",
-    a: "Contact us to schedule an AI Systems Strategy Session. We will audit your current workflows, map out automation opportunities, and deliver a fixed-price architectural proposal within 48 hours.",
+    q: "How do I measure ROI from AI automation?",
+    a: "Track hours saved, response time, leads converted, and errors reduced before and after. Most businesses see payback within 2 to 6 months when they automate high-volume tasks first.",
   },
 ];
 
@@ -286,9 +284,21 @@ export default function HomePage() {
             </p>
             <div className="mt-10 grid gap-4 sm:grid-cols-2">
               {faqItems.map((faq) => (
-                <div className="card-base p-6" key={faq.q}>
-                  <h3 className="font-semibold text-slate-900">{faq.q}</h3>
-                  <p className="mt-2 text-sm leading-relaxed text-slate-600">{faq.a}</p>
+                <div className="card-base flex flex-col justify-between p-6" key={faq.q}>
+                  <div>
+                    <h3 className="font-semibold text-slate-900">{faq.q}</h3>
+                    <p className="mt-2 text-sm leading-relaxed text-slate-600">{faq.a}</p>
+                  </div>
+                  {faq.showCta && (
+                    <div className="mt-4 pt-3 border-t border-slate-100">
+                      <Link
+                        href="/contact"
+                        className="inline-flex items-center gap-1.5 rounded-lg bg-brand-purple px-3.5 py-2 text-xs font-semibold text-white hover:bg-indigo-700 transition-colors"
+                      >
+                        Book a free consultation <ArrowRight size={13} />
+                      </Link>
+                    </div>
+                  )}
                 </div>
               ))}
             </div>
