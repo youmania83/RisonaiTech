@@ -482,11 +482,12 @@ export default function VoiceAIPage() {
       <section className="py-16" style={{ backgroundColor: "#090C18" }}>
         <div className="container-site">
           <p className="mb-6 text-xs font-semibold uppercase tracking-widest text-white/40">Related guides</p>
-          <div className="grid gap-4 sm:grid-cols-3">
+          <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
             {[
-              { href: "/blog/ai-agents-for-business-automation", tag: "Guide", title: "AI Agents for Business Automation", desc: "What AI agents cost, how to deploy them, and the difference between task agents and voice agents." },
-              { href: "/services/chatbot-development", tag: "Service", title: "AI Chatbot Development", desc: "RAG chatbots for website and WhatsApp — text-channel companion to voice AI agents." },
-              { href: "/services/whatsapp-automation", tag: "Service", title: "WhatsApp Automation", desc: "AI-powered WhatsApp workflows that complement voice AI for full omnichannel coverage." },
+              { href: "/blog/full-duplex-voice-ai-telephony-architecture", tag: "Architecture", title: "Full-Duplex Voice AI Telephony", desc: "Sub-500ms WebRTC/SIP streaming, turn-taking, and barge-in detection." },
+              { href: "/blog/ai-voice-agents-vs-traditional-ivr", tag: "Guide", title: "Voice AI vs Traditional IVR", desc: "2026 enterprise migration guide replacing legacy DTMF phone trees." },
+              { href: "/blog/ai-agents-for-business-automation", tag: "Guide", title: "AI Agents for Business Automation", desc: "What AI agents cost, how to deploy them, and voice vs task agent patterns." },
+              { href: "/services/whatsapp-automation", tag: "Service", title: "WhatsApp Automation", desc: "AI-powered WhatsApp workflows that complement voice AI for omnichannel coverage." },
             ].map((item) => (
               <Link key={item.href} href={item.href} className="card-base block p-6 transition-shadow hover:shadow-md">
                 <span className="text-xs font-semibold uppercase tracking-widest text-[#a78bfa]">{item.tag}</span>
