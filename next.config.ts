@@ -47,6 +47,13 @@ const nextConfig: NextConfig = {
         destination: "https://risonaitech.com/:path*",
         permanent: true,
       },
+      // app subdomain → root canonical (fixes wildcard DNS 404 in GSC)
+      {
+        source: "/:path*",
+        has: [{ type: "host", value: "app.risonaitech.com" }],
+        destination: "https://risonaitech.com/:path*",
+        permanent: true,
+      },
       // legacy locations redirects
       {
         source: "/locations",
