@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { ArrowRight, CheckCircle2 } from "lucide-react";
 import { graph, breadcrumbSchema, articleSchema, faqSchemaFromPairs } from "@/lib/seo";
+import BlogTopicCluster from "@/components/BlogTopicCluster";
 
 export const metadata: Metadata = {
   title: { absolute: "Why Your Website Is Not Showing in AI Search (2026) — 9 Causes & Fixes | RisonAI Tech" },
@@ -316,6 +317,7 @@ export default function WhyWebsiteNotShowingInAiSearchPost() {
           </Link>
         </div>
       </section>
+    <BlogTopicCluster currentSlug="/blog/why-your-website-is-not-showing-in-ai-search" />
     </>
   );
 }

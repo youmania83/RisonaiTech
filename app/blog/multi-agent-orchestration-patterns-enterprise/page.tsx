@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { ArrowRight, Network, GitBranch, Layers, Cpu, Database, CheckCircle2, Workflow, ShieldCheck } from "lucide-react";
 import { graph, breadcrumbSchema, articleSchema, faqSchemaFromPairs } from "@/lib/seo";
+import BlogTopicCluster from "@/components/BlogTopicCluster";
 
 export const metadata: Metadata = {
   title: { absolute: "Multi-Agent Orchestration Patterns: Enterprise Guide" },
@@ -302,6 +303,7 @@ export default function MultiAgentOrchestrationPatternsPost() {
           </article>
         </div>
       </section>
+    <BlogTopicCluster currentSlug="/blog/multi-agent-orchestration-patterns-enterprise" />
     </>
   );
 }

@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { ArrowRight, CheckCircle2, ShieldAlert, ShieldCheck, Lock, Terminal, Cpu, Layers, GitBranch, RefreshCw, FileText } from "lucide-react";
 import { graph, breadcrumbSchema, articleSchema, faqSchemaFromPairs } from "@/lib/seo";
+import BlogTopicCluster from "@/components/BlogTopicCluster";
 
 export const metadata: Metadata = {
   title: { absolute: "Enterprise AI Agents Governance: Guardrails & Architecture" },
@@ -354,6 +355,7 @@ export default function EnterpriseAIAgentGovernancePost() {
           </article>
         </div>
       </section>
+    <BlogTopicCluster currentSlug="/blog/enterprise-ai-agents-governance-architecture" />
     </>
   );
 }

@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { ArrowRight } from "lucide-react";
 import { graph, breadcrumbSchema, articleSchema, faqSchemaFromPairs } from "@/lib/seo";
+import BlogTopicCluster from "@/components/BlogTopicCluster";
 
 export const metadata: Metadata = {
   title: { absolute: "SaaS Development Cost in India: 2026 Breakdown | RisonAI Tech" },
@@ -369,6 +370,7 @@ export default function SaasCostPost() {
           </Link>
         </div>
       </section>
+    <BlogTopicCluster currentSlug="/blog/saas-development-cost-india" />
     </>
   );
 }

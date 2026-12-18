@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { ArrowRight, PhoneCall, Radio, Zap, Volume2, ShieldCheck, Cpu, Layers, GitBranch, Mic } from "lucide-react";
 import { graph, breadcrumbSchema, articleSchema, faqSchemaFromPairs } from "@/lib/seo";
+import BlogTopicCluster from "@/components/BlogTopicCluster";
 
 export const metadata: Metadata = {
   title: { absolute: "Full-Duplex Voice AI Telephony: Sub-500ms Architecture" },
@@ -302,6 +303,7 @@ export default function FullDuplexVoiceAIPost() {
           </article>
         </div>
       </section>
+    <BlogTopicCluster currentSlug="/blog/full-duplex-voice-ai-telephony-architecture" />
     </>
   );
 }

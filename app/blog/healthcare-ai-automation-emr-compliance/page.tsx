@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { ArrowRight, Activity, Stethoscope, ShieldCheck, Database, Calendar, FileText, CheckCircle2 } from "lucide-react";
 import { graph, breadcrumbSchema, articleSchema, faqSchemaFromPairs } from "@/lib/seo";
+import BlogTopicCluster from "@/components/BlogTopicCluster";
 
 export const metadata: Metadata = {
   title: { absolute: "Healthcare AI Automation: Clinical Triage & EMR Compliance" },
@@ -228,6 +229,7 @@ export default function HealthcareAIAutomationPost() {
           </article>
         </div>
       </section>
+    <BlogTopicCluster currentSlug="/blog/healthcare-ai-automation-emr-compliance" />
     </>
   );
 }

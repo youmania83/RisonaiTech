@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { ArrowRight, DollarSign, Calculator, TrendingUp, BarChart3, PieChart, ShieldCheck, CheckCircle2 } from "lucide-react";
 import { graph, breadcrumbSchema, articleSchema, faqSchemaFromPairs } from "@/lib/seo";
+import BlogTopicCluster from "@/components/BlogTopicCluster";
 
 export const metadata: Metadata = {
   title: { absolute: "Enterprise AI Automation ROI: CFO Guide to Token Economics" },
@@ -244,6 +245,7 @@ export default function EnterpriseAIROIPost() {
           </article>
         </div>
       </section>
+    <BlogTopicCluster currentSlug="/blog/enterprise-ai-automation-roi-cfo-framework" />
     </>
   );
 }

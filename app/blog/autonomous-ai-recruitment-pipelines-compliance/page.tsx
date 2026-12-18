@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { ArrowRight, UserCheck, ShieldAlert, Award, FileSpreadsheet, Lock, CheckCircle2, Scale } from "lucide-react";
 import { graph, breadcrumbSchema, articleSchema, faqSchemaFromPairs } from "@/lib/seo";
+import BlogTopicCluster from "@/components/BlogTopicCluster";
 
 export const metadata: Metadata = {
   title: { absolute: "Autonomous AI Recruitment Pipelines & Algorithmic Compliance" },
@@ -263,6 +264,7 @@ export default function AutonomousAIRecruitmentPost() {
           </article>
         </div>
       </section>
+    <BlogTopicCluster currentSlug="/blog/autonomous-ai-recruitment-pipelines-compliance" />
     </>
   );
 }

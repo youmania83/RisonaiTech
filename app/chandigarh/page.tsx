@@ -298,6 +298,12 @@ export default function ChandigarhPage() {
             <Link className="btn-outline text-sm" href="/jaipur">
               Jaipur page
             </Link>
+            <Link className="btn-outline text-sm" href="/chandigarh/chatbot-solutions">
+              Chandigarh Chatbot Solutions
+            </Link>
+            <Link className="btn-outline text-sm" href="/locations/india">
+              All India Hubs
+            </Link>
             <Link className="btn-outline text-sm" href="/contact">
               Contact
             </Link>

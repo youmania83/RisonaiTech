@@ -412,21 +412,30 @@ export default function IndiaPage() {
             Specific location pages
           </h2>
           <div className="mt-6 flex flex-wrap gap-3">
-            <Link className="btn-outline text-sm" href="/delhi">
-              Delhi
-            </Link>
-            <Link className="btn-outline text-sm" href="/gurgaon">
-              Gurgaon
-            </Link>
-            <Link className="btn-outline text-sm" href="/panipat">
-              Panipat
-            </Link>
-            <Link className="btn-outline text-sm" href="/services">
-              All Services
-            </Link>
-            <Link className="btn-outline text-sm" href="/contact">
-              Contact Us
-            </Link>
+            {[
+              { href: "/panipat", label: "Panipat (HQ)" },
+              { href: "/delhi", label: "Delhi" },
+              { href: "/gurgaon", label: "Gurgaon" },
+              { href: "/noida", label: "Noida" },
+              { href: "/mumbai", label: "Mumbai" },
+              { href: "/pune", label: "Pune" },
+              { href: "/chennai", label: "Chennai" },
+              { href: "/hyderabad", label: "Hyderabad" },
+              { href: "/chandigarh", label: "Chandigarh" },
+              { href: "/chandigarh/chatbot-solutions", label: "Chandigarh Chatbots" },
+              { href: "/ahmedabad", label: "Ahmedabad" },
+              { href: "/jaipur", label: "Jaipur" },
+              { href: "/indore", label: "Indore" },
+              { href: "/ranchi", label: "Ranchi" },
+              { href: "/patna", label: "Patna" },
+              { href: "/locations/us", label: "US Offshore Hub" },
+              { href: "/services", label: "All Services" },
+              { href: "/contact", label: "Contact Us" },
+            ].map((item) => (
+              <Link className="btn-outline text-sm" href={item.href} key={item.href}>
+                {item.label}
+              </Link>
+            ))}
           </div>
         </div>
       </section>

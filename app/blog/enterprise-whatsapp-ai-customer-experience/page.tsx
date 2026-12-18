@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { ArrowRight, MessageSquare, ShoppingBag, RefreshCw, Zap, ShieldCheck, Database, Layers, CheckCircle2 } from "lucide-react";
 import { graph, breadcrumbSchema, articleSchema, faqSchemaFromPairs } from "@/lib/seo";
+import BlogTopicCluster from "@/components/BlogTopicCluster";
 
 export const metadata: Metadata = {
   title: { absolute: "Enterprise WhatsApp AI Customer Experience: Flows & Commerce" },
@@ -242,6 +243,7 @@ export default function EnterpriseWhatsAppAIPost() {
           </article>
         </div>
       </section>
+    <BlogTopicCluster currentSlug="/blog/enterprise-whatsapp-ai-customer-experience" />
     </>
   );
 }

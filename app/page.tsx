@@ -330,7 +330,11 @@ export default function HomePage() {
       <section className="py-10" style={{ backgroundColor: "var(--bg-secondary)", borderTop: "1px solid var(--border)" }}>
         <div className="container-site">
           <p className="text-sm text-slate-500">
-            Serving clients in{" "}
+            Serving clients across{" "}
+            <Link className="text-brand-purple underline underline-offset-2 hover:text-indigo-500 transition-colors" href="/locations/india">
+              India
+            </Link>
+            {": "}
             <Link className="text-brand-purple underline underline-offset-2 hover:text-indigo-500 transition-colors" href="/delhi">
               Delhi
             </Link>
@@ -359,20 +363,28 @@ export default function HomePage() {
               Chennai
             </Link>
             {", "}
-            <Link className="text-brand-purple underline underline-offset-2 hover:text-indigo-500 transition-colors" href="/sydney">
-              Sydney
+            <Link className="text-brand-purple underline underline-offset-2 hover:text-indigo-500 transition-colors" href="/hyderabad">
+              Hyderabad
             </Link>
             {", "}
-            <Link className="text-brand-purple underline underline-offset-2 hover:text-indigo-500 transition-colors" href="/dublin">
-              Dublin
+            <Link className="text-brand-purple underline underline-offset-2 hover:text-indigo-500 transition-colors" href="/chandigarh">
+              Chandigarh
+            </Link>
+            {" ("}
+            <Link className="text-brand-purple underline underline-offset-2 hover:text-indigo-500 transition-colors" href="/chandigarh/chatbot-solutions">
+              chatbots
+            </Link>
+            {"), "}
+            <Link className="text-brand-purple underline underline-offset-2 hover:text-indigo-500 transition-colors" href="/ahmedabad">
+              Ahmedabad
             </Link>
             {", "}
-            <Link className="text-brand-purple underline underline-offset-2 hover:text-indigo-500 transition-colors" href="/los-angeles">
-              Los Angeles
+            <Link className="text-brand-purple underline underline-offset-2 hover:text-indigo-500 transition-colors" href="/jaipur">
+              Jaipur
             </Link>
             {", "}
-            <Link className="text-brand-purple underline underline-offset-2 hover:text-indigo-500 transition-colors" href="/locations/us">
-              United States
+            <Link className="text-brand-purple underline underline-offset-2 hover:text-indigo-500 transition-colors" href="/indore">
+              Indore
             </Link>
             {", "}
             <Link className="text-brand-purple underline underline-offset-2 hover:text-indigo-500 transition-colors" href="/ranchi">
@@ -382,7 +394,43 @@ export default function HomePage() {
             <Link className="text-brand-purple underline underline-offset-2 hover:text-indigo-500 transition-colors" href="/patna">
               Patna
             </Link>
-            {" and across India & Australia. Explore "}
+            {" — plus remote delivery in "}
+            <Link className="text-brand-purple underline underline-offset-2 hover:text-indigo-500 transition-colors" href="/locations/us">
+              United States
+            </Link>
+            {" ("}
+            <Link className="text-brand-purple underline underline-offset-2 hover:text-indigo-500 transition-colors" href="/los-angeles">
+              Los Angeles
+            </Link>
+            {", "}
+            <Link className="text-brand-purple underline underline-offset-2 hover:text-indigo-500 transition-colors" href="/new-york">
+              New York
+            </Link>
+            {", "}
+            <Link className="text-brand-purple underline underline-offset-2 hover:text-indigo-500 transition-colors" href="/new-jersey">
+              New Jersey
+            </Link>
+            {", "}
+            <Link className="text-brand-purple underline underline-offset-2 hover:text-indigo-500 transition-colors" href="/houston">
+              Houston
+            </Link>
+            {"), "}
+            <Link className="text-brand-purple underline underline-offset-2 hover:text-indigo-500 transition-colors" href="/london">
+              London
+            </Link>
+            {", "}
+            <Link className="text-brand-purple underline underline-offset-2 hover:text-indigo-500 transition-colors" href="/dublin">
+              Dublin
+            </Link>
+            {", "}
+            <Link className="text-brand-purple underline underline-offset-2 hover:text-indigo-500 transition-colors" href="/sydney">
+              Sydney
+            </Link>
+            {", and "}
+            <Link className="text-brand-purple underline underline-offset-2 hover:text-indigo-500 transition-colors" href="/melbourne">
+              Melbourne
+            </Link>
+            {". Explore "}
             <Link className="text-brand-purple underline underline-offset-2 hover:text-indigo-500 transition-colors" href="/#case-studies">
               proof of work
             </Link>

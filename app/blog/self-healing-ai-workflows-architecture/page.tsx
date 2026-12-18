@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { ArrowRight, RefreshCw, Cpu, AlertTriangle, CheckCircle2, Zap, GitBranch, Layers, ShieldCheck } from "lucide-react";
 import { graph, breadcrumbSchema, articleSchema, faqSchemaFromPairs } from "@/lib/seo";
+import BlogTopicCluster from "@/components/BlogTopicCluster";
 
 export const metadata: Metadata = {
   title: { absolute: "Self-Healing AI Workflows: Zero-Downtime Automation" },
@@ -242,6 +243,7 @@ export default function SelfHealingAIWorkflowsPost() {
           </article>
         </div>
       </section>
+    <BlogTopicCluster currentSlug="/blog/self-healing-ai-workflows-architecture" />
     </>
   );
 }

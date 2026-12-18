@@ -19,6 +19,7 @@ import {
   articleSchema,
   faqSchemaFromPairs,
 } from "@/lib/seo";
+import BlogTopicCluster from "@/components/BlogTopicCluster";
 
 export const metadata: Metadata = {
   title: { absolute: "How AI Saves Indian Business Owners Lakhs Every Year | RisonAI Tech" },
@@ -649,6 +650,7 @@ export default function AiEmployeeNeverSleepsPost() {
           </Link>
         </div>
       </section>
+    <BlogTopicCluster currentSlug="/blog/ai-employee-never-sleeps" />
     </>
   );
 }

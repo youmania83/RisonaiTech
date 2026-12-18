@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { ArrowRight, CheckCircle2 } from "lucide-react";
 import { graph, breadcrumbSchema, articleSchema, faqSchemaFromPairs } from "@/lib/seo";
+import BlogTopicCluster from "@/components/BlogTopicCluster";
 
 export const metadata: Metadata = {
   title: { absolute: "AI and Automation: How They Work Together to Transform Business | RisonAI Tech" },
@@ -303,6 +304,7 @@ export default function AiAndAutomationPost() {
           </Link>
         </div>
       </section>
+    <BlogTopicCluster currentSlug="/blog/ai-and-automation" />
     </>
   );
 }

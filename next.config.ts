@@ -49,13 +49,18 @@ const nextConfig: NextConfig = {
       },
       // legacy locations redirects
       {
-        source: "/locations/delhi",
-        destination: "/delhi",
+        source: "/locations",
+        destination: "/locations/india",
         permanent: true,
       },
       {
-        source: "/locations/gurgaon",
-        destination: "/gurgaon",
+        source: "/pricing",
+        destination: "/services",
+        permanent: true,
+      },
+      {
+        source: "/locations/:city(delhi|gurgaon|mumbai|pune|noida|chennai|hyderabad|chandigarh|jaipur|indore|ahmedabad|panipat|patna|ranchi)",
+        destination: "/:city",
         permanent: true,
       },
       // Consolidate zero-click US city doorway clones to dedicated /locations/us hub

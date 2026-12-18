@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { ArrowRight, CheckCircle2 } from "lucide-react";
 import { articleSchema, breadcrumbSchema, faqSchemaFromPairs, graph } from "@/lib/seo";
+import BlogTopicCluster from "@/components/BlogTopicCluster";
 
 export const metadata: Metadata = {
   title: {
@@ -252,6 +253,7 @@ export default function AiResumeScreeningIndiaPage() {
           </div>
         </div>
       </article>
+    <BlogTopicCluster currentSlug="/blog/ai-resume-screening-india" />
     </>
   );
 }

@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { ArrowRight, Monitor, Eye, MousePointer, Terminal, Layers, ShieldCheck, CheckCircle2, Cpu } from "lucide-react";
 import { graph, breadcrumbSchema, articleSchema, faqSchemaFromPairs } from "@/lib/seo";
+import BlogTopicCluster from "@/components/BlogTopicCluster";
 
 export const metadata: Metadata = {
   title: { absolute: "Computer-Use AI Agents: Automating Legacy GUI Systems" },
@@ -239,6 +240,7 @@ export default function ComputerUseAIAgentsPost() {
           </article>
         </div>
       </section>
+    <BlogTopicCluster currentSlug="/blog/computer-use-ai-agents-enterprise-gui-automation" />
     </>
   );
 }

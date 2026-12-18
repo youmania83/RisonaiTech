@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { ArrowRight, Lock, Server, ShieldCheck, Database, HardDrive, Cpu, Terminal, CheckCircle2 } from "lucide-react";
 import { graph, breadcrumbSchema, articleSchema, faqSchemaFromPairs } from "@/lib/seo";
+import BlogTopicCluster from "@/components/BlogTopicCluster";
 
 export const metadata: Metadata = {
   title: { absolute: "Private Enterprise AI Agents: On-Premise & Data Sovereignty" },
@@ -236,6 +237,7 @@ export default function PrivateEnterpriseAIAgentsPost() {
           </article>
         </div>
       </section>
+    <BlogTopicCluster currentSlug="/blog/private-enterprise-ai-agents-data-sovereignty" />
     </>
   );
 }

@@ -958,6 +958,15 @@ export default function AEOGEOPage() {
             <Link className="btn-outline text-xs sm:text-sm" href="/services/crm-development">
               CRM &amp; Workflow Automation
             </Link>
+            <Link className="btn-outline text-xs sm:text-sm" href="/blog/schema-markup-for-ai-search-geo">
+              JSON-LD Schema for GEO Guide
+            </Link>
+            <Link className="btn-outline text-xs sm:text-sm" href="/blog/free-ai-seo-audit-checklist">
+              Free AI SEO Audit Checklist
+            </Link>
+            <Link className="btn-outline text-xs sm:text-sm" href="/blog/why-your-website-is-not-showing-in-ai-search">
+              Why Sites Miss AI Search
+            </Link>
             <Link className="btn-outline text-xs sm:text-sm" href="/tools/ai-search-audit">
               Free AI Search Ranking Audit Tool
             </Link>

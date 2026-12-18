@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { ArrowRight, CheckCircle2 } from "lucide-react";
 import { graph, breadcrumbSchema, articleSchema, faqSchemaFromPairs } from "@/lib/seo";
+import BlogTopicCluster from "@/components/BlogTopicCluster";
 
 export const metadata: Metadata = {
   title: { absolute: "AI vs Automation: Key Differences Every Business Owner Should Know | RisonAI Tech" },
@@ -332,6 +333,7 @@ export default function AiVsAutomationPost() {
           </Link>
         </div>
       </section>
+    <BlogTopicCluster currentSlug="/blog/ai-vs-automation" />
     </>
   );
 }

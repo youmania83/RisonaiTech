@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { ArrowRight, CheckCircle2 } from "lucide-react";
 import { graph, breadcrumbSchema, articleSchema, faqSchemaFromPairs } from "@/lib/seo";
+import BlogTopicCluster from "@/components/BlogTopicCluster";
 
 export const metadata: Metadata = {
   title: { absolute: "AI Agents for Business Automation: Complete Guide for 2026 | RisonAI Tech" },
@@ -369,6 +370,7 @@ export default function AiAgentsPost() {
           </Link>
         </div>
       </section>
+    <BlogTopicCluster currentSlug="/blog/ai-agents-for-business-automation" />
     </>
   );
 }

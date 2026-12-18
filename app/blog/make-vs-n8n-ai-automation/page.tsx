@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { ArrowRight, CheckCircle2 } from "lucide-react";
 import { graph, breadcrumbSchema, articleSchema, faqSchemaFromPairs } from "@/lib/seo";
+import BlogTopicCluster from "@/components/BlogTopicCluster";
 
 export const metadata: Metadata = {
   title: { absolute: "Make.com vs n8n: 2026 AI Automation Platform Comparison" },
@@ -313,6 +314,7 @@ export default function MakeVsN8nPost() {
           </Link>
         </div>
       </section>
+    <BlogTopicCluster currentSlug="/blog/make-vs-n8n-ai-automation" />
     </>
   );
 }

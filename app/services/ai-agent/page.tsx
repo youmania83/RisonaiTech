@@ -542,6 +542,18 @@ export default function AIAgentPage() {
             <Link className="btn-outline text-sm" href="/patna">
               Patna AI agents
             </Link>
+            <Link className="btn-outline text-sm" href="/blog/enterprise-ai-agents-governance-architecture">
+              Enterprise Agent Governance
+            </Link>
+            <Link className="btn-outline text-sm" href="/blog/multi-agent-orchestration-patterns-enterprise">
+              Multi-Agent Orchestration
+            </Link>
+            <Link className="btn-outline text-sm" href="/blog/computer-use-ai-agents-enterprise-gui-automation">
+              Computer-Use GUI Agents
+            </Link>
+            <Link className="btn-outline text-sm" href="/blog/private-enterprise-ai-agents-data-sovereignty">
+              Private VPC Agents
+            </Link>
             <Link className="btn-outline text-sm" href="/contact">
               AI Scoping Call
             </Link>
