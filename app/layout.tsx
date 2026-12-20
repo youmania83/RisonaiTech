@@ -146,7 +146,7 @@ const organizationSchema = {
   "@id": `${BASE_URL}/#organization`,
   name: "RisonAI Tech",
   legalName: "RisonAI Tech",
-  alternateName: ["Risonai Tech", "RisonAI", "Rison AI Tech"],
+  alternateName: ["Rison AI Tech", "RisonAiTech", "Risonai Tech", "RisonAI"],
   founder: {
     "@type": "Person",
     "@id": `${BASE_URL}/#founder`,
@@ -272,7 +272,7 @@ const localBusinessSchema = {
   "@id": "https://risonaitech.com/#business",
   name: "RisonAI Tech",
   legalName: "RisonAI Tech",
-  alternateName: ["Risonai Tech", "RisonAI", "Rison AI Tech"],
+  alternateName: ["Rison AI Tech", "RisonAiTech", "Risonai Tech", "RisonAI"],
   founder: {
     "@type": "Person",
     "@id": `${BASE_URL}/#founder`,

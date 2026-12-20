@@ -20,8 +20,7 @@ export default function Testimonials() {
           </Reveal>
           <Reveal delay={0.14}>
             <p className="mt-4 text-lg text-brand-gray">
-              We don&apos;t anonymise our work. Here&apos;s what clients say after we
-              deliver.
+              Here&apos;s what clients say after we deliver.
             </p>
           </Reveal>
         </div>

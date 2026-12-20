@@ -59,9 +59,9 @@ export default function HomeAiAuditBanner() {
                 AI Search Ranking Audit
               </h2>
               <p className="mt-2 max-w-2xl text-sm leading-relaxed text-slate-650 sm:text-base">
-                Enter your website URL or business name — get your AI
-                visibility score in seconds. See how ChatGPT, Perplexity,
-                Claude and Gemini view your brand.
+                Enter your website URL or business name to get an estimated AI
+                readiness score in seconds based on your technical, schema, and
+                content signals.
               </p>
             </div>
 

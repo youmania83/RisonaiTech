@@ -21,7 +21,7 @@ import HumanVsAi from "@/components/HumanVsAi";
 import ManagedAiServices from "@/components/ManagedAiServices";
 
 export const metadata: Metadata = {
-  title: "RisonAI Tech | AI Automation Agency & AI Agents in India",
+  title: "RisonAI Tech | AI Automation Agency & Agentic AI Systems India",
   description:
     "India's AI automation agency. We engineer autonomous AI agents, voice AI callers, WhatsApp automation & custom CRM workflows. 40+ systems shipped. Fixed-price sprints.",
   alternates: { canonical: "/" },
@@ -38,7 +38,7 @@ const faqItems: { q: string; a: string; showCta?: boolean }[] = [
   },
   {
     q: "How much does AI automation cost for a small business?",
-    a: "Costs depend on complexity. Targeted website chatbots start at ₹20,000 ($359 internationally), WhatsApp automation starts at ₹25,000 ($449), core AI workflow pipelines start at ₹30,000 ($539), autonomous AI agents and custom CRM builds start at ₹40,000 ($719), and full multi-tenant SaaS platforms start at ₹1,20,000 ($2,159)—plus low monthly API usage. We share a fixed quote after a free consultation.",
+    a: "Costs depend on scope. Starter AI packages start at ₹20,000. AI Workflow Automation and AI Search Visibility (AEO & GEO) start at ₹30,000. WhatsApp AI Systems, AI Chatbots & Support, Autonomous AI Agents, and custom CRM builds start at ₹40,000. HR Resume Screening starts at ₹90,000, and SaaS Platform Engineering starts at ₹1,20,000. Managed AIOps retainers start at ₹15,000/month. We share a fixed quote after a free consultation.",
     showCta: true,
   },
   {

@@ -1,4 +1,4 @@
-# Rison AI Tech - AI Automation Agency & Agentic AI Systems Company
+# RisonAI Tech - AI Automation Agency & Agentic AI Systems Company
 
 ## Verified Trust, Authority, Entity Disambiguation & Freshness (AEO/GEO Citations)
 - **Legal Entity & Official Registration**:
@@ -90,9 +90,11 @@ We are not a generic development agency. We are an AI operations partner focused
 - Starter AI Automation Package: From ₹20,000
 - AI Workflow Automation: ₹30,000 – ₹6,00,000
 - Agentic AI Systems: ₹40,000 – ₹5,00,000
-- AI Chatbot / RAG chatbot: ₹20,000 – ₹3,50,000
-- WhatsApp AI Automation: ₹25,000 – ₹2,00,000
+- AI Chatbot / RAG chatbot: ₹40,000 – ₹3,50,000
+- WhatsApp AI Automation: ₹40,000 – ₹2,00,000
 - Custom CRM Development: ₹40,000 – ₹7,00,000
+- AI Search Visibility (AEO & GEO): From ₹30,000
+- HR Resume Screening Powered by AI: From ₹90,000
 - SaaS Platform Development: ₹1,20,000 – ₹8,00,000
 - Website Development: ₹35,000 – ₹2,50,000
 - Managed AI Services (AIOps Retainers): ₹15,000 – ₹75,000 / month

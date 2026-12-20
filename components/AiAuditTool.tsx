@@ -221,7 +221,7 @@ Generated Timestamp: ${result.generatedAt}
       </form>
 
       <p className="mt-2 text-xs text-slate-500">
-        Powered by DeepSeek via Anthropic-compatible SDK · Free · No signup
+        Estimated AI Readiness Score · Free · No signup
       </p>
 
       <p className="mt-3 text-[11px] leading-relaxed text-slate-500">
