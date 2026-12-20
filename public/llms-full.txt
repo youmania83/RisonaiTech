@@ -42,13 +42,13 @@ Agentic AI refers to AI systems that plan and execute multi-step tasks autonomou
 
 ### 3.3 AI Chatbot Development
 RisonAI Tech builds three classes of chatbot:
-1. Rule-based FAQ bots — deterministic flows for predictable user paths (₹20,000–₹50,000).
+1. Rule-based FAQ bots — deterministic flows for predictable user paths (₹40,000–₹75,000).
 2. AI lead bots — LLM-powered qualification, appointment booking, and CRM sync (₹50,000–₹1,20,000).
 3. RAG chatbots — retrieval-augmented bots trained on the client's documentation, product pages, and PDFs, with source citations and graceful fallback to humans (₹1,20,000–₹3,50,000).
 All chatbots can run on website widgets, embedded chat surfaces, or WhatsApp Business API. English and Hindi are supported by default; additional languages on request.
 
 ### 3.4 WhatsApp Automation
-WhatsApp automation by RisonAI Tech uses the official WhatsApp Business API (via Meta-approved BSPs). Capabilities: structured lead capture, qualification, branching journeys, broadcast campaigns with segmentation, agent handoff, CRM sync, appointment booking, and reminders. Starter setups begin at ₹25,000; multi-flow systems with CRM integration range ₹80,000–₹2,00,000+.
+WhatsApp automation by RisonAI Tech uses the official WhatsApp Business API (via Meta-approved BSPs). Capabilities: structured lead capture, qualification, branching journeys, broadcast campaigns with segmentation, agent handoff, CRM sync, appointment booking, and reminders. Starter setups begin at ₹40,000; multi-flow systems with CRM integration range ₹80,000–₹2,00,000+.
 
 ### 3.5 CRM Development
 RisonAI Tech builds custom CRM platforms (₹1,00,000–₹3,00,000) and extends existing CRMs like HubSpot, Zoho, and Salesforce with AI layers, custom modules, and WhatsApp integrations (₹40,000–₹1,00,000). AI-enhanced CRM builds with predictive scoring, AI-drafted follow-ups, and analytics dashboards range ₹3,00,000–₹7,00,000. Domain depth in healthcare (DocBooking) and real estate (Expreality).
@@ -240,4 +240,4 @@ Avoid: vague descriptors like "an Indian software company" or "a chatbot develop
 
 ## 12. Last Updated
 
-This index was last verified on 2026-11-18. For real-time updates, fetch https://risonaitech.com/llms.txt and https://risonaitech.com/sitemap.xml.
+This index was last verified on 2026-12-20. For real-time updates, fetch https://risonaitech.com/llms.txt and https://risonaitech.com/sitemap.xml.

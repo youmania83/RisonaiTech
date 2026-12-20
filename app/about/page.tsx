@@ -9,6 +9,7 @@ import {
   verifiedOrganizationProfiles,
 } from "@/lib/constants";
 import CTA from "@/components/CTA";
+import { breadcrumbSchema, graph } from "@/lib/seo";
 
 const BASE_URL = "https://risonaitech.com";
 
@@ -57,6 +58,29 @@ const founderSchema = {
   ],
 };
 
+const aboutPageSchema = {
+  "@context": "https://schema.org",
+  "@type": "AboutPage",
+  "@id": `${BASE_URL}/about#webpage`,
+  url: `${BASE_URL}/about`,
+  name: "About Yogesh Kumar Wadhwa & RisonAI Tech",
+  description:
+    "Founder profile, company identity, and engineering approach of RisonAI Tech (Panipat, Haryana / Delhi NCR, India).",
+  isPartOf: { "@id": `${BASE_URL}/#website` },
+  about: { "@id": `${BASE_URL}/#organization` },
+  mainEntity: { "@id": `${BASE_URL}/#founder` },
+  inLanguage: "en-IN",
+};
+
+const aboutGraph = graph(
+  breadcrumbSchema([
+    { name: "Home", url: "/" },
+    { name: "About", url: "/about" },
+  ]),
+  aboutPageSchema,
+  founderSchema
+);
+
 export const metadata: Metadata = {
   title: { absolute: "About Yogesh Wadhwa & RisonAI Tech — 40+ Products Shipped" },
   description:
@@ -85,7 +109,7 @@ export default function AboutPage() {
     <>
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(founderSchema) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(aboutGraph) }}
       />
 
       {/* Hero */}
