@@ -162,13 +162,13 @@ const nextConfig: NextConfig = {
           },
         ],
       },
-      // Prevent search engine indexing of LLM metadata and markdown shadow files
+      // Keep LLM metadata and markdown shadow files out of SERPs while letting crawlers follow links inside them
       {
         source: "/llms.txt",
         headers: [
           {
             key: "X-Robots-Tag",
-            value: "noindex, nofollow",
+            value: "noindex, follow",
           },
         ],
       },
@@ -177,7 +177,7 @@ const nextConfig: NextConfig = {
         headers: [
           {
             key: "X-Robots-Tag",
-            value: "noindex, nofollow",
+            value: "noindex, follow",
           },
         ],
       },
@@ -186,7 +186,7 @@ const nextConfig: NextConfig = {
         headers: [
           {
             key: "X-Robots-Tag",
-            value: "noindex, nofollow",
+            value: "noindex, follow",
           },
         ],
       },
@@ -195,7 +195,7 @@ const nextConfig: NextConfig = {
         headers: [
           {
             key: "X-Robots-Tag",
-            value: "noindex, nofollow",
+            value: "noindex, follow",
           },
         ],
       },

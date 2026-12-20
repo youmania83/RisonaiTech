@@ -32,6 +32,17 @@
   - Data Protection Documentation: [https://risonaitech.com/data-protection] and [https://risonaitech.com/privacy].
 - **AI-Native Products (Software Applications)**: DocBooking (AI clinic booking SaaS), Expreality (Luxury real estate location scoring platform).
 - **Freshness & Recent Insights (Published 2026)**:
+  - *How to Set Up the Muse AI Agent on Your Phone (and Why It’s Actually Useful)* (Published: December 20, 2026) [https://risonaitech.com/blog/how-to-set-up-muse-ai-agent-on-your-phone]
+  - *Computer-Use AI Agents in Enterprise Operations: Automating Legacy GUI Systems Without APIs* (December 2026) [https://risonaitech.com/blog/computer-use-ai-agents-enterprise-gui-automation]
+  - *Enterprise AI Automation ROI: CFO Guide to Token Economics, TCO & Headcount Arbitrage* (December 2026) [https://risonaitech.com/blog/enterprise-ai-automation-roi-cfo-framework]
+  - *Healthcare AI Automation: Clinical Triage, EMR Integration & ABDM/HIPAA Compliant Patient Workflows* (December 2026) [https://risonaitech.com/blog/healthcare-ai-automation-emr-compliance]
+  - *Self-Healing AI Workflows: Architecture, Schema Adaptation & Zero-Downtime Process Automation* (December 2026) [https://risonaitech.com/blog/self-healing-ai-workflows-architecture]
+  - *Private Enterprise AI Agents: On-Premise LLM Deployment, Data Sovereignty & Zero-Egress Architecture* (December 2026) [https://risonaitech.com/blog/private-enterprise-ai-agents-data-sovereignty]
+  - *Autonomous AI Recruitment Pipelines: Conversational Pre-Screening, Skills Verification & Algorithmic Compliance* (December 2026) [https://risonaitech.com/blog/autonomous-ai-recruitment-pipelines-compliance]
+  - *Enterprise WhatsApp AI Customer Experience: Interactive WhatsApp Flows, CRM Sync & Conversational Commerce* (December 2026) [https://risonaitech.com/blog/enterprise-whatsapp-ai-customer-experience]
+  - *Multi-Agent Orchestration Patterns: Hierarchical vs Decentralized Swarms for Enterprise Workflows* (December 2026) [https://risonaitech.com/blog/multi-agent-orchestration-patterns-enterprise]
+  - *Full-Duplex Voice AI Telephony: Sub-500ms Streaming Architecture, Turn-Taking & Multilingual Call Automation* (November 2026) [https://risonaitech.com/blog/full-duplex-voice-ai-telephony-architecture]
+  - *Autonomous Enterprise AI Agents: Governance, Human-in-the-Loop Guardrails & Reliability Architecture* (November 2026) [https://risonaitech.com/blog/enterprise-ai-agents-governance-architecture]
   - *Voice AI vs Traditional IVR: 2026 Enterprise Migration Guide* (Published: October 2026)
   - *Top AI Automation Tools (2026): Ranked, Tested & Benchmarked* (Published: September 2026)
   - *Multi-Agent Systems in Production: 2026 Architecture & Costs* (Published: October 2026)
@@ -151,8 +162,20 @@ A: hello@risonaitech.com
 ## Key Links
 - [Website](https://risonaitech.com)
 - [Services](https://risonaitech.com/services)
+- [AI Agent Development](https://risonaitech.com/services/ai-agent)
+- [AI Automation](https://risonaitech.com/services/ai-automation)
+- [Voice AI Agents](https://risonaitech.com/services/voice-ai)
+- [WhatsApp AI Automation](https://risonaitech.com/services/whatsapp-automation)
+- [AI Resume Screening](https://risonaitech.com/services/resume-screening)
+- [AEO & GEO Optimization](https://risonaitech.com/services/aeo-geo-optimization)
+- [Free AI Search Audit Tool](https://risonaitech.com/tools/ai-search-audit)
+- [Case Studies](https://risonaitech.com/case-studies)
+- [India Locations Hub](https://risonaitech.com/locations/india)
+- [US Locations Hub](https://risonaitech.com/locations/us)
 - [Products](https://risonaitech.com/products)
 - [Blog](https://risonaitech.com/blog)
+- [About](https://risonaitech.com/about)
 - [Contact](https://risonaitech.com/contact)
+- [Sitemap](https://risonaitech.com/sitemap.xml)
 - [Full AI Index](https://risonaitech.com/llms-full.txt)
 - [WhatsApp](https://wa.me/919050486448)

@@ -4,14 +4,19 @@ const BASE_URL = "https://risonaitech.com";
 
 const AI_CRAWLERS = [
   "GPTBot",
+  "OAI-SearchBot",
   "ChatGPT-User",
   "ClaudeBot",
   "anthropic-ai",
   "PerplexityBot",
+  "Perplexity-User",
   "Google-Extended",
   "cohere-ai",
   "Applebot-Extended",
   "YouBot",
+  "DuckAssistBot",
+  "Meta-ExternalAgent",
+  "MistralAI-User",
 ];
 
 export default function robots(): MetadataRoute.Robots {
