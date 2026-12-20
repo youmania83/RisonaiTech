@@ -26,6 +26,15 @@ export const metadata: Metadata = {
 
 export const posts = [
   {
+    slug: "how-to-set-up-muse-ai-agent-on-your-phone",
+    title: "How to Set Up the Muse AI Agent on Your Phone (and Why It’s Actually Useful)",
+    excerpt:
+      "Step-by-step guide to downloading, securing, and setting up Muse from Meta on iPhone and Android—plus everyday use cases and safety tips.",
+    date: "2026-12-20",
+    readTime: "5 min read",
+    category: "AI Agents",
+  },
+  {
     slug: "enterprise-ai-agent-evaluation-framework-2027",
     title: "Enterprise AI Agent Evaluation Framework: Metrics, Benchmarks & Production Safety (2027)",
     excerpt:
