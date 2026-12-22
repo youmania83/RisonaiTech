@@ -19,6 +19,21 @@ export default function AnalyticsTracker() {
 
       const href = anchor.href || "";
       const isWhatsApp = href.includes("wa.me") || href.includes("whatsapp.com");
+      const isContactCta =
+        anchor.getAttribute("href")?.startsWith("/contact") ||
+        href.startsWith("tel:") ||
+        href.startsWith("mailto:");
+
+      if (isContactCta && typeof window.gtag_report_conversion === "function") {
+        if (href.startsWith("tel:") || href.startsWith("mailto:")) {
+          e.preventDefault();
+          window.gtag_report_conversion(href);
+        } else {
+          // Internal Next.js <Link href="/contact">: fire conversion without blocking SPA routing
+          window.gtag_report_conversion();
+        }
+        return;
+      }
 
       if (isWhatsApp) {
         console.log("Intercepted WhatsApp link click:", href);

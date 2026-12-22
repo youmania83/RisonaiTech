@@ -608,6 +608,27 @@ export default function RootLayout({
             });
           `}
         </Script>
+        <Script id="google-ads-contact-conversion" strategy="lazyOnload">
+          {`
+            function gtag_report_conversion(url) {
+              var callback = function () {
+                if (typeof(url) != 'undefined') {
+                  window.location = url;
+                }
+              };
+              if (typeof gtag === 'function') {
+                gtag('event', 'conversion', {
+                  'send_to': 'AW-18229362372/cBh_CKr75tEdEMT9t_RD',
+                  'event_callback': callback
+                });
+              } else if (typeof(url) != 'undefined') {
+                window.location = url;
+              }
+              return false;
+            }
+            window.gtag_report_conversion = gtag_report_conversion;
+          `}
+        </Script>
       </head>
       <body suppressHydrationWarning>
         <Navbar />

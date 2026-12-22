@@ -10,11 +10,12 @@ declare global {
   interface Window {
     dataLayer: any[];
     gtag?: (...args: any[]) => void;
+    gtag_report_conversion?: (url?: string) => boolean;
   }
 }
 
 const CONVERSION_ID = process.env.NEXT_PUBLIC_GOOGLE_ADS_CONVERSION_ID || "AW-18229362372";
-const LEAD_FORM_LABEL = process.env.NEXT_PUBLIC_GOOGLE_ADS_LEAD_FORM_LABEL || "4KqSCN_H1e4ZEJzkv8oq";
+const LEAD_FORM_LABEL = process.env.NEXT_PUBLIC_GOOGLE_ADS_LEAD_FORM_LABEL || "cBh_CKr75tEdEMT9t_RD";
 const WHATSAPP_CLICK_LABEL = process.env.NEXT_PUBLIC_GOOGLE_ADS_WHATSAPP_CLICK_LABEL || "whatsapp_click_label_placeholder";
 
 /**
