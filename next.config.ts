@@ -66,6 +66,16 @@ const nextConfig: NextConfig = {
         permanent: true,
       },
       {
+        source: "/ai-automation/solutions",
+        destination: "/services/ai-automation",
+        permanent: true,
+      },
+      {
+        source: "/ai-automation",
+        destination: "/services/ai-automation",
+        permanent: true,
+      },
+      {
         source: "/locations/:city(delhi|gurgaon|mumbai|pune|noida|chennai|hyderabad|chandigarh|jaipur|indore|ahmedabad|panipat|patna|ranchi)",
         destination: "/:city",
         permanent: true,

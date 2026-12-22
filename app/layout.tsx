@@ -595,12 +595,12 @@ export default function RootLayout({
             });
           `}
         </Script>
-        {/* Google Tag (gtag.js) loaded with lazyOnload strategy to prevent main-thread blocking */}
+        {/* Google Tag (gtag.js) loaded afterInteractive so Google Ads / Tag Assistant detects it reliably */}
         <Script
           src={`https://www.googletagmanager.com/gtag/js?id=${process.env.NEXT_PUBLIC_GOOGLE_ADS_CONVERSION_ID || "AW-18229362372"}`}
-          strategy="lazyOnload"
+          strategy="afterInteractive"
         />
-        <Script id="google-ads-init" strategy="lazyOnload">
+        <Script id="google-ads-init" strategy="afterInteractive">
           {`
             gtag('js', new Date());
             gtag('config', '${process.env.NEXT_PUBLIC_GOOGLE_ADS_CONVERSION_ID || "AW-18229362372"}', {
@@ -608,7 +608,7 @@ export default function RootLayout({
             });
           `}
         </Script>
-        <Script id="google-ads-contact-conversion" strategy="lazyOnload">
+        <Script id="google-ads-contact-conversion" strategy="afterInteractive">
           {`
             function gtag_report_conversion(url) {
               var callback = function () {
