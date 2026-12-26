@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useState } from "react";
+import { useEffect, useState, useSyncExternalStore } from "react";
 import Link from "next/link";
 import { ShieldCheck, Cookie, Settings2, X, Check } from "lucide-react";
 
@@ -15,8 +15,8 @@ export type CookiePreferences = {
 const CONSENT_KEY = "risonai_cookie_consent_v1";
 
 function updateGtagConsent(prefs: { analytics: boolean; marketing: boolean }) {
-  if (typeof window !== "undefined" && typeof (window as any).gtag === "function") {
-    (window as any).gtag("consent", "update", {
+  if (typeof window !== "undefined" && typeof window.gtag === "function") {
+    window.gtag("consent", "update", {
       ad_storage: prefs.marketing ? "granted" : "denied",
       ad_user_data: prefs.marketing ? "granted" : "denied",
       ad_personalization: prefs.marketing ? "granted" : "denied",
@@ -25,30 +25,36 @@ function updateGtagConsent(prefs: { analytics: boolean; marketing: boolean }) {
   }
 }
 
+const emptySubscribe = () => () => {};
+const getClientSnapshot = () => true;
+const getServerSnapshot = () => false;
+
+function readStoredPreferences(): CookiePreferences | null {
+  if (typeof window === "undefined") return null;
+
+  try {
+    const stored = localStorage.getItem(CONSENT_KEY);
+    return stored ? JSON.parse(stored) as CookiePreferences : null;
+  } catch {
+    return null;
+  }
+}
+
 export default function CookieConsent() {
-  const [mounted, setMounted] = useState(false);
-  const [isOpen, setIsOpen] = useState(false);
+  const isMounted = useSyncExternalStore(emptySubscribe, getClientSnapshot, getServerSnapshot);
+  const [initialPreferences] = useState<CookiePreferences | null>(readStoredPreferences);
+  const [isOpen, setIsOpen] = useState(!initialPreferences);
   const [showPreferences, setShowPreferences] = useState(false);
-  const [analyticsAllowed, setAnalyticsAllowed] = useState(false);
-  const [marketingAllowed, setMarketingAllowed] = useState(false);
+  const [analyticsAllowed, setAnalyticsAllowed] = useState(initialPreferences?.analytics ?? false);
+  const [marketingAllowed, setMarketingAllowed] = useState(initialPreferences?.marketing ?? false);
 
   useEffect(() => {
-    setMounted(true);
-
-    try {
-      const stored = localStorage.getItem(CONSENT_KEY);
-      if (stored) {
-        const parsed: CookiePreferences = JSON.parse(stored);
-        setAnalyticsAllowed(parsed.analytics);
-        setMarketingAllowed(parsed.marketing);
-        // Apply saved preferences to Google Tag
-        updateGtagConsent({ analytics: parsed.analytics, marketing: parsed.marketing });
-      } else {
-        // First visit: show consent banner
-        setIsOpen(true);
-      }
-    } catch {
-      setIsOpen(true);
+    if (initialPreferences) {
+      // Apply saved preferences to Google Tag
+      updateGtagConsent({
+        analytics: initialPreferences.analytics,
+        marketing: initialPreferences.marketing,
+      });
     }
 
     // Listener to re-open settings from footer or policy pages
@@ -61,7 +67,7 @@ export default function CookieConsent() {
     return () => {
       window.removeEventListener("risonai_open_cookie_settings", openHandler);
     };
-  }, []);
+  }, [initialPreferences]);
 
   const savePreferences = (analytics: boolean, marketing: boolean) => {
     const prefs: CookiePreferences = {
@@ -89,7 +95,7 @@ export default function CookieConsent() {
   const handleRejectNonEssential = () => savePreferences(false, false);
   const handleSaveCustom = () => savePreferences(analyticsAllowed, marketingAllowed);
 
-  if (!mounted || !isOpen) return null;
+  if (!isMounted || !isOpen) return null;
 
   return (
     <div
@@ -197,6 +203,7 @@ export default function CookieConsent() {
                 </div>
                 <input
                   type="checkbox"
+                  aria-label="Strictly Necessary"
                   checked
                   disabled
                   className="mt-1 h-4 w-4 rounded accent-blue-600 cursor-not-allowed opacity-70"
@@ -214,6 +221,7 @@ export default function CookieConsent() {
                 <label className="relative mt-1 inline-flex cursor-pointer items-center">
                   <input
                     type="checkbox"
+                    aria-label="Performance & Analytics"
                     checked={analyticsAllowed}
                     onChange={(e) => setAnalyticsAllowed(e.target.checked)}
                     className="h-4 w-4 rounded accent-blue-600"
@@ -232,6 +240,7 @@ export default function CookieConsent() {
                 <label className="relative mt-1 inline-flex cursor-pointer items-center">
                   <input
                     type="checkbox"
+                    aria-label="Advertising & Personalization"
                     checked={marketingAllowed}
                     onChange={(e) => setMarketingAllowed(e.target.checked)}
                     className="h-4 w-4 rounded accent-blue-600"

@@ -1,4 +1,5 @@
 import { NextResponse } from "next/server";
+import { assertPublicUrl } from "../../../lib/ai-audit-security";
 
 // Edge-incompatible (Anthropic SDK needs Node primitives); explicit runtime keeps
 // existing `next build` happy without touching other route handlers.
@@ -139,6 +140,16 @@ export async function POST(req: Request) {
 
     // ─── Step 1: Try to gather observable evidence ───────────────────
     const url = normaliseUrl(raw);
+    if (url) {
+      try {
+        await assertPublicUrl(url);
+      } catch {
+        return NextResponse.json(
+          { error: "Enter a standard public HTTP(S) website, not a private or local address." },
+          { status: 400 }
+        );
+      }
+    }
     const evidence = url ? await gatherEvidence(url) : null;
 
     // ─── Step 2: Build the model prompt with the evidence block ──────
@@ -188,7 +199,7 @@ Respond with JSON only. No prose.`;
       .replace(/\s*```$/i, "")
       .trim();
 
-    let parsed: any = null;
+    let parsed: Partial<AuditPayload> | null = null;
     try {
       parsed = JSON.parse(cleaned);
     } catch {
@@ -307,10 +318,9 @@ Respond with JSON only. No prose.`;
     return NextResponse.json(payload, {
       headers: { "Cache-Control": "no-store" },
     });
-  } catch (err) {
-    const message = err instanceof Error ? err.message : "Unknown error";
+  } catch {
     return NextResponse.json(
-      { error: "Audit failed.", detail: message },
+      { error: "Audit failed." },
       { status: 500 }
     );
   }
@@ -365,8 +375,9 @@ function normaliseUrl(input: string): string | null {
   try {
     const withProto = /^https?:\/\//i.test(trimmed) ? trimmed : `https://${trimmed}`;
     const u = new URL(withProto);
-    // Basic sanity — must have a TLD
-    if (!u.hostname.includes(".")) return null;
+    if ((u.protocol !== "https:" && u.protocol !== "http:") || !u.hostname.includes(".")) {
+      return null;
+    }
     return u.origin; // strip path/query/hash → audit the brand, not a sub-page
   } catch {
     return null;
@@ -386,7 +397,7 @@ async function fetchWithTimeout(
         "User-Agent": USER_AGENT,
         Accept: "text/html,text/plain,*/*",
       },
-      redirect: "follow",
+      redirect: "manual",
       signal: controller.signal,
     });
     if (!res.ok || !res.body) {

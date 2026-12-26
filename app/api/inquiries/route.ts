@@ -42,17 +42,40 @@ export async function POST(req: Request) {
       ipRateLimitMap.set(ip, { count: 1, resetTime: now + RATE_LIMIT_WINDOW_MS });
     }
 
-    const body = await req.json();
+    const body = await req.json().catch(() => null);
+    if (!body || typeof body !== "object" || Array.isArray(body)) {
+      return NextResponse.json({ error: "Invalid JSON request body." }, { status: 400 });
+    }
+
     const {
       name,
       phone,
       email,
       message,
       type = "proposal",
-      consentGiven = true,
+      consentGiven = false,
       marketingConsent = false,
-      consentTimestamp = new Date().toISOString(),
     } = body;
+    const consentTimestamp = new Date().toISOString();
+
+    if (consentGiven !== true) {
+      return NextResponse.json(
+        { error: "Explicit consent is required to process this inquiry." },
+        { status: 400 }
+      );
+    }
+
+    if (
+      (typeof name === "string" && name.trim().length > 100) ||
+      (typeof phone === "string" && phone.trim().length > 30) ||
+      (typeof email === "string" && email.trim().length > 100) ||
+      (typeof message === "string" && message.trim().length > 4000)
+    ) {
+      return NextResponse.json(
+        { error: "One or more fields exceed the allowed length." },
+        { status: 400 }
+      );
+    }
 
     // 2. Validate required fields (require name, message, and either phone or email)
     const hasContactChannel =
@@ -135,39 +158,40 @@ export async function POST(req: Request) {
     `;
 
     // 4. Dispatch notification via SMTP
-    if (gmailUser && gmailPass) {
-      const transporter = nodemailer.createTransport({
-        service: "gmail",
-        auth: { user: gmailUser, pass: gmailPass },
-      });
-
-      await transporter.sendMail({
-        from: `"RisonAI Lead Desk" <${gmailUser}>`,
-        to: toAddress,
-        subject,
-        html: htmlContent,
-      });
-    } else {
-      console.log("SMTP credentials missing. Logging inquiry:", {
-        type: cleanType,
-        name: cleanName,
-        email: cleanEmail,
-        phone: cleanPhone,
-        message: cleanMessage,
-        consentGiven,
-        marketingConsent,
-        consentTimestamp,
-      });
+    if (!gmailUser || !gmailPass) {
+      console.error("Inquiry delivery is not configured.");
+      return NextResponse.json(
+        {
+          success: false,
+          error: "We could not deliver your enquiry right now. Please use WhatsApp or email us directly.",
+        },
+        { status: 503 }
+      );
     }
+
+    const transporter = nodemailer.createTransport({
+      service: "gmail",
+      auth: { user: gmailUser, pass: gmailPass },
+    });
+
+    await transporter.sendMail({
+      from: `"RisonAI Lead Desk" <${gmailUser}>`,
+      to: toAddress,
+      subject,
+      html: htmlContent,
+    });
 
     return NextResponse.json({
       success: true,
       message: "Inquiry received and consent recorded.",
     });
   } catch (err) {
-    const errorMsg = err instanceof Error ? err.message : String(err);
+    console.error("Inquiry delivery failed:", err);
     return NextResponse.json(
-      { error: "Failed to process inquiry: " + errorMsg },
+      {
+        success: false,
+        error: "We could not deliver your enquiry. Please try again or use WhatsApp.",
+      },
       { status: 500 }
     );
   }

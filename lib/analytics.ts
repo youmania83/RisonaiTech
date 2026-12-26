@@ -8,8 +8,8 @@
 // Define TypeScript interfaces for gtag.js
 declare global {
   interface Window {
-    dataLayer: any[];
-    gtag?: (...args: any[]) => void;
+    dataLayer: unknown[];
+    gtag?: (...args: unknown[]) => void;
     gtag_report_conversion?: (url?: string) => boolean;
   }
 }
@@ -113,7 +113,7 @@ export async function trackAdsEvent(
   try {
     // 1. Prepare and send Enhanced Conversions User Data only if marketing consent is affirmatively granted
     if (userData && isMarketingConsentGranted()) {
-      const userPayload: Record<string, any> = {};
+      const userPayload: Record<string, unknown> = {};
 
       if (userData.phone) {
         // Formulate standard E.164 phone format if needed, then hash

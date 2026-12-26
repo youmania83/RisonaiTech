@@ -85,19 +85,19 @@ const sections = [
         </p>
         <div className="mt-4 space-y-4">
           <div className="rounded-xl border border-slate-100 bg-slate-50/70 p-4">
-            <h4 className="font-semibold text-[#0F172A] text-sm">A. Affirmative Consent (Sections 5 & 6)</h4>
+            <h3 className="font-semibold text-[#0F172A] text-sm">A. Affirmative Consent (Sections 5 & 6)</h3>
             <p className="mt-1 text-sm text-slate-600 leading-relaxed">
               We process personal data based on your freely given, specific, informed, unconditional, and unambiguous consent indicated through clear affirmative action. For example, when you tick our required consent box before submitting a project enquiry or when you configure your cookie preferences.
             </p>
           </div>
           <div className="rounded-xl border border-slate-100 bg-slate-50/70 p-4">
-            <h4 className="font-semibold text-[#0F172A] text-sm">B. Certain Legitimate Uses (Section 7)</h4>
+            <h3 className="font-semibold text-[#0F172A] text-sm">B. Certain Legitimate Uses (Section 7)</h3>
             <p className="mt-1 text-sm text-slate-600 leading-relaxed">
               Where you have voluntarily provided your personal data to us for a specified purpose (e.g., initiating a business conversation via WhatsApp or email) and have not indicated that you do not consent to such processing, we process that data strictly to fulfill your requested enquiry.
             </p>
           </div>
           <div className="rounded-xl border border-slate-100 bg-slate-50/70 p-4">
-            <h4 className="font-semibold text-[#0F172A] text-sm">C. Contractual Performance & Legal Compliance</h4>
+            <h3 className="font-semibold text-[#0F172A] text-sm">C. Contractual Performance & Legal Compliance</h3>
             <p className="mt-1 text-sm text-slate-600 leading-relaxed">
               To execute project deliverables under signed agreements and comply with statutory obligations under Indian law, including GST filing, invoicing, and preventing security breaches.
             </p>
@@ -193,25 +193,25 @@ const sections = [
         </p>
         <div className="mt-4 grid gap-3 sm:grid-cols-2">
           <div className="rounded-xl border border-slate-100 bg-slate-50/70 p-4">
-            <h4 className="font-semibold text-[#0F172A] text-sm">Right to Access (Section 11)</h4>
+            <h3 className="font-semibold text-[#0F172A] text-sm">Right to Access (Section 11)</h3>
             <p className="mt-1 text-xs text-slate-600">
               Request a summary of personal data being processed, processing activities, and identities of all third parties with whom your data has been shared.
             </p>
           </div>
           <div className="rounded-xl border border-slate-100 bg-slate-50/70 p-4">
-            <h4 className="font-semibold text-[#0F172A] text-sm">Right to Correction & Erasure (Section 12)</h4>
+            <h3 className="font-semibold text-[#0F172A] text-sm">Right to Correction & Erasure (Section 12)</h3>
             <p className="mt-1 text-xs text-slate-600">
               Request correction of inaccurate or misleading data, completion of incomplete data, updating of records, and erasure of data no longer necessary.
             </p>
           </div>
           <div className="rounded-xl border border-slate-100 bg-slate-50/70 p-4">
-            <h4 className="font-semibold text-[#0F172A] text-sm">Right of Grievance Redressal (Section 13)</h4>
+            <h3 className="font-semibold text-[#0F172A] text-sm">Right of Grievance Redressal (Section 13)</h3>
             <p className="mt-1 text-xs text-slate-600">
               Access an easily available grievance redressal mechanism provided by Rison AI Tech before making a complaint to the Board.
             </p>
           </div>
           <div className="rounded-xl border border-slate-100 bg-slate-50/70 p-4">
-            <h4 className="font-semibold text-[#0F172A] text-sm">Right to Nominate (Section 14)</h4>
+            <h3 className="font-semibold text-[#0F172A] text-sm">Right to Nominate (Section 14)</h3>
             <p className="mt-1 text-xs text-slate-600">
               Nominate any other individual who shall, in the event of death or incapacity of the Data Principal, exercise your data protection rights.
             </p>

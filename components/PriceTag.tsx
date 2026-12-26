@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useState } from "react";
+import { useSyncExternalStore } from "react";
 import { getPricing, type ServiceKey } from "@/lib/pricing";
 
 interface PriceTagProps {
@@ -16,22 +16,17 @@ function getCookie(name: string): string | undefined {
   return match ? decodeURIComponent(match[1]) : undefined;
 }
 
+const emptySubscribe = () => () => {};
+const getCountrySnapshot = () => getCookie("visitor-country") ?? "IN";
+const getServerCountrySnapshot = () => "IN";
+
 export default function PriceTag({
   service,
   variant = "from",
   className,
 }: PriceTagProps) {
-  // Default to INR on server / before hydration — avoids layout shift
-  const [price, setPrice] = useState<string>(() => {
-    const p = getPricing(service, "IN");
-    return variant === "range" ? p.range : p.from;
-  });
+  const country = useSyncExternalStore(emptySubscribe, getCountrySnapshot, getServerCountrySnapshot);
+  const pricing = getPricing(service, country);
 
-  useEffect(() => {
-    const country = getCookie("visitor-country") ?? "IN";
-    const p = getPricing(service, country);
-    setPrice(variant === "range" ? p.range : p.from);
-  }, [service, variant]);
-
-  return <span className={className}>{price}</span>;
+  return <span className={className}>{variant === "range" ? pricing.range : pricing.from}</span>;
 }

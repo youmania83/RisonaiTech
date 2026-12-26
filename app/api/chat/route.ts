@@ -2,6 +2,7 @@ import { deepseek } from '@ai-sdk/deepseek';
 import { streamText } from 'ai';
 import { NextResponse } from 'next/server';
 import nodemailer from 'nodemailer';
+import { buildLeadEmailHtml, isCompleteLead } from '../../../lib/chat-lead';
 
 // Note: Using Node.js runtime so nodemailer (SMTP) works reliably
 export const runtime = 'nodejs';
@@ -53,6 +54,17 @@ Company Info:
 // ---- Helpers ---------------------------------------------------------------
 
 type ChatMsg = { role: 'user' | 'assistant' | 'system'; content: string };
+
+function isValidClientMessage(value: unknown): value is ChatMsg {
+  if (!value || typeof value !== 'object') return false;
+  const message = value as Record<string, unknown>;
+  return (
+    (message.role === 'user' || message.role === 'assistant') &&
+    typeof message.content === 'string' &&
+    message.content.trim().length > 0 &&
+    message.content.length <= 4000
+  );
+}
 
 function extractEmail(text: string): string | null {
   const m = text.match(/[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}/);
@@ -166,26 +178,37 @@ export async function POST(req: Request) {
       }
     }
 
-    const { messages } = await req.json();
+    const body = (await req.json().catch(() => null)) as { messages?: unknown } | null;
+    if (!body || !Array.isArray(body.messages)) {
+      return NextResponse.json({ error: 'Messages must be an array.' }, { status: 400 });
+    }
+    const messages: unknown[] = body.messages;
+    if (
+      messages.length === 0 ||
+      messages.length > 20 ||
+      !messages.every(isValidClientMessage)
+    ) {
+      return NextResponse.json(
+        { error: 'Provide 1-20 valid messages with content up to 4000 characters each.' },
+        { status: 400 }
+      );
+    }
 
     const apiKey = process.env.DEEPSEEK_API_KEY;
     if (!apiKey) {
       return NextResponse.json({ error: 'Missing DEEPSEEK_API_KEY' }, { status: 500 });
     }
 
-    const cleanMessages: ChatMsg[] = messages.map((m: ChatMsg) => ({
-      role: m.role,
-      content: m.content,
-    }));
+    const cleanMessages: ChatMsg[] = messages.map((message) => {
+      const m = message as ChatMsg;
+      return { role: m.role, content: m.content };
+    });
 
     // ---- Lead capture (runs across the FULL conversation, not just last msg)
     const lead = gatherLead(cleanMessages);
-    const hasEmail = !!lead.email;
-    const hasPhone = !!lead.phone;
 
-    // Send when we have at least an email OR a phone. Dedup by a stable hash
-    // of (email + phone) so we never spam the inbox if the user keeps chatting.
-    if (hasEmail || hasPhone) {
+    // Notify only after all fields requested from the user are present.
+    if (isCompleteLead(lead)) {
       const leadKey = `${lead.email || ''}|${lead.phone || ''}`;
       if (!sentLeadHashes.has(leadKey)) {
         sentLeadHashes.add(leadKey);
@@ -196,14 +219,6 @@ export async function POST(req: Request) {
 
         const gmailUser = process.env.GMAIL_USER;
         const gmailPass = process.env.GMAIL_APP_PASSWORD;
-
-        console.log('[lead-capture] candidate detected', {
-          hasEmail, hasPhone,
-          email: lead.email, phone: lead.phone,
-          name: lead.name, country: lead.country,
-          gmailConfigured: !!(gmailUser && gmailPass),
-          ip,
-        });
 
         if (gmailUser && gmailPass) {
           const toAddress = process.env.RESEND_TO_EMAIL || 'hello@risonaitech.com';
@@ -218,18 +233,12 @@ export async function POST(req: Request) {
             to: toAddress,
             replyTo: lead.email || undefined,
             subject: `🔔 New Lead: ${lead.name || lead.email || lead.phone || 'unknown'}`,
-            html: `<h2>New lead captured via chatbot</h2>
-<table style="border-collapse:collapse;font-family:Arial,sans-serif;font-size:14px">
-  <tr><td style="padding:6px 12px;font-weight:bold;background:#f4f4f4">Name</td><td style="padding:6px 12px">${lead.name || '<i>not provided</i>'}</td></tr>
-  <tr><td style="padding:6px 12px;font-weight:bold;background:#f4f4f4">Email</td><td style="padding:6px 12px">${lead.email || '<i>not provided</i>'}</td></tr>
-  <tr><td style="padding:6px 12px;font-weight:bold;background:#f4f4f4">Phone</td><td style="padding:6px 12px">${lead.phone || '<i>not provided</i>'}</td></tr>
-  <tr><td style="padding:6px 12px;font-weight:bold;background:#f4f4f4">Country</td><td style="padding:6px 12px">${lead.country || '<i>not provided</i>'}</td></tr>
-  <tr><td style="padding:6px 12px;font-weight:bold;background:#f4f4f4">IP</td><td style="padding:6px 12px">${ip}</td></tr>
-  <tr><td style="padding:6px 12px;font-weight:bold;background:#f4f4f4">Captured at</td><td style="padding:6px 12px">${new Date().toISOString()}</td></tr>
-</table>
-<hr />
-<h3>Full Conversation</h3>
-<pre style="background:#f4f4f4;padding:12px;border-radius:6px;white-space:pre-wrap;font-family:Menlo,monospace;font-size:13px">${chatHistory.replace(/</g, '&lt;')}</pre>`,
+            html: buildLeadEmailHtml({
+              lead,
+              ip,
+              chatHistory,
+              capturedAt: new Date().toISOString(),
+            }),
           };
 
           // Fire in parallel with the stream — function stays alive during streaming
@@ -244,7 +253,7 @@ export async function POST(req: Request) {
           sentLeadHashes.delete(leadKey);
         }
       } else {
-        console.log('[lead-capture] dedup hit, already sent for', leadKey);
+        console.log('[lead-capture] duplicate complete lead skipped');
       }
     }
 

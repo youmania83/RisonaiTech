@@ -117,7 +117,7 @@ export default function WhyWebsiteNotShowingInAiSearchPost() {
             <p className="mt-5 text-xl text-white/60 leading-relaxed">
               If your brand is absent from ChatGPT, Perplexity, Gemini, Claude, or Google AI Overviews, the issue is usually visible. This guide breaks down the most common causes and the fixes that move visibility fastest.
             </p>
-            <div className="mt-6 flex items-center gap-4 text-sm text-white/40">
+            <div className="mt-6 flex flex-wrap items-center gap-4 text-sm text-white/40">
               <span>By Yogesh Kumar Wadhwa, Rison AI Tech</span>
               <span>·</span>
               <time dateTime="2026-06-11">11 June 2026</time>
@@ -249,8 +249,8 @@ export default function WhyWebsiteNotShowingInAiSearchPost() {
                 { stat: "60% of skipped sites", detail: "Have vague or generic service pages that cannot be matched to specific user prompts." },
                 { stat: "5+ internal links", detail: "Pages within topical clusters with 5+ supporting links have measurably higher AI citation rates than isolated pages." },
               ].map((item) => (
-                <div key={item.stat} className="card-base p-4 flex items-start gap-4">
-                  <span className="shrink-0 rounded-lg px-3 py-1 text-sm font-bold text-[#a78bfa]" style={{ background: "rgba(99,91,255,0.1)" }}>{item.stat}</span>
+                <div key={item.stat} className="card-base flex flex-col items-start gap-2 p-4 sm:flex-row sm:gap-4">
+                  <span className="max-w-full shrink-0 rounded-lg px-3 py-1 text-sm font-bold text-[#a78bfa]" style={{ background: "rgba(99,91,255,0.1)" }}>{item.stat}</span>
                   <span className="text-sm text-white/60 leading-relaxed">{item.detail}</span>
                 </div>
               ))}

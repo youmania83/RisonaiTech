@@ -394,7 +394,7 @@ export default function BlogPage() {
                 href={`/blog/${post.slug}`}
                 className="card-base block p-8 group transition-all hover:-translate-y-1"
               >
-                <div className="flex items-center gap-3 mb-4">
+                <div className="mb-4 flex flex-wrap items-center gap-3">
                   <span
                     className="text-[10px] font-bold uppercase tracking-wider px-2.5 py-1 rounded-full"
                     style={{

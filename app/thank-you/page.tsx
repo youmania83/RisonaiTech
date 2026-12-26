@@ -1,40 +1,49 @@
 "use client";
 
-import { useEffect, useState } from "react";
+import { useEffect, useState, useSyncExternalStore } from "react";
+import Link from "next/link";
 import { CheckCircle2, MessageCircle, ArrowRight } from "lucide-react";
 import { trackLeadSubmission } from "@/lib/analytics";
+import { parseStoredLead, type StoredLead } from "@/lib/submit-inquiry";
+
+const emptySubscribe = () => () => {};
+const getClientSnapshot = () => true;
+const getServerSnapshot = () => false;
+
+function readStoredLead(): StoredLead | null {
+  if (typeof window === "undefined") return null;
+
+  try {
+    const stored = sessionStorage.getItem("risonai_lead_temp");
+    return stored ? parseStoredLead(JSON.parse(stored)) : null;
+  } catch (err) {
+    console.error("Failed to read from sessionStorage:", err);
+    return null;
+  }
+}
 
 export default function ThankYouPage() {
-  const [leadData, setLeadData] = useState<{ name: string; phone: string; message: string; type?: string }>({
-    name: "",
-    phone: "",
-    message: "",
-    type: "proposal",
-  });
+  const [leadData] = useState<StoredLead | null>(readStoredLead);
   const [progress, setProgress] = useState(100);
   const [redirectStarted, setRedirectStarted] = useState(false);
   const [redirectCancelled, setRedirectCancelled] = useState(false);
-  const [isMounted, setIsMounted] = useState(false);
+  const isMounted = useSyncExternalStore(emptySubscribe, getClientSnapshot, getServerSnapshot);
 
-  // Retrieve lead details on client load
+  // Remove immediately to prevent PII leakage and double triggers on page reload
   useEffect(() => {
-    setIsMounted(true);
-    if (typeof window !== "undefined") {
-      try {
-        const stored = sessionStorage.getItem("risonai_lead_temp");
-        if (stored) {
-          const parsed = JSON.parse(stored);
-          setLeadData(parsed);
-          // Remove immediately to prevent PII leakage and double triggers on page reload
-          sessionStorage.removeItem("risonai_lead_temp");
-        }
-      } catch (err) {
-        console.error("Failed to read from sessionStorage:", err);
-      }
+    try {
+      sessionStorage.removeItem("risonai_lead_temp");
+    } catch (err) {
+      console.error("Failed to clear sessionStorage:", err);
     }
   }, []);
 
-  const { name, phone, message, type } = leadData;
+  const { name, phone, message, type } = leadData ?? {
+    name: "",
+    phone: "",
+    message: "",
+    type: "proposal" as const,
+  };
   const isConsultation = type === "consultation";
 
   // Formulate the WhatsApp URL
@@ -43,14 +52,11 @@ export default function ThankYouPage() {
   const whatsappUrl = `https://wa.me/919050486448?text=${encodeURIComponent(waMessage)}`;
 
   useEffect(() => {
-    if (!isMounted || redirectCancelled) return;
-
-    console.log("Thank You page activated. Firing Lead Conversion event.");
+    if (!isMounted || !leadData || redirectCancelled || redirectStarted) return;
 
     const handleRedirect = () => {
       if (redirectStarted || redirectCancelled) return;
       setRedirectStarted(true);
-      console.log("Redirecting to WhatsApp:", whatsappUrl);
       window.location.href = whatsappUrl;
     };
 
@@ -83,7 +89,7 @@ export default function ThankYouPage() {
       // For consultations, record tracking without forced immediate redirection
       trackLeadSubmission(name, phone, () => {});
     }
-  }, [isMounted, name, phone, whatsappUrl, redirectStarted, redirectCancelled, isConsultation]);
+  }, [isMounted, leadData, name, phone, whatsappUrl, redirectStarted, redirectCancelled, isConsultation]);
 
   if (!isMounted) {
     return (
@@ -92,6 +98,22 @@ export default function ThankYouPage() {
           <p className="text-slate-400 text-sm">Loading success details...</p>
         </div>
       </div>
+    );
+  }
+
+  if (!leadData) {
+    return (
+      <main className="flex min-h-screen items-center justify-center bg-[#090C18] px-4 py-20 text-white">
+        <div className="max-w-md text-center">
+          <h1 className="font-display text-4xl font-extrabold tracking-tight">No recent enquiry found</h1>
+          <p className="mt-4 text-slate-400">
+            This confirmation appears after a successfully delivered contact request.
+          </p>
+          <Link className="btn-primary mt-8 inline-flex items-center gap-2" href="/contact">
+            Contact Rison AI Tech <ArrowRight size={16} />
+          </Link>
+        </div>
+      </main>
     );
   }
 

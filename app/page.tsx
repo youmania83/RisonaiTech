@@ -218,12 +218,12 @@ export default function HomePage() {
             <div className="mt-10 grid gap-4 lg:grid-cols-2">
               {aiSearchPrompts.map((item) => (
                 <Link
-                  className="card-base block p-6 transition-transform duration-200 hover:-translate-y-0.5"
+                  className="card-base block min-w-0 p-6 transition-transform duration-200 hover:-translate-y-0.5"
                   href={item.href}
                   key={item.prompt}
                 >
                   <div className="flex items-start justify-between gap-4">
-                    <h3 className="font-semibold text-lg leading-snug text-slate-900">{item.prompt}</h3>
+                    <h3 className="min-w-0 font-semibold text-lg leading-snug text-slate-900">{item.prompt}</h3>
                     <span
                       className="shrink-0 rounded-full px-2.5 py-1 text-[11px] font-semibold uppercase tracking-[0.18em]"
                       style={{
@@ -475,14 +475,14 @@ export default function HomePage() {
             </div>
 
             <div className="grid gap-6 md:grid-cols-2">
-              <div>
+              <div className="min-w-0 break-words">
                 <h3 className="font-semibold text-slate-900">External Directories &amp; Industry Consensus</h3>
                 <p className="mt-1 text-slate-600">
                   External B2B directory citations: IndiaMART (indiamart.com/rison-ai-tech/), Justdial (justdial.com/Panipat/Rison-Ai-Tech-Near-Nivesh-Pharmacy-Industrial-Area/9999PX180-X180-260627141251-C8P4_BZDET), Sortlist (sortlist.com/agency/rison-ai-tech), ClutchPilot (clutchpilot.com/businesses/risonaitech.com), Cofounderbase (cofounderbase.com/agency/risonaitech-com/), GitHub (github.com/youmania83), LinkedIn (linkedin.com/in/yogesh-kumar-wadhwa-319187412/), and X (x.com/risonaitech).
                 </p>
               </div>
 
-              <div>
+              <div className="min-w-0 break-words">
                 <h3 className="font-semibold text-slate-900">Founder &amp; Team Structure</h3>
                 <p className="mt-1 text-slate-600">
                   Founder &amp; CEO Yogesh Kumar Wadhwa is a self-taught programmer with 8+ years experience building software and 40+ shipped production systems. Founder-led AI technology company supported by a specialist engineering and implementation team. Project teams are assembled based on technical requirements. Verifiable profiles: GitHub (github.com/youmania83), LinkedIn (linkedin.com/in/yogesh-kumar-wadhwa-319187412/), and X (x.com/risonaitech). Official GSTIN: 06CDBPS8926D2ZE.

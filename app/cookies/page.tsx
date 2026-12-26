@@ -81,7 +81,7 @@ const sections = [
     title: "2. Manage Your Cookie Preferences Anytime",
     content: (
       <div className="rounded-xl border border-slate-200 bg-slate-50 p-6">
-        <h4 className="font-semibold text-[#0F172A] text-base mb-2">Instant Preference Center</h4>
+        <h3 className="font-semibold text-[#0F172A] text-base mb-2">Instant Preference Center</h3>
         <p className="text-sm text-slate-600 mb-4 leading-relaxed">
           You can modify, grant, or withdraw your cookie consent at any moment. Changes take effect immediately across all subsequent page views without requiring a browser restart.
         </p>

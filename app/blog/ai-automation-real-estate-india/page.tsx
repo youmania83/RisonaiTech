@@ -182,9 +182,9 @@ export default function AiAutomationRealEstate() {
                 },
               ].map((uc, i) => (
                 <div key={i} className="rounded-xl px-5 py-4 border border-white/10" style={{ background: "rgba(255,255,255,0.03)" }}>
-                  <div className="flex items-start justify-between gap-4">
+                  <div className="flex flex-col items-start gap-2 sm:flex-row sm:justify-between sm:gap-4">
                     <p className="font-semibold text-sm text-white">{uc.title}</p>
-                    <span className="flex-shrink-0 text-xs font-medium text-[#10B981] bg-emerald-900/20 border border-emerald-900/30 px-2 py-0.5 rounded-full">{uc.impact}</span>
+                    <span className="max-w-full flex-shrink-0 text-xs font-medium text-[#10B981] bg-emerald-900/20 border border-emerald-900/30 px-2 py-0.5 rounded-full">{uc.impact}</span>
                   </div>
                   <p className="text-sm text-white/55 mt-2 leading-relaxed">{uc.desc}</p>
                 </div>
@@ -194,7 +194,7 @@ export default function AiAutomationRealEstate() {
             <h2 className="font-display text-2xl font-bold text-white mt-12 mb-4">
               Recommended tech stack for Indian real estate automation
             </h2>
-            <div className="not-prose rounded-xl overflow-hidden border border-white/10 mt-4">
+            <div className="not-prose mt-4 overflow-x-auto rounded-xl border border-white/10">
               <table className="w-full text-sm">
                 <thead>
                   <tr style={{ background: "rgba(99,91,255,0.1)" }}>

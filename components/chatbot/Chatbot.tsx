@@ -1,6 +1,6 @@
 'use client';
 
-import { useState, useEffect, useMemo } from 'react';
+import { useState, useEffect, useMemo, useSyncExternalStore } from 'react';
 import { MessageCircle, X } from 'lucide-react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { Message } from './types';
@@ -45,34 +45,35 @@ const INITIAL_MESSAGE: Message = {
   createdAt: Date.now(),
 };
 
+const emptySubscribe = () => () => {};
+const getClientSnapshot = () => true;
+const getServerSnapshot = () => false;
+
+function loadInitialChatState(): { messages: Message[]; isOpen: boolean } {
+  if (typeof window === 'undefined') return { messages: [], isOpen: false };
+
+  try {
+    const savedMessages = localStorage.getItem(LOCAL_STORAGE_KEY);
+    return {
+      messages: savedMessages ? JSON.parse(savedMessages) : [INITIAL_MESSAGE],
+      isOpen: localStorage.getItem(OPEN_STATE_KEY) === 'true',
+    };
+  } catch (e) {
+    console.error('Error loading chat state', e);
+    return { messages: [INITIAL_MESSAGE], isOpen: false };
+  }
+}
+
 export default function Chatbot() {
-  const [isOpen, setIsOpen] = useState(false);
-  const [hasOpened, setHasOpened] = useState(false);
-  const [isMounted, setIsMounted] = useState(false);
+  const isMounted = useSyncExternalStore(emptySubscribe, getClientSnapshot, getServerSnapshot);
+  const [initialState] = useState(loadInitialChatState);
+  const [isOpen, setIsOpen] = useState(initialState.isOpen);
+  const [hasOpened, setHasOpened] = useState(initialState.isOpen);
   const [input, setInput] = useState('');
-  const [messages, setMessages] = useState<Message[]>([]);
+  const [messages, setMessages] = useState<Message[]>(initialState.messages);
   const [isLoading, setIsLoading] = useState(false);
 
   // Persistence
-  useEffect(() => {
-    setIsMounted(true);
-    try {
-      const savedMessages = localStorage.getItem(LOCAL_STORAGE_KEY);
-      if (savedMessages) {
-        setMessages(JSON.parse(savedMessages));
-      } else {
-        setMessages([INITIAL_MESSAGE]);
-      }
-      const savedOpenState = localStorage.getItem(OPEN_STATE_KEY);
-      if (savedOpenState === 'true') {
-        setIsOpen(true);
-        setHasOpened(true);
-      }
-    } catch (e) {
-      console.error('Error loading chat state', e);
-      setMessages([INITIAL_MESSAGE]);
-    }
-  }, []);
 
   useEffect(() => {
     if (!isMounted || messages.length === 0) return;

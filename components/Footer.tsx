@@ -127,6 +127,9 @@ export default function Footer() {
                 <img
                   src="https://cdn.techbehemoths.com/public/static/validation/tb-verified-logo.svg"
                   alt="TechBehemoths Verification"
+                  width={123}
+                  height={40}
+                  loading="lazy"
                   className="h-9 w-auto"
                 />
               </a>

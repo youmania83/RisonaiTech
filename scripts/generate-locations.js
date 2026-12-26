@@ -694,6 +694,7 @@ const pageSchema = graph(
       "End-to-end AI automation solutions, custom RAG chatbots, voice calling agents, and CRM integrations for ${c.districts.slice(0, 2).join(' and ')} enterprises.",
     url: "/${c.slug}",
     priceRange: "${priceRange}",
+    priceCurrency: "${currencyString}",
     offers: [
       { name: "SaaS Workflow Automations", description: "Automated B2B vendor queries and n8n data sync", price: "${isIndia ? '30000' : '500'}" },
       { name: "AI Lead & Booking Agent", description: "AI chatbot qualification with WhatsApp and CRM integration", price: "${isIndia ? '60000' : '1000'}" },

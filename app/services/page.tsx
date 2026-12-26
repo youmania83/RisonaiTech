@@ -111,7 +111,7 @@ export default function ServicesPage() {
                             </span>
                           )}
                           <Link
-                            href={service.id === "managed-ai-services" ? "/#managed-ai" : `/services/${service.id}`}
+                            href={service.id === "managed-ai-services" ? "/#managed-services" : `/services/${service.id}`}
                             className="inline-flex items-center gap-1.5 text-sm font-semibold text-slate-900 transition-colors hover:text-[#2563EB] ml-auto"
                           >
                             Explore {service.title} <ArrowRight size={14} />

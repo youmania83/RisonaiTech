@@ -269,7 +269,7 @@ export default function ChandigarhChatbotSolutions() {
                 Book Free AI Session
                 <ArrowRight size={16} />
               </Link>
-              <a className="btn-outline border border-slate-700 hover:border-slate-600 text-slate-300 px-6 py-3 rounded-lg flex items-center gap-2" href="#demo">
+              <a className="btn-outline border border-slate-700 hover:border-slate-600 text-slate-300 px-6 py-3 rounded-lg flex items-center gap-2" href="/contact">
                 See Chatbot Demos
               </a>
             </div>
@@ -293,7 +293,7 @@ export default function ChandigarhChatbotSolutions() {
                     <span className="h-2 w-2 rounded-full bg-emerald-400 animate-pulse" />
                     <span className="text-xs font-bold uppercase tracking-wider text-emerald-400">Tricity Live Scoping</span>
                   </div>
-                  <h3 className="mt-1 font-display text-lg font-bold text-white">Deploy a Custom Chatbot in 14 Days</h3>
+                  <h2 className="mt-1 font-display text-lg font-bold text-white">Deploy a Custom Chatbot in 14 Days</h2>
                   <p className="text-xs text-slate-300 mt-1">Website widgets or official WhatsApp Business API with CRM synchronization.</p>
                 </div>
                 <div className="flex flex-col sm:flex-row gap-2 shrink-0">

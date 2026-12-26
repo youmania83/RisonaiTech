@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useState } from "react";
+import { useSyncExternalStore } from "react";
 import {
   Activity,
   Sparkles,
@@ -146,17 +146,17 @@ const PLANS = {
   }
 };
 
-export default function ManagedAiServices() {
-  const [region, setRegion] = useState<"IN" | "INTL">("IN");
+const emptySubscribe = () => () => {};
 
-  useEffect(() => {
-    const country = getCookie("visitor-country");
-    if (country && country !== "IN") {
-      setRegion("INTL");
-    } else {
-      setRegion("IN");
-    }
-  }, []);
+function getRegionSnapshot(): "IN" | "INTL" {
+  const country = getCookie("visitor-country");
+  return country && country !== "IN" ? "INTL" : "IN";
+}
+
+const getServerRegionSnapshot = (): "IN" => "IN";
+
+export default function ManagedAiServices() {
+  const region = useSyncExternalStore(emptySubscribe, getRegionSnapshot, getServerRegionSnapshot);
 
   const getWhatsappLink = (planName: string) => {
     const text = encodeURIComponent(

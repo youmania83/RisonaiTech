@@ -146,6 +146,13 @@ Generated Timestamp: ${result.generatedAt}
     setLoading(true);
     setError(null);
     setResult(null);
+    setLeadEmail("");
+    setLeadName("");
+    setLeadConsent(false);
+    setLeadMarketing(false);
+    setLeadSubmitting(false);
+    setLeadSent(false);
+    setLeadError(null);
     try {
       const res = await fetch("/api/ai-audit", {
         method: "POST",
@@ -502,16 +509,26 @@ Generated Timestamp: ${result.generatedAt}
               ) : (
                 <form onSubmit={handleLeadSubmit} className="mt-3.5 flex flex-col gap-3">
                   <div className="grid gap-3 sm:grid-cols-2">
+                    <label htmlFor="ai-audit-lead-email" className="sr-only">Work email</label>
                     <input
+                      id="ai-audit-lead-email"
+                      name="email"
                       type="email"
                       required
+                      autoComplete="email"
+                      maxLength={254}
                       value={leadEmail}
                       onChange={(e) => setLeadEmail(e.target.value)}
                       placeholder="name@company.com"
                       className="rounded-lg px-3 py-2 text-xs text-slate-800 border border-slate-300 bg-white placeholder:text-slate-400 outline-none focus:border-indigo-500 focus:ring-2 focus:ring-indigo-500/10"
                     />
+                    <label htmlFor="ai-audit-lead-name" className="sr-only">Your name or company (optional)</label>
                     <input
+                      id="ai-audit-lead-name"
+                      name="name"
                       type="text"
+                      autoComplete="name"
+                      maxLength={100}
                       value={leadName}
                       onChange={(e) => setLeadName(e.target.value)}
                       placeholder="Your name or company (optional)"
@@ -546,7 +563,7 @@ Generated Timestamp: ${result.generatedAt}
                   </div>
 
                   {leadError && (
-                    <p className="text-xs text-red-600 font-medium">{leadError}</p>
+                    <p role="alert" className="text-xs text-red-600 font-medium">{leadError}</p>
                   )}
 
                   <div className="pt-1">

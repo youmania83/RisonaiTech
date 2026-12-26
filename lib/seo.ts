@@ -3,6 +3,7 @@
 // schemas without duplicating shape across files.
 
 const BASE_URL = "https://risonaitech.com";
+const CITY_AREAS = new Set(["Delhi", "Gurgaon", "Noida", "Panipat", "Mumbai", "Bengaluru"]);
 
 export type BreadcrumbItem = {
   name: string;
@@ -62,6 +63,7 @@ export function serviceSchema(args: {
   description: string;
   url: string; // relative or absolute
   priceRange: string; // e.g. "₹30,000 – ₹6,00,000"
+  priceCurrency?: string;
   category?: string;
   areaServed?: string[];
   offers?: { name: string; description: string; price: string }[];
@@ -97,12 +99,12 @@ export function serviceSchema(args: {
       "Singapore",
       "Australia",
     ]).map((area) => ({
-      "@type": typeof area === "string" ? "Country" : "Place",
+      "@type": CITY_AREAS.has(area) ? "City" : "Country",
       name: area,
     })),
     offers: {
       "@type": "Offer",
-      priceCurrency: "INR",
+      priceCurrency: args.priceCurrency ?? "INR",
       priceRange: args.priceRange,
       availability: "https://schema.org/InStock",
     },
@@ -113,7 +115,7 @@ export function serviceSchema(args: {
             name: `${args.name} packages`,
             itemListElement: args.offers.map((o) => ({
               "@type": "Offer",
-              priceCurrency: "INR",
+              priceCurrency: args.priceCurrency ?? "INR",
               price: o.price,
               availability: "https://schema.org/InStock",
               itemOffered: {
@@ -198,9 +200,10 @@ export function articleSchema(args: {
     datePublished: args.datePublished,
     dateModified: args.dateModified ?? args.datePublished,
     author: {
-      "@type": "Organization",
-      "@id": `${BASE_URL}/#organization`,
-      name: args.authorName ?? "Rison AI Tech",
+      "@type": "Person",
+      "@id": `${BASE_URL}/#founder`,
+      name: args.authorName ?? "Yogesh Kumar Wadhwa",
+      url: `${BASE_URL}/about`,
     },
     publisher: {
       "@type": "Organization",
@@ -212,7 +215,12 @@ export function articleSchema(args: {
       },
     },
     mainEntityOfPage: { "@type": "WebPage", "@id": fullUrl },
-    ...(args.imageUrl ? { image: { "@type": "ImageObject", url: args.imageUrl } } : {}),
+    image: {
+      "@type": "ImageObject",
+      url: args.imageUrl ?? `${BASE_URL}/opengraph-image`,
+      width: 1200,
+      height: 630,
+    },
     ...(args.wordCount ? { wordCount: args.wordCount } : {}),
     ...(args.speakableSelectors && args.speakableSelectors.length > 0
       ? {

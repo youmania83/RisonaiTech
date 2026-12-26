@@ -34,7 +34,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
             continue;
           }
 
-          const pageStat = fs.statSync(pagePath);
           let priority = 0.5;
           let changeFrequency: "always" | "hourly" | "daily" | "weekly" | "monthly" | "yearly" | "never" = "monthly";
 
@@ -69,7 +68,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
           sitemapEntries.push({
             url: `${BASE_URL}${currentRoute}`,
-            lastModified: pageStat.mtime,
             changeFrequency,
             priority,
           });
@@ -87,7 +85,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
   if (fs.existsSync(rootPagePath)) {
     sitemapEntries.push({
       url: `${BASE_URL}/`,
-      lastModified: fs.statSync(rootPagePath).mtime,
       changeFrequency: "weekly",
       priority: 1.0,
     });
@@ -98,7 +95,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
   if (fs.existsSync(indiaPath)) {
     sitemapEntries.push({
       url: `${BASE_URL}/locations/india`,
-      lastModified: fs.statSync(indiaPath).mtime,
       changeFrequency: "monthly",
       priority: 0.8,
     });
@@ -107,7 +103,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
   if (fs.existsSync(usPath)) {
     sitemapEntries.push({
       url: `${BASE_URL}/locations/us`,
-      lastModified: fs.statSync(usPath).mtime,
       changeFrequency: "monthly",
       priority: 0.8,
     });

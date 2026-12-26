@@ -182,7 +182,7 @@ export default function IndiaPage() {
             <span className="label-pill mb-5 inline-flex">
               <MapPin size={12} className="mr-1" /> Across India
             </span>
-            <h1 className="font-display text-5xl font-extrabold tracking-tight text-brand-dark sm:text-6xl">
+            <h1 className="font-display text-4xl font-extrabold tracking-tight text-brand-dark sm:text-6xl">
               AI & SaaS Development{" "}
               <span className="grad-text">across India</span>
             </h1>

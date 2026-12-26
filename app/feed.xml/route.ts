@@ -6,6 +6,7 @@ export async function GET() {
   const BASE_URL = "https://risonaitech.com";
 
   const items = posts
+    .filter((post) => !("draft" in post && post.draft))
     .map(
       (post) => `
     <item>

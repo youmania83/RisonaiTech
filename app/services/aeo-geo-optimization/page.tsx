@@ -831,10 +831,10 @@ export default function AEOGEOPage() {
 
               <div className="mt-6 space-y-4">
                 <div className="card-base p-5 bg-white border border-[#E5E7EB]">
-                  <h4 className="text-sm font-bold text-[#0F172A] flex items-center gap-2">
+                  <h3 className="text-sm font-bold text-[#0F172A] flex items-center gap-2">
                     <span className="h-2 w-2 rounded-full bg-emerald-500" />
                     Verified Empirical Indicators
-                  </h4>
+                  </h3>
                   <p className="mt-2 text-xs text-[#64748B] leading-relaxed">
                     Tracked through Search Console, analytics telemetry, and server logs:
                   </p>
@@ -847,10 +847,10 @@ export default function AEOGEOPage() {
                 </div>
 
                 <div className="card-base p-5 bg-white border border-[#E5E7EB]">
-                  <h4 className="text-sm font-bold text-[#0F172A] flex items-center gap-2">
+                  <h3 className="text-sm font-bold text-[#0F172A] flex items-center gap-2">
                     <span className="h-2 w-2 rounded-full bg-blue-500" />
                     Sampled AI Observations &amp; Sentiment
-                  </h4>
+                  </h3>
                   <p className="mt-2 text-xs text-[#64748B] leading-relaxed">
                     Evaluated through structured diagnostic prompt batteries:
                   </p>

@@ -1,6 +1,6 @@
 "use client";
 
-import { useState, useEffect } from "react";
+import { useState, useEffect, useRef } from "react";
 import Link from "next/link";
 import { Menu, X } from "lucide-react";
 import AnimatedLogo from "@/components/AnimatedLogo";
@@ -17,6 +17,7 @@ const navLinks = [
 export default function Navbar() {
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
   const [isScrolled, setIsScrolled] = useState(false);
+  const mobileMenuToggleRef = useRef<HTMLButtonElement>(null);
 
   useEffect(() => {
     const handleScroll = () => setIsScrolled(window.scrollY > 4);
@@ -24,6 +25,32 @@ export default function Navbar() {
     window.addEventListener("scroll", handleScroll, { passive: true });
     return () => window.removeEventListener("scroll", handleScroll);
   }, []);
+
+  useEffect(() => {
+    if (!isMobileMenuOpen) return;
+
+    const handleEscape = (event: KeyboardEvent) => {
+      if (event.key !== "Escape") return;
+      setIsMobileMenuOpen(false);
+      mobileMenuToggleRef.current?.focus();
+    };
+
+    document.addEventListener("keydown", handleEscape);
+    return () => document.removeEventListener("keydown", handleEscape);
+  }, [isMobileMenuOpen]);
+
+  const closeMobileMenu = () => {
+    setIsMobileMenuOpen(false);
+    mobileMenuToggleRef.current?.focus();
+  };
+
+  const toggleMobileMenu = () => {
+    if (isMobileMenuOpen) {
+      closeMobileMenu();
+      return;
+    }
+    setIsMobileMenuOpen(true);
+  };
 
   return (
     <header
@@ -62,10 +89,12 @@ export default function Navbar() {
 
         {/* Mobile toggle */}
         <button
-          onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
+          ref={mobileMenuToggleRef}
+          onClick={toggleMobileMenu}
           aria-label="Toggle menu"
           aria-expanded={isMobileMenuOpen}
-          className="flex h-9 w-9 cursor-pointer items-center justify-center rounded-lg border border-[#E5E7EB] bg-white text-[#111111] lg:hidden hover:bg-[#F9F9F9] transition-colors"
+          aria-controls="mobile-navigation"
+          className="flex h-11 w-11 cursor-pointer items-center justify-center rounded-lg border border-[#E5E7EB] bg-white text-[#111111] lg:hidden hover:bg-[#F9F9F9] transition-colors"
         >
           {isMobileMenuOpen ? <X size={17} /> : <Menu size={17} />}
         </button>
@@ -73,6 +102,7 @@ export default function Navbar() {
 
       {/* Mobile Menu */}
       <div
+        id="mobile-navigation"
         aria-hidden={!isMobileMenuOpen}
         className={`absolute top-full inset-x-0 border-t border-b border-[#E5E7EB] bg-white px-4 pt-2 pb-6 lg:hidden shadow-lg transition-[opacity,transform,visibility] duration-200 ease-out ${
           isMobileMenuOpen
@@ -86,7 +116,7 @@ export default function Navbar() {
               className="rounded-lg px-4 py-3 text-sm font-medium text-[#555555] transition-colors hover:bg-[#F9F9F9] hover:text-[#111111]"
               href={link.href}
               key={link.href}
-              onClick={() => setIsMobileMenuOpen(false)}
+              onClick={closeMobileMenu}
             >
               {link.label}
             </Link>
@@ -95,7 +125,7 @@ export default function Navbar() {
             <Link
               className="btn-primary w-full justify-center text-sm"
               href="/contact"
-              onClick={() => setIsMobileMenuOpen(false)}
+              onClick={closeMobileMenu}
             >
               Contact Us
             </Link>

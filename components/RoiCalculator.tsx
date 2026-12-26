@@ -7,6 +7,7 @@ import Reveal from "@/components/Reveal";
 export default function RoiCalculator() {
   const [leadsMissed, setLeadsMissed] = useState(5);
   const [dealValue, setDealValue] = useState(15000);
+  const [showLeadHelp, setShowLeadHelp] = useState(false);
 
   // Conservative conversion rate of 15% for missed leads
   const conversionRate = 0.15;
@@ -60,9 +61,25 @@ export default function RoiCalculator() {
                   <div className="flex items-center justify-between">
                     <label htmlFor="leads-missed" className="text-sm font-semibold text-slate-700 flex items-center gap-2">
                       Leads missed or delayed per day
-                      <span className="group relative cursor-help">
+                      <span
+                        className="relative cursor-help rounded-sm focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#4F46E5]"
+                        tabIndex={0}
+                        aria-label="Explain missed or delayed leads"
+                        aria-describedby="leads-missed-help"
+                        onMouseEnter={() => setShowLeadHelp(true)}
+                        onMouseLeave={() => setShowLeadHelp(false)}
+                        onFocus={() => setShowLeadHelp(true)}
+                        onBlur={() => setShowLeadHelp(false)}
+                        onKeyDown={(event) => {
+                          if (event.key === "Escape") setShowLeadHelp(false);
+                        }}
+                      >
                         <Info size={13} className="text-slate-400 hover:text-slate-600" />
-                        <span className="pointer-events-none absolute bottom-full left-1/2 -translate-x-1/2 mb-2 w-48 rounded bg-white border border-slate-200 p-2 text-[10px] font-normal leading-normal text-slate-700 opacity-0 transition-opacity group-hover:opacity-100 shadow-xl z-50">
+                        <span
+                          id="leads-missed-help"
+                          role="tooltip"
+                          className={`absolute bottom-full left-1/2 -translate-x-1/2 mb-2 w-48 rounded bg-white border border-slate-200 p-2 text-[10px] font-normal leading-normal text-slate-700 transition-opacity shadow-xl z-50 ${showLeadHelp ? "opacity-100" : "opacity-0 pointer-events-none"}`}
+                        >
                           Leads that go cold because your team responds late, or aren&apos;t captured from WhatsApp / portals at night.
                         </span>
                       </span>
@@ -76,7 +93,8 @@ export default function RoiCalculator() {
                     max="50"
                     value={leadsMissed}
                     onChange={(e) => setLeadsMissed(parseInt(e.target.value))}
-                    className="w-full h-1.5 rounded-lg bg-slate-200 appearance-none cursor-pointer accent-[#4F46E5]"
+                    aria-describedby="leads-missed-help"
+                    className="w-full h-6 cursor-pointer bg-transparent accent-[#4F46E5]"
                   />
                   <div className="flex justify-between text-[10px] text-slate-600 font-mono">
                     <span>1 lead</span>
@@ -101,10 +119,10 @@ export default function RoiCalculator() {
                     step="1000"
                     value={dealValue}
                     onChange={(e) => setDealValue(parseInt(e.target.value))}
-                    className="w-full h-1.5 rounded-lg bg-slate-200 appearance-none cursor-pointer accent-[#4F46E5]"
+                    className="w-full h-6 cursor-pointer bg-transparent accent-[#4F46E5]"
                   />
                   <div className="flex justify-between text-[10px] text-slate-600 font-mono">
-                    <span>₹1,00,000</span>
+                    <span>₹1,000</span>
                     <span>₹75,000</span>
                     <span>₹1,50,000</span>
                   </div>
@@ -132,7 +150,12 @@ export default function RoiCalculator() {
                 </span>
                 
                 <div>
-                  <p className="font-display text-4xl sm:text-5xl font-extrabold text-[#b91c1c] tracking-tight">
+                  <p
+                    role="status"
+                    aria-live="polite"
+                    aria-atomic="true"
+                    className="font-display text-4xl sm:text-5xl font-extrabold text-[#b91c1c] tracking-tight"
+                  >
                     {formatCurrency(monthlyRevenueLoss)}
                   </p>
                   <p className="text-xs text-slate-600 mt-1">Leakage due to slow manual workflows</p>

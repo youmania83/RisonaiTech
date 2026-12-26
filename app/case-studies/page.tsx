@@ -264,7 +264,7 @@ export default function CaseStudiesPage() {
                     System prompts are version-controlled and enforced with strict output schema guarantees:
                   </p>
                   <div className="mt-4 rounded-lg bg-slate-900 p-4 text-xs font-mono text-slate-200 leading-relaxed overflow-x-auto">
-                    <p className="text-slate-400">// Triage System Prompt Template</p>
+                    <p className="text-slate-400">{"// Triage System Prompt Template"}</p>
                     <p className="text-emerald-400">SYSTEM: You are the clinical intake assistant for [Clinic_Name].</p>
                     <p>RULES:</p>
                     <p>1. Never diagnose conditions or prescribe medications.</p>

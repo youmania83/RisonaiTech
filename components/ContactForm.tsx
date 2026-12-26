@@ -8,6 +8,11 @@ import { ArrowRight, Mail, MapPin, MessageCircle, Phone, Loader2, ShieldCheck, C
 
 import { siteConfig } from "@/lib/constants";
 import { fadeUp, staggerContainer, viewportOptions } from "@/lib/animations";
+import { submitInquiry } from "@/lib/submit-inquiry";
+
+type McpNavigator = Navigator & {
+  mcpActions: { register: (action: unknown) => void };
+};
 
 export default function ContactForm() {
   const [form, setForm] = useState({ name: "", phone: "", message: "" });
@@ -16,39 +21,45 @@ export default function ContactForm() {
   const [marketingConsent, setMarketingConsent] = useState(false);
   const [sent, setSent] = useState(false);
   const [submitting, setSubmitting] = useState(false);
+  const [submitError, setSubmitError] = useState("");
   const router = useRouter();
 
   useEffect(() => {
     if (typeof window !== "undefined" && "mcpActions" in navigator) {
       // Register Proposal Request Action
-      (navigator as any).mcpActions.register({
+      (navigator as McpNavigator).mcpActions.register({
         id: "submit-proposal-request",
         name: "Submit Proposal Request",
         description: "Submit details of your project to request a fixed-price AI implementation proposal.",
         parameters: {
           type: "object",
-          required: ["name", "phone", "message"],
+          required: ["name", "phone", "message", "consentGiven"],
           properties: {
             name: { type: "string", description: "Full name of the contact person" },
             phone: { type: "string", description: "Phone number including country code" },
-            message: { type: "string", description: "Detailed description of the project requirements, timelines, and systems you want to automate." }
+            message: { type: "string", description: "Detailed description of the project requirements, timelines, and systems you want to automate." },
+            consentGiven: { type: "boolean", description: "Explicit permission to process the supplied contact details for this enquiry." },
+            marketingConsent: { type: "boolean", description: "Optional permission to receive marketing updates." }
           }
         },
-        handler: async (params: { name: string; phone: string; message: string }) => {
+        handler: async (params: { name: string; phone: string; message: string; consentGiven?: boolean; marketingConsent?: boolean }) => {
+          if (params.consentGiven !== true) {
+            return { success: false, message: "Explicit processing consent is required." };
+          }
           try {
-            const res = await fetch("/api/inquiries", {
-              method: "POST",
-              headers: { "Content-Type": "application/json" },
-              body: JSON.stringify({ ...params, type: "proposal" })
+            await submitInquiry({
+              name: params.name,
+              phone: params.phone,
+              message: params.message,
+              type: "proposal",
+              consentGiven: true,
+              marketingConsent: params.marketingConsent === true,
             });
-            if (res.ok) {
-              setForm({ name: params.name, phone: params.phone, message: params.message });
-              setSent(true);
-              return { success: true, message: "Proposal request successfully recorded." };
-            }
-            return { success: false, message: "Failed to submit request to RisonAI API." };
-          } catch (e) {
-            return { success: false, message: "Network error submitting proposal: " + String(e) };
+            setForm({ name: params.name, phone: params.phone, message: params.message });
+            setSent(true);
+            return { success: true, message: "Proposal request successfully recorded." };
+          } catch {
+            return { success: false, message: "We could not deliver your enquiry. Please try again or use WhatsApp." };
           }
         }
       });
@@ -64,51 +75,47 @@ export default function ContactForm() {
   async function handleSubmit(e: React.FormEvent) {
     e.preventDefault();
     if (!consentGiven) {
-      alert("Please confirm your consent for Rison AI Tech to process your enquiry.");
+      setSubmitError("Please confirm your consent for Rison AI Tech to process your enquiry.");
       return;
     }
     setSubmitting(true);
+    setSubmitError("");
 
     try {
-      // Submit lead to the backend API first with DPDP consent metadata
-      await fetch("/api/inquiries", {
-        method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({
-          name: form.name,
-          phone: form.phone,
-          message: form.message,
-          type: inquiryType,
-          consentGiven: true,
-          marketingConsent,
-          consentTimestamp: new Date().toISOString()
-        })
+      await submitInquiry({
+        name: form.name,
+        phone: form.phone,
+        message: form.message,
+        type: inquiryType,
+        consentGiven: true,
+        marketingConsent,
       });
-    } catch (err) {
-      console.error("Graceful submission fallback:", err);
-    } finally {
-      setSubmitting(false);
       setSent(true);
 
-      // Securely store lead data in sessionStorage to prevent exposing PII in URL parameters
-      if (typeof window !== "undefined") {
-        try {
-          sessionStorage.setItem(
-            "risonai_lead_temp",
-            JSON.stringify({
-              name: form.name,
-              phone: form.phone,
-              message: form.message,
-              type: inquiryType,
-            })
-          );
-        } catch (err) {
-          console.error("Failed to write to sessionStorage:", err);
-        }
+      // Store lead data only after the backend confirms delivery.
+      try {
+        sessionStorage.setItem(
+          "risonai_lead_temp",
+          JSON.stringify({
+            name: form.name,
+            phone: form.phone,
+            message: form.message,
+            type: inquiryType,
+          })
+        );
+      } catch (err) {
+        console.error("Failed to write to sessionStorage:", err);
       }
 
-      // Redirect to the clean Thank You page (no query parameters)
       router.push("/thank-you");
+    } catch (err) {
+      setSubmitError(
+        err instanceof Error && !(err instanceof TypeError)
+          ? err.message
+          : "We could not deliver your enquiry. Please check your connection or use WhatsApp."
+      );
+    } finally {
+      setSubmitting(false);
     }
   }
 
@@ -145,10 +152,10 @@ export default function ContactForm() {
       <section className="py-20" style={{ backgroundColor: "var(--bg-secondary)" }}>
         <div className="container-site">
           <div className="mx-auto grid max-w-5xl gap-10 lg:grid-cols-[1fr_380px]">
- 
+
             {/* Form Container */}
             <motion.div
-              className="card-base p-8 sm:p-10 flex flex-col gap-6"
+              className="card-base min-w-0 p-8 sm:p-10 flex flex-col gap-6"
               initial={{ opacity: 0, y: 24 }}
               transition={{ duration: 0.55 }}
               viewport={viewportOptions}
@@ -166,8 +173,7 @@ export default function ContactForm() {
                     Message sent!
                   </h3>
                   <p className="text-slate-500">
-                    We&apos;ve opened WhatsApp with your message. We&apos;ll
-                    get back to you shortly.
+                    Your enquiry has been delivered. We&apos;ll get back to you shortly.
                   </p>
                   <button
                     className="btn-ghost mt-2"
@@ -192,6 +198,7 @@ export default function ContactForm() {
                     <div className="grid grid-cols-2 gap-3">
                       <button
                         type="button"
+                        aria-pressed={inquiryType === "proposal"}
                         onClick={() => setInquiryType("proposal")}
                         className={`flex flex-col items-start gap-1 p-3 rounded-xl border text-left transition-all ${
                           inquiryType === "proposal"
@@ -210,6 +217,7 @@ export default function ContactForm() {
 
                       <button
                         type="button"
+                        aria-pressed={inquiryType === "consultation"}
                         onClick={() => setInquiryType("consultation")}
                         className={`flex flex-col items-start gap-1 p-3 rounded-xl border text-left transition-all ${
                           inquiryType === "consultation"
@@ -237,6 +245,8 @@ export default function ContactForm() {
                         className="rounded-xl px-4 py-3 text-sm text-slate-800 outline-none transition-all placeholder:text-slate-400 border border-slate-200 bg-slate-50/50 focus:bg-white focus:border-indigo-500 focus:ring-4 focus:ring-indigo-500/10"
                         id="name"
                         name="name"
+                        autoComplete="name"
+                        maxLength={100}
                         onChange={handleChange}
                         placeholder="Ramesh Kumar"
                         required
@@ -252,6 +262,8 @@ export default function ContactForm() {
                         className="rounded-xl px-4 py-3 text-sm text-slate-800 outline-none transition-all placeholder:text-slate-400 border border-slate-200 bg-slate-50/50 focus:bg-white focus:border-indigo-500 focus:ring-4 focus:ring-indigo-500/10"
                         id="phone"
                         name="phone"
+                        autoComplete="tel"
+                        maxLength={30}
                         onChange={handleChange}
                         placeholder="+919050486448"
                         required
@@ -269,6 +281,7 @@ export default function ContactForm() {
                       className="min-h-[140px] rounded-xl px-4 py-3 text-sm text-slate-800 outline-none transition-all placeholder:text-slate-400 border border-slate-200 bg-slate-50/50 focus:bg-white focus:border-indigo-500 focus:ring-4 focus:ring-indigo-500/10"
                       id="message"
                       name="message"
+                      maxLength={4000}
                       onChange={handleChange}
                       placeholder={
                         inquiryType === "consultation"
@@ -328,8 +341,14 @@ export default function ContactForm() {
                     </div>
                   </div>
 
-                  <button 
-                    className="btn-primary mt-1 w-full justify-center disabled:opacity-50 disabled:cursor-not-allowed inline-flex items-center gap-2" 
+                  {submitError ? (
+                    <p className="rounded-xl border border-red-200 bg-red-50 px-4 py-3 text-sm text-red-700" role="alert">
+                      {submitError}
+                    </p>
+                  ) : null}
+
+                  <button
+                    className="btn-primary mt-1 w-full justify-center disabled:opacity-50 disabled:cursor-not-allowed inline-flex items-center gap-2"
                     type="submit"
                     disabled={submitting || !consentGiven}
                   >
@@ -346,7 +365,7 @@ export default function ContactForm() {
                       </>
                     ) : (
                       <>
-                        Send via WhatsApp
+                        Request Written Proposal
                         <ArrowRight size={15} />
                       </>
                     )}
@@ -357,11 +376,11 @@ export default function ContactForm() {
 
             {/* Info sidebar */}
             <motion.div
-              className="flex flex-col gap-5"
-              initial={{ opacity: 0, x: 24 }}
+              className="flex min-w-0 flex-col gap-5"
+              initial={{ opacity: 0, y: 24 }}
               transition={{ duration: 0.55, delay: 0.1 }}
               viewport={viewportOptions}
-              whileInView={{ opacity: 1, x: 0 }}
+              whileInView={{ opacity: 1, y: 0 }}
             >
               {/* Quick contact */}
               <div className="card-base p-7">
@@ -395,7 +414,7 @@ export default function ContactForm() {
                     href={`mailto:${siteConfig.email}`}
                   >
                     <Mail className="flex-shrink-0 text-brand-purple" size={18} />
-                    {siteConfig.email}
+                    <span className="min-w-0 break-words">{siteConfig.email}</span>
                   </a>
                   <a
                     className="flex items-center gap-3 rounded-xl px-4 py-3 text-sm font-medium text-slate-600 transition-all hover:text-slate-900 hover:bg-slate-50 border border-slate-200"

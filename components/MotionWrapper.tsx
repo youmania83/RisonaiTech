@@ -10,7 +10,7 @@
  * compatibility — `variants` is accepted but intentionally ignored.
  */
 
-import { useEffect, useRef, useState } from "react";
+import { useEffect, useRef, useState, useSyncExternalStore } from "react";
 import type { CSSProperties, ReactNode } from "react";
 
 interface MotionWrapperProps {
@@ -23,6 +23,19 @@ interface MotionWrapperProps {
   viewportOnce?: boolean;
 }
 
+function subscribeToMotionPreference(onChange: () => void) {
+  const mediaQuery = window.matchMedia("(prefers-reduced-motion: reduce)");
+  mediaQuery.addEventListener("change", onChange);
+  return () => mediaQuery.removeEventListener("change", onChange);
+}
+
+function getMotionPreferenceSnapshot() {
+  if (typeof IntersectionObserver === "undefined") return true;
+  return window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+}
+
+const getServerMotionPreferenceSnapshot = () => false;
+
 export default function MotionWrapper({
   children,
   className = "",
@@ -32,25 +45,15 @@ export default function MotionWrapper({
 }: MotionWrapperProps) {
   const ref = useRef<HTMLDivElement>(null);
   const [visible, setVisible] = useState(false);
+  const showImmediately = useSyncExternalStore(
+    subscribeToMotionPreference,
+    getMotionPreferenceSnapshot,
+    getServerMotionPreferenceSnapshot
+  );
 
   useEffect(() => {
     const el = ref.current;
-    if (!el) return;
-
-    // Respect users that ask for reduced motion — show immediately, no animation.
-    if (
-      typeof window !== "undefined" &&
-      window.matchMedia &&
-      window.matchMedia("(prefers-reduced-motion: reduce)").matches
-    ) {
-      setVisible(true);
-      return;
-    }
-
-    if (typeof IntersectionObserver === "undefined") {
-      setVisible(true);
-      return;
-    }
+    if (!el || showImmediately || typeof IntersectionObserver === "undefined") return;
 
     const obs = new IntersectionObserver(
       (entries) => {
@@ -71,16 +74,17 @@ export default function MotionWrapper({
 
     obs.observe(el);
     return () => obs.disconnect();
-  }, [viewportOnce]);
+  }, [showImmediately, viewportOnce]);
 
+  const isVisible = visible || showImmediately;
   const style: CSSProperties = {
     transitionProperty: "opacity, transform",
-    transitionDuration: `${duration}s`,
+    transitionDuration: showImmediately ? "0s" : `${duration}s`,
     transitionTimingFunction: "cubic-bezier(0.22, 1, 0.36, 1)",
-    transitionDelay: `${delay * 0.12}s`,
-    transform: visible ? "translate3d(0, 0, 0)" : "translate3d(0, 40px, 0)",
-    opacity: visible ? 1 : 0,
-    willChange: visible ? "auto" : "opacity, transform",
+    transitionDelay: showImmediately ? "0s" : `${delay * 0.12}s`,
+    transform: isVisible ? "translate3d(0, 0, 0)" : "translate3d(0, 40px, 0)",
+    opacity: isVisible ? 1 : 0,
+    willChange: isVisible ? "auto" : "opacity, transform",
   };
 
   return (

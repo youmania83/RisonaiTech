@@ -99,6 +99,7 @@ export const metadata: Metadata = {
     "theme-color": "#090C18",
     "msapplication-TileColor": "#090C18",
     "msapplication-navbutton-color": "#090C18",
+    "mobile-web-app-capable": "yes",
     "apple-mobile-web-app-capable": "yes",
     "apple-mobile-web-app-status-bar-style": "black-translucent",
     "apple-mobile-web-app-title": "Rison AI Tech",
@@ -421,7 +422,7 @@ const servicesSchema = {
       offers: {
         "@type": "Offer",
         priceCurrency: "INR",
-        priceRange: "₹35,000 – ₹2,50,000",
+        priceRange: "₹90,000 – ₹2,50,000",
       },
       url: "https://risonaitech.com/services/resume-screening",
     },

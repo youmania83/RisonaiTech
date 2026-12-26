@@ -77,6 +77,7 @@ const pageSchema = graph(
       "Remote AI workflow automation, autonomous agents, RAG chatbots, and custom SaaS platforms delivered from India to US businesses.",
     url: "/locations/us",
     priceRange: "$1,000 – $25,000",
+    priceCurrency: "USD",
     areaServed: ["United States"],
   }),
   faqSchemaFromPairs(usFaqs)

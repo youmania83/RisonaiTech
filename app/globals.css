@@ -428,19 +428,30 @@
 
 /* Override hardcoded dark background inline styles */
 [style*="background-color: #05070F"],
+[style*="background-color:#05070F"],
 [style*="background-color: #05070f"],
-[style*="background-color: rgb(5, 7, 15)"] {
+[style*="background-color:#05070f"],
+[style*="background-color: rgb(5, 7, 15)"],
+[style*="background-color:rgb(5, 7, 15)"] {
   background-color: var(--bg) !important;
 }
 
 [style*="background-color: #090C18"],
+[style*="background-color:#090C18"],
 [style*="background-color: #090c18"],
+[style*="background-color:#090c18"],
 [style*="background-color: rgb(9, 12, 24)"],
+[style*="background-color:rgb(9, 12, 24)"],
 [style*="background-color: #080B14"],
+[style*="background-color:#080B14"],
 [style*="background-color: #080b14"],
+[style*="background-color:#080b14"],
 [style*="background-color: rgb(8, 11, 20)"],
+[style*="background-color:rgb(8, 11, 20)"],
 [style*="background-color: #0d0e15"],
-[style*="background-color: #0D0E15"] {
+[style*="background-color:#0d0e15"],
+[style*="background-color: #0D0E15"],
+[style*="background-color:#0D0E15"] {
   background-color: var(--bg-secondary) !important;
 }
 
