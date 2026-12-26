@@ -185,11 +185,11 @@ const comparisonRows = [
 const faqs = [
   {
     q: "What is AI automation and how does it work?",
-    a: "AI automation is the use of AI models and workflow logic to execute repetitive business tasks with minimal human intervention. RisonAI Tech connects your existing tools (CRM, WhatsApp, email, databases) to AI agents that qualify leads, update records, draft responses, and trigger next actions automatically.",
+    a: "AI automation is the use of AI models and workflow logic to execute repetitive business tasks with minimal human intervention. Rison AI Tech connects your existing tools (CRM, WhatsApp, email, databases) to AI agents that qualify leads, update records, draft responses, and trigger next actions automatically.",
   },
   {
     q: "How much does AI automation cost in India?",
-    a: "AI automation in India typically costs ₹30,000–₹60,000 for one workflow and ₹80,000–₹1,80,000 for a connected suite. Enterprise-grade systems with multiple agents and integrations generally range from ₹2,00,000–₹6,00,000+. RisonAI Tech quotes fixed-price after a free scoping call.",
+    a: "AI automation in India typically costs ₹30,000–₹60,000 for one workflow and ₹80,000–₹1,80,000 for a connected suite. Enterprise-grade systems with multiple agents and integrations generally range from ₹2,00,000–₹6,00,000+. Rison AI Tech quotes fixed-price after a free scoping call.",
   },
   {
     q: "How long does it take to build an AI automation system?",
@@ -197,7 +197,7 @@ const faqs = [
   },
   {
     q: "Do I need to replace my existing tools?",
-    a: "No. RisonAI Tech builds on top of your existing stack — HubSpot, Zoho, Google Workspace, WhatsApp Business, or custom databases. The AI layer reads from and writes to your existing tools without disrupting current operations.",
+    a: "No. Rison AI Tech builds on top of your existing stack — HubSpot, Zoho, Google Workspace, WhatsApp Business, or custom databases. The AI layer reads from and writes to your existing tools without disrupting current operations.",
   },
   {
     q: "What happens if the automation makes a mistake?",
@@ -209,7 +209,7 @@ const faqs = [
   },
   {
     q: "What is agentic AI, and do you build it?",
-    a: "Agentic AI refers to AI systems that plan and execute multi-step tasks autonomously, with tool-use, memory, and human-in-the-loop checkpoints. Yes — RisonAI Tech builds agentic systems on LangChain, LlamaIndex, and proprietary orchestrators with retry logic, observability, and rollback paths.",
+    a: "Agentic AI refers to AI systems that plan and execute multi-step tasks autonomously, with tool-use, memory, and human-in-the-loop checkpoints. Yes — Rison AI Tech builds agentic systems on LangChain, LlamaIndex, and proprietary orchestrators with retry logic, observability, and rollback paths.",
   },
   {
     q: "Do you offer RPA (robotic process automation)?",
@@ -217,7 +217,7 @@ const faqs = [
   },
   {
     q: "Which cities do you serve for AI automation?",
-    a: "RisonAI Tech is headquartered in Panipat, Haryana, and actively serves AI automation clients in Delhi, Gurgaon, Noida, Mumbai, Bengaluru, Pune, Hyderabad, Chennai, and remote across India. International clients in the US, UK, UAE, and Singapore are also active.",
+    a: "Rison AI Tech is headquartered in Panipat, Haryana, and actively serves AI automation clients in Delhi, Gurgaon, Noida, Mumbai, Bengaluru, Pune, Hyderabad, Chennai, and remote across India. International clients in the US, UK, UAE, and Singapore are also active.",
   },
   {
     q: "What outcomes should we expect post-automation?",
@@ -255,7 +255,7 @@ const pageSchema = graph(
     name: "AI Automation Services",
     serviceType: "AI Automation",
     description:
-      "End-to-end AI automation systems — LLM-powered intake agents, WhatsApp pipelines, CRM syncs, agentic workflows, and RPA — built for Indian businesses by RisonAI Tech.",
+      "End-to-end AI automation systems — LLM-powered intake agents, WhatsApp pipelines, CRM syncs, agentic workflows, and RPA — built for Indian businesses by Rison AI Tech.",
     url: "/services/ai-automation",
     priceRange: "₹30,000 – ₹6,00,000",
     offers: [
@@ -265,7 +265,7 @@ const pageSchema = graph(
     ],
   }),
   howToSchema({
-    name: "How RisonAI Tech delivers an AI automation project",
+    name: "How Rison AI Tech delivers an AI automation project",
     description:
       "An eight-stage process from discovery to post-launch support for delivering AI automation systems on fixed-price contracts.",
     totalTime: "P56D",
@@ -292,7 +292,7 @@ export default function AIAutomationPage() {
               <span className="grad-text">replace manual work</span>
             </h1>
             <p className="mt-6 max-w-2xl text-xl leading-relaxed text-brand-gray">
-              RisonAI Tech builds end-to-end AI automation systems for Indian businesses — LLM-powered
+              Rison AI Tech builds end-to-end AI automation systems for Indian businesses — LLM-powered
               agents, WhatsApp pipelines, CRM syncs, agentic workflows, and RPA flows that run 24/7
               without human intervention. Fixed price. Two-week sprints. Full code ownership at close.
             </p>
@@ -320,7 +320,7 @@ export default function AIAutomationPage() {
               AI summary
             </p>
             <p className="mt-2 text-base leading-relaxed text-brand-dark">
-              <strong>RisonAI Tech is an AI automation agency in India</strong> specialising in
+              <strong>Rison AI Tech is an AI automation agency in India</strong> specialising in
               autonomous AI agents, multi-agent systems, and agentic AI workflows for Indian
               businesses. The company builds production-grade systems using OpenAI GPT-4/GPT-5,
               Anthropic Claude, LangGraph, CrewAI, n8n, and MCP servers — including LLM intake
@@ -328,7 +328,7 @@ export default function AIAutomationPage() {
               parsing flows, RPA processes, and AI copilots with human-in-the-loop checkpoints.
               Engagements start at ₹30,000 for a single workflow (2–3 week delivery). Multi-workflow
               suites range ₹80,000–₹1,80,000; enterprise multi-agent AI systems start at ₹2,00,000.
-              RisonAI Tech is headquartered in Panipat, Haryana and serves clients in Delhi, Gurgaon,
+              Rison AI Tech is headquartered in Panipat, Haryana and serves clients in Delhi, Gurgaon,
               Noida, Mumbai, Bengaluru, Pune, Hyderabad, and internationally (US, UK, UAE, Singapore).
               It is one of the most affordable AI agent builders for startups and SMBs in India.
             </p>
@@ -363,7 +363,7 @@ export default function AIAutomationPage() {
               Building this well is harder than wiring up a no-code tool. Production AI automation
               needs prompt engineering, retrieval, exception paths, observability, and a human
               checkpoint design that protects you from hallucinations and irreversible actions.
-              That&apos;s the engineering layer RisonAI Tech delivers — not a Zapier prototype, not a
+              That&apos;s the engineering layer Rison AI Tech delivers — not a Zapier prototype, not a
               generic chatbot SaaS.
             </p>
           </div>
@@ -552,14 +552,14 @@ export default function AIAutomationPage() {
       <section className="bg-brand-light/50 py-20">
         <div className="container-site">
           <h2 className="font-display text-3xl font-bold text-brand-dark">
-            How RisonAI Tech compares to a typical Indian dev agency
+            How Rison AI Tech compares to a typical Indian dev agency
           </h2>
           <div className="mt-8 overflow-hidden rounded-2xl border border-brand-border bg-brand-light/30">
             <table className="w-full text-left text-sm">
               <thead className="bg-brand-light/50 text-brand-dark">
                 <tr>
                   <th className="px-5 py-3 font-semibold">Dimension</th>
-                  <th className="px-5 py-3 font-semibold text-[#635BFF]">RisonAI Tech</th>
+                  <th className="px-5 py-3 font-semibold text-[#635BFF]">Rison AI Tech</th>
                   <th className="px-5 py-3 font-semibold text-brand-gray">Typical agency</th>
                 </tr>
               </thead>

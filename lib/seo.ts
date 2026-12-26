@@ -1,4 +1,4 @@
-// Centralised SEO + JSON-LD helpers for RisonAI Tech.
+// Centralised SEO + JSON-LD helpers for Rison AI Tech.
 // Pages can import these to emit Breadcrumb, Service, HowTo, and Article
 // schemas without duplicating shape across files.
 
@@ -80,7 +80,7 @@ export function serviceSchema(args: {
     provider: {
       "@type": "Organization",
       "@id": `${BASE_URL}/#organization`,
-      name: "RisonAI Tech",
+      name: "Rison AI Tech",
       url: BASE_URL,
     },
     areaServed: (args.areaServed ?? [
@@ -200,12 +200,12 @@ export function articleSchema(args: {
     author: {
       "@type": "Organization",
       "@id": `${BASE_URL}/#organization`,
-      name: args.authorName ?? "RisonAI Tech",
+      name: args.authorName ?? "Rison AI Tech",
     },
     publisher: {
       "@type": "Organization",
       "@id": `${BASE_URL}/#organization`,
-      name: "RisonAI Tech",
+      name: "Rison AI Tech",
       logo: {
         "@type": "ImageObject",
         url: `${BASE_URL}/brand/risonaitech-logo-dark@2x.png`,
@@ -293,7 +293,7 @@ export function productSchema(args: {
     ...(args.imageUrl ? { image: args.imageUrl } : {}),
     brand: {
       "@type": "Brand",
-      name: "RisonAI Tech",
+      name: "Rison AI Tech",
     },
     offers: {
       "@type": "Offer",

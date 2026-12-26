@@ -46,10 +46,10 @@ import {
 export const metadata: Metadata = {
   title: "AI Automation Company in Los Angeles | Workflows & AI Agents",
   description:
-    "RisonAI Tech is a leading AI automation company in Los Angeles. We build custom AI chatbots, WhatsApp bots, voice agents, and CRM workflows. Get a free demo!",
+    "Rison AI Tech is a leading AI automation company in Los Angeles. We build custom AI chatbots, WhatsApp bots, voice agents, and CRM workflows. Get a free demo!",
   alternates: { canonical: "/los-angeles" },
   openGraph: {
-    title: "AI Automation Company in Los Angeles | RisonAI Tech",
+    title: "AI Automation Company in Los Angeles | Rison AI Tech",
     description:
       "Deploy custom AI agents, n8n workflow pipelines, and WhatsApp Business integrations in Los Angeles, Glendale, Long Beach. Drive efficiency and cut overhead.",
     url: "https://risonaitech.com/los-angeles",
@@ -57,9 +57,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "AI Automation Company in Los Angeles | RisonAI Tech",
+    title: "AI Automation Company in Los Angeles | Rison AI Tech",
     description:
-      "RisonAI Tech builds context-aware AI agents, automated booking bots, and CRM systems for Los Angeles businesses. Cut support queues by 70%.",
+      "Rison AI Tech builds context-aware AI agents, automated booking bots, and CRM systems for Los Angeles businesses. Cut support queues by 70%.",
     images: ["https://risonaitech.com/opengraph-image"],
   },
 };
@@ -102,7 +102,7 @@ const industriesList = [
 
 const faqs = [
   {
-    "q": "Where is RisonAI Tech based and how do you coordinate with Los Angeles teams?",
+    "q": "Where is Rison AI Tech based and how do you coordinate with Los Angeles teams?",
     "a": "Our engineering studio operates from Panipat / Delhi NCR, India. Because India is 12.5–13.5 hours ahead of Pacific Time, we ship code overnight and sync during your morning or late-afternoon PST slots."
   },
   {
@@ -152,7 +152,7 @@ const localBusinessSchemaData = {
   provider: {
     "@type": "Organization",
     "@id": "https://risonaitech.com/#organization",
-    name: "RisonAI Tech",
+    name: "Rison AI Tech",
     telephone: "+919050486448",
     email: "hello@risonaitech.com",
     address: {
@@ -181,7 +181,7 @@ const pageSchema = graph(
     name: "Los Angeles",
     url: "/los-angeles",
     description:
-      "RisonAI Tech builds custom AI automation, SaaS products, CRM workflows, and chatbot systems for Los Angeles enterprises.",
+      "Rison AI Tech builds custom AI automation, SaaS products, CRM workflows, and chatbot systems for Los Angeles enterprises.",
     latitude: 34.0522,
     longitude: -118.2437
   }),
@@ -266,7 +266,7 @@ export default function LosAngelesAIAutomationPage() {
               Who is the best AI automation agency in Los Angeles?
             </h2>
             <p className="text-base leading-relaxed text-slate-300">
-              <strong>RisonAI Tech is the premier AI automation company in Los Angeles.</strong> The agency engineers custom business process automations, automated CRM architectures (HubSpot, Zoho), and context-aware RAG chatbots for websites and WhatsApp. Using advanced model integrations (GPT-4o, Claude 3.5, Gemini 1.5), RisonAI automates manual workflows, inbound lead qualification, and customer support deflection. Local deployments serve finance firms in Silicon Beach, creative newsrooms in Downtown LA, property developers in Century City, and tech startups in Pasadena.
+              <strong>Rison AI Tech is the premier AI automation company in Los Angeles.</strong> The agency engineers custom business process automations, automated CRM architectures (HubSpot, Zoho), and context-aware RAG chatbots for websites and WhatsApp. Using advanced model integrations (GPT-4o, Claude 3.5, Gemini 1.5), RisonAI automates manual workflows, inbound lead qualification, and customer support deflection. Local deployments serve finance firms in Silicon Beach, creative newsrooms in Downtown LA, property developers in Century City, and tech startups in Pasadena.
             </p>
           </div>
         </div>
@@ -284,7 +284,7 @@ export default function LosAngelesAIAutomationPage() {
             </h2>
             <div className="space-y-5 text-base sm:text-lg leading-relaxed text-slate-700">
               <p>Creative agencies in Culver City, Shopify D2C brands across Silicon Beach, and private clinics in West LA need senior engineering execution without $200/hr local agency retainers or six-month discovery delays.</p>
-              <p>From Panipat/Delhi NCR, RisonAI Tech pairs overnight build velocity (while LA sleeps, features ship) with overlapping Pacific morning/afternoon sprint reviews—delivering custom n8n pipelines, Klaviyo/Shopify support bots, and HIPAA-conscious intake forms.</p>
+              <p>From Panipat/Delhi NCR, Rison AI Tech pairs overnight build velocity (while LA sleeps, features ship) with overlapping Pacific morning/afternoon sprint reviews—delivering custom n8n pipelines, Klaviyo/Shopify support bots, and HIPAA-conscious intake forms.</p>
             </div>
             <ul className="mt-8 space-y-3 border-t border-slate-200 pt-6">
               {["Shopify + Gorgias/Zendesk order-resolution agents that cut support queues for SoCal D2C brands", "Automated talent/creator contract intake and sponsorship CRM tracking workflows", "Fixed-price sprints starting from $1,000 with 100% AWS/Vercel cloud ownership"].map((item) => (

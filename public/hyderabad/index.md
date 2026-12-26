@@ -1,12 +1,12 @@
 ---
 title: "AI Automation Company in Hyderabad | Workflows & AI Agents"
-description: "RisonAI Tech is a leading AI automation company in Hyderabad. We build custom AI workflows, chatbots, WhatsApp automation, and SaaS platforms for local industries."
+description: "Rison AI Tech is a leading AI automation company in Hyderabad. We build custom AI workflows, chatbots, WhatsApp automation, and SaaS platforms for local industries."
 url: "https://risonaitech.com/hyderabad"
 last_updated: "2026-11-18"
 ---
 
 ## AI Automation & Agent Systems in Hyderabad
-RisonAI Tech builds custom AI workflows, chatbots, and SaaS platforms for businesses in Hyderabad, India.
+Rison AI Tech builds custom AI workflows, chatbots, and SaaS platforms for businesses in Hyderabad, India.
 
 ### Target Industries
 - **IT & SaaS Startups**: Software startups in HITEC City and Madhapur automate customer success, developer support logging, and product onboarding.

@@ -426,7 +426,7 @@ export default function ContactForm() {
                     referrerPolicy="no-referrer-when-downgrade"
                     src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3468.7!2d76.96!3d29.39!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMjnCsDIzJzI0IiBOIDc2wrA1NyczNiIgRQ!5e0!3m2!1sen!2sin!4v1680000000000!5m2!1sen!2sin"
                     style={{ border: 0 }}
-                    title="Risonai Tech Office Location"
+                    title="Rison AI Tech Office Location"
                     width="100%"
                   />
                 </div>

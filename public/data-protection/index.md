@@ -1,5 +1,5 @@
 ---
-title: "DPDP Compliance & Data Protection Rights | RisonAI Tech"
+title: "DPDP Compliance & Data Protection Rights | Rison AI Tech"
 description: "Understand your rights as a Data Principal under India's Digital Personal Data Protection Act, 2023 and DPDP Rules, 2025. Submit access, correction, erasure, or grievance requests."
 url: "https://risonaitech.com/data-protection"
 last_updated: "2026-11-18"
@@ -10,7 +10,7 @@ last_updated: "2026-11-18"
 Rison AI Tech is committed to transparent, lawful, and secure processing of digital personal data under India's Digital Personal Data Protection Act, 2023 (DPDP Act) and the Digital Personal Data Protection Rules, 2025.
 
 ### Data Fiduciary Details
-- Entity: RisonAI Tech
+- Entity: Rison AI Tech
 - Official GSTIN: 06CDBPS8926D2ZE
 - Address: 196, Ground Floor, New RK Puram, Panipat, Haryana 132103, India
 - Designated Contact: Yogesh Kumar Wadhwa (Founder & Lead Engineer)

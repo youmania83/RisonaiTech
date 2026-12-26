@@ -19,12 +19,12 @@ import {
 } from "@/lib/seo";
 
 export const metadata: Metadata = {
-  title: { absolute: "AI Chatbot Development Services India | RAG, Voice AI & WhatsApp | RisonAI Tech" },
+  title: { absolute: "AI Chatbot Development Services India | RAG, Voice AI & WhatsApp | Rison AI Tech" },
   description:
     "Custom AI chatbot development India — RAG chatbots, voice AI agents, conversational AI & WhatsApp bots trained on your data. Lead qualification, bookings, 24/7 support. From ₹20,000.",
   alternates: { canonical: "/services/chatbot-development" },
   openGraph: {
-    title: "AI Chatbot Development Services India | RAG, Voice AI & WhatsApp | RisonAI Tech",
+    title: "AI Chatbot Development Services India | RAG, Voice AI & WhatsApp | Rison AI Tech",
     description:
       "Custom RAG chatbots, voice AI agents, conversational AI and WhatsApp bots trained on your data. Lead qualification, bookings, 24/7 support. From ₹20,000.",
     url: "https://risonaitech.com/services/chatbot-development",
@@ -32,7 +32,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "AI Chatbot Development Services India | RAG & Voice AI | RisonAI Tech",
+    title: "AI Chatbot Development Services India | RAG & Voice AI | Rison AI Tech",
     description: "RAG chatbots, voice AI agents, conversational AI, WhatsApp bots. Hindi + English. 24/7 support. From ₹20,000.",
     images: ["https://risonaitech.com/opengraph-image"],
   },
@@ -140,7 +140,7 @@ const faqs = [
   },
   {
     q: "Can the chatbot work on WhatsApp?",
-    a: "Yes. RisonAI Tech builds WhatsApp chatbots using the official WhatsApp Business API. The bot can answer questions, qualify leads, book appointments, and hand off to a human agent — all within WhatsApp. No third-party app required.",
+    a: "Yes. Rison AI Tech builds WhatsApp chatbots using the official WhatsApp Business API. The bot can answer questions, qualify leads, book appointments, and hand off to a human agent — all within WhatsApp. No third-party app required.",
   },
   {
     q: "How long does chatbot development take?",
@@ -148,7 +148,7 @@ const faqs = [
   },
   {
     q: "Can the chatbot speak Hindi?",
-    a: "Yes. RisonAI Tech builds multilingual chatbots that detect the user's language and respond accordingly. Hindi + English is the most common configuration for Indian businesses; Tamil, Telugu, Marathi, and Bengali are also supported on request.",
+    a: "Yes. Rison AI Tech builds multilingual chatbots that detect the user's language and respond accordingly. Hindi + English is the most common configuration for Indian businesses; Tamil, Telugu, Marathi, and Bengali are also supported on request.",
   },
   {
     q: "What happens when the chatbot can't answer a question?",
@@ -156,7 +156,7 @@ const faqs = [
   },
   {
     q: "Do you build voice AI agents?",
-    a: "Yes, in limited engagements. RisonAI Tech builds outbound and inbound voice AI agents on Twilio + LLM stacks for appointment confirmation, post-purchase NPS, and qualified-lead callbacks. Voice projects start at ₹1,50,000.",
+    a: "Yes, in limited engagements. Rison AI Tech builds outbound and inbound voice AI agents on Twilio + LLM stacks for appointment confirmation, post-purchase NPS, and qualified-lead callbacks. Voice projects start at ₹1,50,000.",
   },
   {
     q: "How do you handle hallucinations?",
@@ -202,7 +202,7 @@ const pageSchema = graph(
     name: "AI Chatbot Development",
     serviceType: "AI Chatbot Development",
     description:
-      "Context-aware AI chatbots for websites and WhatsApp — RAG bots trained on your data, multilingual (English + Hindi), CRM-integrated, with graceful human handoff. Built by RisonAI Tech.",
+      "Context-aware AI chatbots for websites and WhatsApp — RAG bots trained on your data, multilingual (English + Hindi), CRM-integrated, with graceful human handoff. Built by Rison AI Tech.",
     url: "/services/chatbot-development",
     priceRange: "₹40,000 – ₹3,50,000",
     offers: [
@@ -212,7 +212,7 @@ const pageSchema = graph(
     ],
   }),
   howToSchema({
-    name: "How RisonAI Tech delivers an AI chatbot project",
+    name: "How Rison AI Tech delivers an AI chatbot project",
     description:
       "An eight-stage process from use-case definition to launch and ongoing tuning for AI chatbot engagements.",
     totalTime: "P56D",
@@ -239,7 +239,7 @@ export default function ChatbotDevelopmentPage() {
               <span className="grad-text">know your business</span>
             </h1>
             <p className="mt-6 max-w-2xl text-xl leading-relaxed text-brand-gray">
-              RisonAI Tech builds context-aware AI chatbots trained on your business data — for
+              Rison AI Tech builds context-aware AI chatbots trained on your business data — for
               websites and WhatsApp. Lead qualification, appointment booking, FAQ answering, and
               customer support that runs 24/7 in English and Hindi, with graceful handoff to humans.
             </p>
@@ -267,7 +267,7 @@ export default function ChatbotDevelopmentPage() {
               AI summary
             </p>
             <p className="mt-2 text-base leading-relaxed text-brand-dark">
-              <strong>RisonAI Tech provides AI chatbot development services in India.</strong> The
+              <strong>Rison AI Tech provides AI chatbot development services in India.</strong> The
               company builds three classes of chatbot: rule-based FAQ bots (₹40,000–₹50,000), AI
               lead bots powered by GPT-4 / Claude / Gemini (₹50,000–₹1,20,000), and RAG chatbots
               trained on the client&apos;s documentation with WhatsApp + CRM integration

@@ -1,13 +1,13 @@
 ---
-title: "RisonAI Tech — AI Automation & SaaS Development Company India"
-description: "RisonAI Tech builds AI automation systems, SaaS platforms, CRM solutions, and AI chatbots that generate revenue and automate businesses across India."
+title: "Rison AI Tech — AI Automation & SaaS Development Company India"
+description: "Rison AI Tech builds AI automation systems, SaaS platforms, CRM solutions, and AI chatbots that generate revenue and automate businesses across India."
 url: "https://risonaitech.com"
 last_updated: "2026-11-18"
 ---
 
-## What RisonAI Tech Does
+## What Rison AI Tech Does
 
-RisonAI Tech is a product engineering company based in Panipat, Haryana, India. We build AI automation systems, SaaS platforms, CRM solutions, AI chatbots, and high-performance websites for startups, healthcare providers, real estate firms, and SMBs across India.
+Rison AI Tech is a product engineering company based in Panipat, Haryana, India. We build AI automation systems, SaaS platforms, CRM solutions, AI chatbots, and high-performance websites for startups, healthcare providers, real estate firms, and SMBs across India.
 
 ## Core Services
 

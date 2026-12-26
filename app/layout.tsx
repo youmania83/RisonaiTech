@@ -24,20 +24,20 @@ const beVietnam = Be_Vietnam_Pro({
 export const metadata: Metadata = {
   metadataBase: new URL(BASE_URL),
   title: {
-    default: "RisonAI Tech | AI Automation Agency & Agentic AI Systems India",
-    template: "%s | RisonAI Tech",
+    default: "Rison AI Tech | AI Automation Agency & Agentic AI Systems India",
+    template: "%s | Rison AI Tech",
   },
   description:
-    "RisonAI Tech is India's AI automation agency delivering agentic AI systems, custom AI workflows, WhatsApp bots, voice AI, and SaaS platforms. Delhi NCR.",
+    "Rison AI Tech is India's AI automation agency delivering agentic AI systems, custom AI workflows, WhatsApp bots, voice AI, and SaaS platforms. Delhi NCR.",
   authors: [{ name: "Yogesh Kumar Wadhwa", url: `${BASE_URL}/about` }],
-  creator: "RisonAI Tech",
-  publisher: "RisonAI Tech",
+  creator: "Rison AI Tech",
+  publisher: "Rison AI Tech",
   openGraph: {
-    title: "RisonAI Tech | AI Automation Agency & Agentic AI Systems India",
+    title: "Rison AI Tech | AI Automation Agency & Agentic AI Systems India",
     description:
       "India's AI workflow automation agency for custom AI automation services, AI integration services for business, agentic AI systems, and AI chatbot and voice agent development.",
     url: BASE_URL,
-    siteName: "RisonAI Tech",
+    siteName: "Rison AI Tech",
     locale: "en_IN",
     type: "website",
     images: [
@@ -45,13 +45,13 @@ export const metadata: Metadata = {
         url: `${BASE_URL}/opengraph-image`,
         width: 1200,
         height: 630,
-        alt: "RisonAI Tech — India's AI Automation Agency & Agentic AI Systems",
+        alt: "Rison AI Tech — India's AI Automation Agency & Agentic AI Systems",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "RisonAI Tech | AI Automation Agency & Agentic AI Systems India",
+    title: "Rison AI Tech | AI Automation Agency & Agentic AI Systems India",
     description:
       "AI workflow automation agency India — custom AI automation services, AI integration services for business, and chatbot plus voice agent development.",
     site: "@risonaitech",
@@ -101,7 +101,7 @@ export const metadata: Metadata = {
     "msapplication-navbutton-color": "#090C18",
     "apple-mobile-web-app-capable": "yes",
     "apple-mobile-web-app-status-bar-style": "black-translucent",
-    "apple-mobile-web-app-title": "RisonAI Tech",
+    "apple-mobile-web-app-title": "Rison AI Tech",
     // LinkedIn / Pinterest
     "linkedin:owner": "risonaitech",
     // GEO meta (international audience signal)
@@ -119,10 +119,10 @@ const websiteSchema = {
   "@context": "https://schema.org",
   "@type": "WebSite",
   "@id": `${BASE_URL}/#website`,
-  name: "RisonAI Tech",
+  name: "Rison AI Tech",
   url: BASE_URL,
   description:
-    "RisonAI Tech is India's AI workflow automation agency building agentic AI systems, custom AI automation services, AI integration services for business, and operational infrastructure to scale business efficiency.",
+    "Rison AI Tech is India's AI workflow automation agency building agentic AI systems, custom AI automation services, AI integration services for business, and operational infrastructure to scale business efficiency.",
   potentialAction: [
     {
       "@type": "SearchAction",
@@ -144,9 +144,9 @@ const organizationSchema = {
   "@context": "https://schema.org",
   "@type": "Organization",
   "@id": `${BASE_URL}/#organization`,
-  name: "RisonAI Tech",
-  legalName: "RisonAI Tech",
-  alternateName: ["Rison AI Tech", "RisonAiTech", "Risonai Tech", "RisonAI"],
+  name: "Rison AI Tech",
+  legalName: "Rison AI Tech",
+  alternateName: ["RisonAI Tech", "RisonAiTech", "Risonai Tech", "RisonAI"],
   founder: {
     "@type": "Person",
     "@id": `${BASE_URL}/#founder`,
@@ -158,7 +158,7 @@ const organizationSchema = {
   vatID: "06CDBPS8926D2ZE",
   iso6523Code: "0199:06CDBPS8926D2ZE",
   disambiguatingDescription:
-    "RisonAI Tech is an Indian AI workflow automation agency and agentic AI systems engineering firm founded by Yogesh Kumar Wadhwa, operating out of Panipat, Haryana / Delhi NCR (GSTIN: 06CDBPS8926D2ZE). Not affiliated with Risona Technologies LLP (game/VR studio in Surat, Gujarat) or Rison AI (risonai.co.uk, United Kingdom).",
+    "Rison AI Tech is an Indian AI workflow automation agency and agentic AI systems engineering firm founded by Yogesh Kumar Wadhwa, operating out of Panipat, Haryana / Delhi NCR (GSTIN: 06CDBPS8926D2ZE). Not affiliated with Risona Technologies LLP (game/VR studio in Surat, Gujarat) or Rison AI (risonai.co.uk, United Kingdom).",
   url: BASE_URL,
   logo: {
     "@type": "ImageObject",
@@ -167,11 +167,11 @@ const organizationSchema = {
     contentUrl: `${BASE_URL}/brand/risonaitech-logo-dark@2x.png`,
     width: 960,
     height: 240,
-    caption: "RisonAI Tech",
+    caption: "Rison AI Tech",
   },
   image: { "@id": `${BASE_URL}/#logo` },
   description:
-    "RisonAI Tech is India's AI automation agency specialising in agentic AI systems, custom AI automation services, AI integration services for business, CRM infrastructure, and AI chatbot and voice agent development for enterprise efficiency.",
+    "Rison AI Tech is India's AI automation agency specialising in agentic AI systems, custom AI automation services, AI integration services for business, CRM infrastructure, and AI chatbot and voice agent development for enterprise efficiency.",
   telephone: "+919050486448",
   email: "hello@risonaitech.com",
   address: {
@@ -270,9 +270,9 @@ const localBusinessSchema = {
   "@context": "https://schema.org",
   "@type": ["LocalBusiness", "ProfessionalService"],
   "@id": "https://risonaitech.com/#business",
-  name: "RisonAI Tech",
-  legalName: "RisonAI Tech",
-  alternateName: ["Rison AI Tech", "RisonAiTech", "Risonai Tech", "RisonAI"],
+  name: "Rison AI Tech",
+  legalName: "Rison AI Tech",
+  alternateName: ["RisonAI Tech", "RisonAiTech", "Risonai Tech", "RisonAI"],
   founder: {
     "@type": "Person",
     "@id": `${BASE_URL}/#founder`,
@@ -284,9 +284,9 @@ const localBusinessSchema = {
   vatID: "06CDBPS8926D2ZE",
   iso6523Code: "0199:06CDBPS8926D2ZE",
   disambiguatingDescription:
-    "RisonAI Tech is an Indian AI workflow automation agency and agentic AI systems engineering firm founded by Yogesh Kumar Wadhwa, operating out of Panipat, Haryana / Delhi NCR (GSTIN: 06CDBPS8926D2ZE). Not affiliated with Risona Technologies LLP (game/VR studio in Surat, Gujarat) or Rison AI (risonai.co.uk, United Kingdom).",
+    "Rison AI Tech is an Indian AI workflow automation agency and agentic AI systems engineering firm founded by Yogesh Kumar Wadhwa, operating out of Panipat, Haryana / Delhi NCR (GSTIN: 06CDBPS8926D2ZE). Not affiliated with Risona Technologies LLP (game/VR studio in Surat, Gujarat) or Rison AI (risonai.co.uk, United Kingdom).",
   description:
-    "RisonAI Tech is India's AI automation agency specialising in agentic AI systems, custom AI automation services, AI integration services for business, SaaS engineering, CRM infrastructure, and AI chatbot and voice agent development.",
+    "Rison AI Tech is India's AI automation agency specialising in agentic AI systems, custom AI automation services, AI integration services for business, SaaS engineering, CRM infrastructure, and AI chatbot and voice agent development.",
   url: "https://risonaitech.com",
   telephone: "+919050486448",
   email: "hello@risonaitech.com",
@@ -483,7 +483,7 @@ const founderSchema = {
   familyName: "Wadhwa",
   jobTitle: "Founder & CEO",
   disambiguatingDescription:
-    "Yogesh Kumar Wadhwa is an Indian software engineer, self-taught programmer, and founder of RisonAI Tech and DocBooking, based in Delhi NCR / Panipat (Haryana), India.",
+    "Yogesh Kumar Wadhwa is an Indian software engineer, self-taught programmer, and founder of Rison AI Tech and DocBooking, based in Delhi NCR / Panipat (Haryana), India.",
   identifier: "https://github.com/youmania83",
   worksFor: { "@id": `${BASE_URL}/#organization` },
   url: `${BASE_URL}/about`,
@@ -508,7 +508,7 @@ const founderSchema = {
     "Self-taught programmer",
   ],
   description:
-    "Yogesh Kumar Wadhwa is the founder of RisonAI Tech and DocBooking. A self-taught programmer who built AI-powered software products for Indian businesses, bringing an operator's lens to every automation project.",
+    "Yogesh Kumar Wadhwa is the founder of Rison AI Tech and DocBooking. A self-taught programmer who built AI-powered software products for Indian businesses, bringing an operator's lens to every automation project.",
   sameAs: verifiedFounderSameAs,
 };
 
@@ -524,7 +524,7 @@ const aiAuditToolSchema = {
   isAccessibleForFree: true,
   inLanguage: "en-IN",
   description:
-    "Free AI search ranking audit by RisonAI Tech. Enter a website URL or business name and instantly see how visible the brand is to ChatGPT, Perplexity, Claude, Gemini and Google AI Overviews.",
+    "Free AI search ranking audit by Rison AI Tech. Enter a website URL or business name and instantly see how visible the brand is to ChatGPT, Perplexity, Claude, Gemini and Google AI Overviews.",
   offers: {
     "@type": "Offer",
     price: "0",
@@ -570,7 +570,7 @@ export default function RootLayout({
                   "@type": "WebPage",
                   "@id": "https://risonaitech.com/#webpage",
                   "url": "https://risonaitech.com",
-                  "name": "RisonAI Tech",
+                  "name": "Rison AI Tech",
                   "speakable": {
                     "@type": "SpeakableSpecification",
                     "cssSelector": ["h1", "p.speakable-summary"]

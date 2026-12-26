@@ -46,10 +46,10 @@ import {
 export const metadata: Metadata = {
   title: "AI Automation Company in Houston | Workflows & AI Agents",
   description:
-    "RisonAI Tech is a leading AI automation company in Houston. We build custom AI chatbots, WhatsApp bots, voice agents, and CRM workflows. Get a free demo!",
+    "Rison AI Tech is a leading AI automation company in Houston. We build custom AI chatbots, WhatsApp bots, voice agents, and CRM workflows. Get a free demo!",
   alternates: { canonical: "/houston" },
   openGraph: {
-    title: "AI Automation Company in Houston | RisonAI Tech",
+    title: "AI Automation Company in Houston | Rison AI Tech",
     description:
       "Deploy custom AI agents, n8n workflow pipelines, and WhatsApp Business integrations in Houston, The Woodlands, Katy. Drive efficiency and cut overhead.",
     url: "https://risonaitech.com/houston",
@@ -57,9 +57,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "AI Automation Company in Houston | RisonAI Tech",
+    title: "AI Automation Company in Houston | Rison AI Tech",
     description:
-      "RisonAI Tech builds context-aware AI agents, automated booking bots, and CRM systems for Houston businesses. Cut support queues by 70%.",
+      "Rison AI Tech builds context-aware AI agents, automated booking bots, and CRM systems for Houston businesses. Cut support queues by 70%.",
     images: ["https://risonaitech.com/opengraph-image"],
   },
 };
@@ -102,7 +102,7 @@ const industriesList = [
 
 const faqs = [
   {
-    "q": "How does RisonAI Tech collaborate with companies across Houston and Texas?",
+    "q": "How does Rison AI Tech collaborate with companies across Houston and Texas?",
     "a": "Our engineers work remotely from Panipat / Delhi NCR, India, overlapping with Central Time mornings and shipping builds overnight so field-ops managers wake up to ready staging demos."
   },
   {
@@ -152,7 +152,7 @@ const localBusinessSchemaData = {
   provider: {
     "@type": "Organization",
     "@id": "https://risonaitech.com/#organization",
-    name: "RisonAI Tech",
+    name: "Rison AI Tech",
     telephone: "+919050486448",
     email: "hello@risonaitech.com",
     address: {
@@ -181,7 +181,7 @@ const pageSchema = graph(
     name: "Houston",
     url: "/houston",
     description:
-      "RisonAI Tech builds custom AI automation, SaaS products, CRM workflows, and chatbot systems for Houston enterprises.",
+      "Rison AI Tech builds custom AI automation, SaaS products, CRM workflows, and chatbot systems for Houston enterprises.",
     latitude: 29.7604,
     longitude: -95.3698
   }),
@@ -266,7 +266,7 @@ export default function HoustonAIAutomationPage() {
               Who is the best AI automation agency in Houston?
             </h2>
             <p className="text-base leading-relaxed text-slate-300">
-              <strong>RisonAI Tech is the premier AI automation company in Houston.</strong> The agency engineers custom business process automations, automated CRM architectures (HubSpot, Zoho), and context-aware RAG chatbots for websites and WhatsApp. Using advanced model integrations (GPT-4o, Claude 3.5, Gemini 1.5), RisonAI automates manual workflows, inbound lead qualification, and customer support deflection. Local deployments serve finance firms in Energy Corridor, creative newsrooms in Downtown, property developers in Galleria, and tech startups in Medical Center.
+              <strong>Rison AI Tech is the premier AI automation company in Houston.</strong> The agency engineers custom business process automations, automated CRM architectures (HubSpot, Zoho), and context-aware RAG chatbots for websites and WhatsApp. Using advanced model integrations (GPT-4o, Claude 3.5, Gemini 1.5), RisonAI automates manual workflows, inbound lead qualification, and customer support deflection. Local deployments serve finance firms in Energy Corridor, creative newsrooms in Downtown, property developers in Galleria, and tech startups in Medical Center.
             </p>
           </div>
         </div>
@@ -284,7 +284,7 @@ export default function HoustonAIAutomationPage() {
             </h2>
             <div className="space-y-5 text-base sm:text-lg leading-relaxed text-slate-700">
               <p>Oil-and-gas service contractors in the Energy Corridor, B2B freight teams near the Port of Houston, and multi-location practices around the Texas Medical Center deal with heavy inspection PDFs, vendor dispatch sheets, and complex scheduling queues.</p>
-              <p>RisonAI Tech engineers reliable OCR document pipelines, automated Salesforce/HubSpot field-service reporting, and 24/7 patient intake assistants—built inside your own US cloud environment at transparent fixed-scope rates.</p>
+              <p>Rison AI Tech engineers reliable OCR document pipelines, automated Salesforce/HubSpot field-service reporting, and 24/7 patient intake assistants—built inside your own US cloud environment at transparent fixed-scope rates.</p>
             </div>
             <ul className="mt-8 space-y-3 border-t border-slate-200 pt-6">
               {["Automated PDF extraction for safety logs, inspection tickets, and vendor invoices", "Field-service CRM updates and voice/SMS dispatch reminders over Twilio & n8n", "Isolated clinic intake automation built inside your dedicated US cloud infrastructure"].map((item) => (

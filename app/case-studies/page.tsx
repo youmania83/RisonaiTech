@@ -23,23 +23,23 @@ const BASE_URL = "https://risonaitech.com";
 export const metadata: Metadata = {
   title: {
     absolute:
-      "AI Case Studies & Technical Architecture Whitepapers | RisonAI Tech",
+      "AI Case Studies & Technical Architecture Whitepapers | Rison AI Tech",
   },
   description:
     "Engineering case studies with system architecture diagrams, LangGraph pipelines, prompt guardrails, and PostgreSQL schemas for DocBooking, Expreality, and AIOps.",
   alternates: { canonical: "/case-studies" },
   authors: [{ name: "Yogesh Kumar Wadhwa", url: "https://risonaitech.com/about" }],
   openGraph: {
-    title: "AI Case Studies & Architecture Whitepapers | RisonAI Tech",
+    title: "AI Case Studies & Architecture Whitepapers | Rison AI Tech",
     description:
-      "Deep technical architectural breakdowns detailing production AI pipelines, prompt guardrails, and database schemas shipped by RisonAI Tech.",
+      "Deep technical architectural breakdowns detailing production AI pipelines, prompt guardrails, and database schemas shipped by Rison AI Tech.",
     url: `${BASE_URL}/case-studies`,
     type: "article",
     images: [{ url: `${BASE_URL}/opengraph-image`, width: 1200, height: 630 }],
   },
   twitter: {
     card: "summary_large_image",
-    title: "AI Case Studies & Architecture Whitepapers | RisonAI Tech",
+    title: "AI Case Studies & Architecture Whitepapers | Rison AI Tech",
     description:
       "Production engineering breakdowns with architecture diagrams, prompt pipelines, and database schemas.",
     images: [`${BASE_URL}/opengraph-image`],
@@ -81,7 +81,7 @@ const caseStudiesSchema = {
       },
       "publisher": {
         "@type": "Organization",
-        "name": "RisonAI Tech",
+        "name": "Rison AI Tech",
         "logo": {
           "@type": "ImageObject",
           "url": `${BASE_URL}/brand/risonaitech-logo-dark@2x.png`,
@@ -106,7 +106,7 @@ const caseStudiesSchema = {
       },
       "publisher": {
         "@type": "Organization",
-        "name": "RisonAI Tech",
+        "name": "Rison AI Tech",
         "logo": {
           "@type": "ImageObject",
           "url": `${BASE_URL}/brand/risonaitech-logo-dark@2x.png`,
@@ -449,7 +449,7 @@ export default function CaseStudiesPage() {
                 Case Study 3: Production AIOps, Telemetry &amp; Token Optimization
               </h2>
               <p className="mt-3 text-lg text-brand-gray leading-relaxed">
-                How RisonAI Tech maintains enterprise LLM pipelines with OpenTelemetry tracking, semantic caching, prompt drift calibration, and zero unmonitored failures.
+                How Rison AI Tech maintains enterprise LLM pipelines with OpenTelemetry tracking, semantic caching, prompt drift calibration, and zero unmonitored failures.
               </p>
             </Reveal>
 
@@ -483,7 +483,7 @@ export default function CaseStudiesPage() {
                 External Footprint &amp; Industry Presence
               </h3>
               <p className="mt-2 text-sm text-brand-gray leading-relaxed">
-                RisonAI Tech maintains official external technical profiles and directory citations to eliminate knowledge graph ambiguity:
+                Rison AI Tech maintains official external technical profiles and directory citations to eliminate knowledge graph ambiguity:
               </p>
               <div className="mt-6 grid sm:grid-cols-2 md:grid-cols-4 gap-4">
                 {verifiedOrganizationProfiles.map((profile) => (

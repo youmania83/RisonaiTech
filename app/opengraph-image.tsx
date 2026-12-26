@@ -1,7 +1,7 @@
 import { ImageResponse } from "next/og";
 
 export const runtime = "edge";
-export const alt = "RisonAI Tech — AI Automation & SaaS Development Company India";
+export const alt = "Rison AI Tech — AI Automation & SaaS Development Company India";
 export const size = { width: 1200, height: 630 };
 export const contentType = "image/png";
 
@@ -66,7 +66,7 @@ export default async function OgImage() {
               letterSpacing: "-0.5px",
             }}
           >
-            RisonAI Tech
+            Rison AI Tech
           </span>
         </div>
 

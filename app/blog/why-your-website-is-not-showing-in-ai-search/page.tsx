@@ -5,7 +5,7 @@ import { graph, breadcrumbSchema, articleSchema, faqSchemaFromPairs } from "@/li
 import BlogTopicCluster from "@/components/BlogTopicCluster";
 
 export const metadata: Metadata = {
-  title: { absolute: "Why Your Website Is Not Showing in AI Search (2026) — 9 Causes & Fixes | RisonAI Tech" },
+  title: { absolute: "Why Your Website Is Not Showing in AI Search (2026) — 9 Causes & Fixes | Rison AI Tech" },
   description:
     "If your website isn't showing in ChatGPT, Perplexity, Gemini, or Google AI Overviews, here are the 9 most common causes and what to fix first — with a free AI audit tool.",
   alternates: { canonical: "/blog/why-your-website-is-not-showing-in-ai-search" },
@@ -65,8 +65,8 @@ const faqItems = [
     a: "No. llms.txt can help by exposing a clean, AI-readable summary surface, but it does not override weak content, weak entity signals, or weak authority. It should be treated as one support layer, not a magic fix.",
   },
   {
-    q: "Can RisonAI Tech help fix weak AI visibility?",
-    a: "Yes. RisonAI Tech helps businesses improve AI visibility through structured content, schema, AI discovery surfaces, service-page architecture, and internal linking systems designed for GEO and AEO.",
+    q: "Can Rison AI Tech help fix weak AI visibility?",
+    a: "Yes. Rison AI Tech helps businesses improve AI visibility through structured content, schema, AI discovery surfaces, service-page architecture, and internal linking systems designed for GEO and AEO.",
   },
 ];
 
@@ -118,7 +118,7 @@ export default function WhyWebsiteNotShowingInAiSearchPost() {
               If your brand is absent from ChatGPT, Perplexity, Gemini, Claude, or Google AI Overviews, the issue is usually visible. This guide breaks down the most common causes and the fixes that move visibility fastest.
             </p>
             <div className="mt-6 flex items-center gap-4 text-sm text-white/40">
-              <span>By Yogesh Kumar Wadhwa, RisonAI Tech</span>
+              <span>By Yogesh Kumar Wadhwa, Rison AI Tech</span>
               <span>·</span>
               <time dateTime="2026-06-11">11 June 2026</time>
               <span>·</span>
@@ -291,7 +291,7 @@ export default function WhyWebsiteNotShowingInAiSearchPost() {
               {
                 href: "/contact",
                 tag: "Get help",
-                title: "Talk to RisonAI Tech",
+                title: "Talk to Rison AI Tech",
                 desc: "We can implement the fixes if you want a faster, guided GEO rollout.",
               },
             ].map((item) => (

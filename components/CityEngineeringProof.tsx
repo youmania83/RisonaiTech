@@ -11,7 +11,7 @@ const productionSystems = [
     name: "DocBooking — Clinical Intake & Appointment SaaS",
     href: "/case-studies#docbooking",
     summary:
-      "Multi-clinic scheduling and automated WhatsApp patient triage engineered in-house by RisonAI Tech. Deployed across active clinical practices with automated confirmation loops and calendar sync.",
+      "Multi-clinic scheduling and automated WhatsApp patient triage engineered in-house by Rison AI Tech. Deployed across active clinical practices with automated confirmation loops and calendar sync.",
     stack: ["Next.js", "PostgreSQL", "WhatsApp Business API", "Automated Triage"],
   },
   {
@@ -49,7 +49,7 @@ export default function CityEngineeringProof({ city, regionLabel }: CityEngineer
               Production Track Record
             </span>
             <h2 className="font-display text-3xl sm:text-4xl font-extrabold text-slate-900 mt-2">
-              Production Systems Engineered by RisonAI Tech
+              Production Systems Engineered by Rison AI Tech
             </h2>
             <p className="mt-4 text-slate-600">
               Delivered remotely to teams across {city} and {regionLabel} using the same production stack powering our in-house software platforms.

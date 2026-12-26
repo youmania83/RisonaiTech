@@ -6,14 +6,14 @@ import CookieSettingsTrigger from "@/components/CookieSettingsTrigger";
 export const metadata: Metadata = {
   title: "Cookies Policy",
   description:
-    "Cookies policy for RisonAI Tech explaining essential cookies, analytics, and Google Consent Mode v2 controls on risonaitech.com.",
+    "Cookies policy for Rison AI Tech explaining essential cookies, analytics, and Google Consent Mode v2 controls on risonaitech.com.",
   alternates: { canonical: "/cookies" },
 };
 
 const cookieTable = [
   {
     name: "risonai_cookie_consent_v1",
-    provider: "RisonAI Tech",
+    provider: "Rison AI Tech",
     purpose:
       "Persists your affirmative consent preferences (Essential, Analytics, Marketing) under India's DPDP Act, 2023 so the banner does not re-appear on subsequent page loads.",
     type: "Necessary",

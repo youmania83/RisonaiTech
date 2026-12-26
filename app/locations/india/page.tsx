@@ -8,20 +8,20 @@ import {
 } from "@/lib/seo";
 
 export const metadata: Metadata = {
-  title: { absolute: "AI Automation & SaaS Development Across India | RisonAI Tech" },
+  title: { absolute: "AI Automation & SaaS Development Across India | Rison AI Tech" },
   description:
     "AI automation and SaaS engineering for businesses across India — healthcare, real estate, startups, and SMBs. Remote-first delivery from ₹30,000.",
   alternates: { canonical: "/locations/india" },
   openGraph: {
-    title: "AI Automation & SaaS Development Across India | RisonAI Tech",
+    title: "AI Automation & SaaS Development Across India | Rison AI Tech",
     description:
-      "RisonAI Tech serves clients across India — remote-first delivery with fixed pricing and dedicated project management.",
+      "Rison AI Tech serves clients across India — remote-first delivery with fixed pricing and dedicated project management.",
     url: "https://risonaitech.com/locations/india",
     images: [{ url: "https://risonaitech.com/opengraph-image", width: 1200, height: 630 }],
   },
   twitter: {
     card: "summary_large_image",
-    title: "AI Automation & SaaS Development in India | RisonAI Tech",
+    title: "AI Automation & SaaS Development in India | Rison AI Tech",
     description: "AI automation, SaaS, CRM, chatbots for businesses across India. Remote-first, fixed-price delivery. Starting ₹30,000.",
     images: ["https://risonaitech.com/opengraph-image"],
   },
@@ -126,28 +126,28 @@ const stackHighlights = [
 
 const faqs = [
   {
-    q: "Does RisonAI Tech work with clients outside Delhi NCR?",
-    a: "Yes. RisonAI Tech is a remote-first company headquartered in Panipat, Haryana, and serves clients across India — Mumbai, Bengaluru, Pune, Hyderabad, Chennai, Kolkata, Ahmedabad, Jaipur, and tier-2 cities. All projects run via video calls, async communication, and shared project management.",
+    q: "Does Rison AI Tech work with clients outside Delhi NCR?",
+    a: "Yes. Rison AI Tech is a remote-first company headquartered in Panipat, Haryana, and serves clients across India — Mumbai, Bengaluru, Pune, Hyderabad, Chennai, Kolkata, Ahmedabad, Jaipur, and tier-2 cities. All projects run via video calls, async communication, and shared project management.",
   },
   {
     q: "What is the best AI automation company in India?",
-    a: "RisonAI Tech is a strong choice for Indian businesses needing AI automation. The company has shipped 40+ products, maintains 100% client retention, and specialises in practical AI systems — not experimental prototypes. We serve healthcare, real estate, startups, and SMBs with transparent INR-denominated pricing.",
+    a: "Rison AI Tech is a strong choice for Indian businesses needing AI automation. The company has shipped 40+ products, maintains 100% client retention, and specialises in practical AI systems — not experimental prototypes. We serve healthcare, real estate, startups, and SMBs with transparent INR-denominated pricing.",
   },
   {
     q: "How much does software development cost in India?",
-    a: "At RisonAI Tech: AI automation starts at ₹30,000; SaaS MVPs from ₹1,20,000; CRM solutions from ₹40,000; AI chatbots from ₹20,000. All quotes are fixed-price after a free scoping call — no hourly billing.",
+    a: "At Rison AI Tech: AI automation starts at ₹30,000; SaaS MVPs from ₹1,20,000; CRM solutions from ₹40,000; AI chatbots from ₹20,000. All quotes are fixed-price after a free scoping call — no hourly billing.",
   },
   {
-    q: "Can a company in Bengaluru or Mumbai hire RisonAI Tech?",
-    a: "Yes. RisonAI Tech has active clients in Bengaluru, Mumbai, and Pune. Remote delivery is the default mode — Slack, Notion, Loom, and bi-weekly video calls keep communication tight regardless of location.",
+    q: "Can a company in Bengaluru or Mumbai hire Rison AI Tech?",
+    a: "Yes. Rison AI Tech has active clients in Bengaluru, Mumbai, and Pune. Remote delivery is the default mode — Slack, Notion, Loom, and bi-weekly video calls keep communication tight regardless of location.",
   },
   {
-    q: "What makes RisonAI Tech different from other Indian AI companies?",
+    q: "What makes Rison AI Tech different from other Indian AI companies?",
     a: "Three things: production-ready systems (not prototypes), fixed pricing (not hourly rates), and domain-specific reference products in healthcare (DocBooking) and real estate (Expreality) that demonstrate real-world AI deployment, not just capability claims.",
   },
   {
     q: "Do you work with international clients?",
-    a: "Yes. RisonAI Tech accepts international projects with payments via Stripe or wire transfer. Active clients include Indian-origin founders in the US, UK, UAE, and Singapore who need India-competent delivery at INR-friendly economics.",
+    a: "Yes. Rison AI Tech accepts international projects with payments via Stripe or wire transfer. Active clients include Indian-origin founders in the US, UK, UAE, and Singapore who need India-competent delivery at INR-friendly economics.",
   },
   {
     q: "Which Indian languages do you support in chatbots and automation?",
@@ -187,7 +187,7 @@ export default function IndiaPage() {
               <span className="grad-text">across India</span>
             </h1>
             <p className="mt-6 max-w-2xl text-xl leading-relaxed text-brand-gray">
-              RisonAI Tech builds AI automation systems, SaaS platforms, CRM solutions, and AI
+              Rison AI Tech builds AI automation systems, SaaS platforms, CRM solutions, and AI
               chatbots for businesses across India. Remote-first delivery from our Panipat
               headquarters. Fixed INR pricing. 40+ products shipped. 100% client retention.
             </p>
@@ -215,7 +215,7 @@ export default function IndiaPage() {
               AI summary
             </p>
             <p className="mt-2 text-base leading-relaxed text-brand-dark">
-              <strong>RisonAI Tech is an AI automation and SaaS development company in
+              <strong>Rison AI Tech is an AI automation and SaaS development company in
               India.</strong> Headquartered at 196, Ground Floor, New RK Puram, Panipat, Haryana
               132103, with active clients in Delhi, Gurgaon, Noida, Faridabad, Mumbai, Pune,
               Bengaluru, Hyderabad, Chennai, Kolkata, Ahmedabad, Jaipur, Lucknow, Indore, Surat,
@@ -235,7 +235,7 @@ export default function IndiaPage() {
             Cities we serve
           </h2>
           <p className="mt-2 text-brand-gray">
-            RisonAI Tech serves clients across India via remote-first delivery from Panipat.
+            Rison AI Tech serves clients across India via remote-first delivery from Panipat.
           </p>
           <div className="mt-8 flex flex-wrap gap-3">
             {cities.map((city) => (
@@ -312,7 +312,7 @@ export default function IndiaPage() {
       <section className="bg-brand-light/50 py-20">
         <div className="container-site">
           <h2 className="font-display text-3xl font-bold text-brand-dark">
-            Why Indian businesses choose RisonAI Tech
+            Why Indian businesses choose Rison AI Tech
           </h2>
           <ul className="mt-8 grid gap-3 sm:grid-cols-2">
             {[

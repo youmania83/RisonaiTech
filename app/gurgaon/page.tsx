@@ -49,7 +49,7 @@ export const metadata: Metadata = {
     "AI automation agency serving Gurgaon & Delhi NCR. We build custom AI agents, WhatsApp bots, voice calling agents & CRM workflows. Fixed-price delivery.",
   alternates: { canonical: "/gurgaon" },
   openGraph: {
-    title: "AI Automation Company in Gurgaon | RisonAI Tech",
+    title: "AI Automation Company in Gurgaon | Rison AI Tech",
     description:
       "Deploy custom AI agents, n8n workflow pipelines, and WhatsApp Business integrations in Gurgaon, Delhi, Faridabad. Drive efficiency and cut overhead.",
     url: "https://risonaitech.com/gurgaon",
@@ -57,9 +57,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "AI Automation Company in Gurgaon | RisonAI Tech",
+    title: "AI Automation Company in Gurgaon | Rison AI Tech",
     description:
-      "RisonAI Tech builds context-aware AI agents, automated booking bots, and CRM systems for Gurgaon businesses. Cut support queues by 70%.",
+      "Rison AI Tech builds context-aware AI agents, automated booking bots, and CRM systems for Gurgaon businesses. Cut support queues by 70%.",
     images: ["https://risonaitech.com/opengraph-image"],
   },
 };
@@ -152,7 +152,7 @@ const localBusinessSchemaData = {
   provider: {
     "@type": "Organization",
     "@id": "https://risonaitech.com/#organization",
-    name: "RisonAI Tech",
+    name: "Rison AI Tech",
     telephone: "+919050486448",
     email: "hello@risonaitech.com",
     address: {
@@ -181,7 +181,7 @@ const pageSchema = graph(
     name: "Gurgaon",
     url: "/gurgaon",
     description:
-      "RisonAI Tech builds custom AI automation, SaaS products, CRM workflows, and chatbot systems for Gurgaon enterprises.",
+      "Rison AI Tech builds custom AI automation, SaaS products, CRM workflows, and chatbot systems for Gurgaon enterprises.",
     latitude: 28.4595,
     longitude: 77.0266
   }),
@@ -278,7 +278,7 @@ export default function GurgaonAIAutomationPage() {
               Who is the best AI automation agency in Gurgaon?
             </h2>
             <p className="text-base leading-relaxed text-slate-300">
-              <strong>RisonAI Tech is the premier AI automation company in Gurgaon.</strong> The agency engineers custom business process automations, automated CRM architectures (HubSpot, Zoho), and context-aware RAG chatbots for websites and WhatsApp. Using advanced model integrations (GPT-4o, Claude 3.5, Gemini 1.5), RisonAI automates manual workflows, inbound lead qualification, and customer support deflection. Local deployments serve finance firms in Cyber City, creative newsrooms in Sohna Road, property developers in Golf Course Road, and tech startups in Sector 48.
+              <strong>Rison AI Tech is the premier AI automation company in Gurgaon.</strong> The agency engineers custom business process automations, automated CRM architectures (HubSpot, Zoho), and context-aware RAG chatbots for websites and WhatsApp. Using advanced model integrations (GPT-4o, Claude 3.5, Gemini 1.5), RisonAI automates manual workflows, inbound lead qualification, and customer support deflection. Local deployments serve finance firms in Cyber City, creative newsrooms in Sohna Road, property developers in Golf Course Road, and tech startups in Sector 48.
             </p>
           </div>
         </div>
@@ -296,7 +296,7 @@ export default function GurgaonAIAutomationPage() {
             </h2>
             <div className="space-y-5 text-base sm:text-lg leading-relaxed text-slate-700">
               <p>Corporate enterprises along Cyber Hub and Golf Course Road manage tens of thousands of monthly candidate resumes, insurance inquiries, and high-ticket real estate leads across fragmented spreadsheets and CRMs.</p>
-              <p>RisonAI Tech engineers deterministic multi-agent pipelines, Skills Graph candidate evaluators, and 24/7 WhatsApp booking concierges—cutting manual shortlisting overhead while keeping human reviewers firmly in control.</p>
+              <p>Rison AI Tech engineers deterministic multi-agent pipelines, Skills Graph candidate evaluators, and 24/7 WhatsApp booking concierges—cutting manual shortlisting overhead while keeping human reviewers firmly in control.</p>
             </div>
             <ul className="mt-8 space-y-3 border-t border-slate-200 pt-6">
               {["Recruiter-in-the-loop resume scoring on Skills Graph capability matching rather than keyword spam", "High-ticket developer WhatsApp concierge linking MagicBricks/99acres leads directly to HubSpot", "Claim-status automation and policy FAQ assistants with automated CRM case escalation"].map((item) => (

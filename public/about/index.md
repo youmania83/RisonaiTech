@@ -1,13 +1,13 @@
 ---
-title: "About RisonAI Tech — Product Engineering and AI Company India"
-description: "RisonAI Tech is a product engineering company based in Panipat, Haryana. We build AI systems, SaaS platforms, and digital products for businesses across India."
+title: "About Rison AI Tech — Product Engineering and AI Company India"
+description: "Rison AI Tech is a product engineering company based in Panipat, Haryana. We build AI systems, SaaS platforms, and digital products for businesses across India."
 url: "https://risonaitech.com/about"
 last_updated: "2026-11-18"
 ---
 
-## About RisonAI Tech
+## About Rison AI Tech
 
-RisonAI Tech is a product engineering company headquartered in Panipat, Haryana, India.
+Rison AI Tech is a product engineering company headquartered in Panipat, Haryana, India.
 
 We build AI automation systems, SaaS platforms, CRM solutions, AI chatbots, and web applications for startups, healthcare providers, real estate firms, and SMBs across India.
 

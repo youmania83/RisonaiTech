@@ -1,12 +1,12 @@
 ---
 title: "AI Automation Company in Gurgaon | Workflows & AI Agents"
-description: "RisonAI Tech is a leading AI automation company in Gurgaon. We build custom AI workflows, chatbots, WhatsApp automation, and SaaS platforms for local industries."
+description: "Rison AI Tech is a leading AI automation company in Gurgaon. We build custom AI workflows, chatbots, WhatsApp automation, and SaaS platforms for local industries."
 url: "https://risonaitech.com/gurgaon"
 last_updated: "2026-11-18"
 ---
 
 ## AI Automation & Agent Systems in Gurgaon
-RisonAI Tech builds custom AI workflows, chatbots, and SaaS platforms for businesses in Gurgaon, India.
+Rison AI Tech builds custom AI workflows, chatbots, and SaaS platforms for businesses in Gurgaon, India.
 
 ### Target Industries
 - **IT & SaaS Startups**: VC-backed SaaS startups in Cyber City and Udyog Vihar automate developer support, code search engines, and ticket triage pipelines.

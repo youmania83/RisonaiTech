@@ -13,7 +13,7 @@ const founder = {
     "SaaS platform engineering",
     "CRM architecture",
   ],
-  bio: "No sales reps, no middlemen, and no account managers. At RisonAI Tech, you work directly with me. I lead engineering and execution for healthcare, real estate, and SaaS systems with strict uptime, conversion, and operational requirements.",
+  bio: "No sales reps, no middlemen, and no account managers. At Rison AI Tech, you work directly with me. I lead engineering and execution for healthcare, real estate, and SaaS systems with strict uptime, conversion, and operational requirements.",
   sameAs: verifiedFounderSameAs,
 };
 
@@ -27,7 +27,7 @@ const personSchema = {
   worksFor: {
     "@type": "Organization",
     "@id": "https://risonaitech.com/#business",
-    name: "RisonAI Tech",
+    name: "Rison AI Tech",
     url: "https://risonaitech.com",
   },
   knowsAbout: founder.specialties,

@@ -5,7 +5,7 @@ import { graph, breadcrumbSchema, articleSchema, faqSchemaFromPairs } from "@/li
 import BlogTopicCluster from "@/components/BlogTopicCluster";
 
 export const metadata: Metadata = {
-  title: { absolute: "AI and Automation: How They Work Together to Transform Business | RisonAI Tech" },
+  title: { absolute: "AI and Automation: How They Work Together to Transform Business | Rison AI Tech" },
   description:
     "AI provides the intelligence. Automation provides the execution. Together they create systems that work 24/7 without human intervention. Here is the full architecture.",
   alternates: { canonical: "/blog/ai-and-automation" },
@@ -102,7 +102,7 @@ export default function AiAndAutomationPost() {
               AI provides the intelligence. Automation provides the execution. Together they create systems that work 24/7 — handling leads, responding to customers, processing documents, and updating your CRM — without anyone touching a keyboard.
             </p>
             <div className="mt-6 flex items-center gap-4 text-sm text-white/40">
-              <span>By Yogesh Kumar Wadhwa, RisonAI Tech</span>
+              <span>By Yogesh Kumar Wadhwa, Rison AI Tech</span>
               <span>·</span>
               <time dateTime="2026-06-05">5 June 2026</time>
               <span>·</span>
@@ -170,7 +170,7 @@ export default function AiAndAutomationPost() {
               The standard AI + automation architecture
             </h2>
             <p className="text-white/65 leading-relaxed">
-              Every AI automation system we build at RisonAI Tech follows the same three-layer pattern:
+              Every AI automation system we build at Rison AI Tech follows the same three-layer pattern:
             </p>
             <div className="not-prose mt-5 space-y-3">
               {[

@@ -101,7 +101,7 @@ export default function AiAutomationRealEstate() {
               Indian real estate agencies are losing deals to slow follow-up and unqualified manual sorting. AI automation solves both — permanently. Here is exactly how to implement it.
             </p>
             <div className="mt-6 flex flex-wrap items-center gap-4 text-sm text-white/40">
-              <span>By Yogesh Kumar Wadhwa, RisonAI Tech</span>
+              <span>By Yogesh Kumar Wadhwa, Rison AI Tech</span>
               <span>·</span>
               <time dateTime="2026-06-08">8 June 2026</time>
               <span>·</span>

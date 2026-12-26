@@ -22,7 +22,7 @@ export default function StickyWhatsApp() {
   }, []);
 
   const whatsappUrl = `https://wa.me/919050486448?text=${encodeURIComponent(
-    "Hi RisonAI Tech, Please send me my AI Visibility Report."
+    "Hi Rison AI Tech, Please send me my AI Visibility Report."
   )}`;
 
   if (!isVisible) return null;

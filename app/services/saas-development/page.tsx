@@ -21,10 +21,10 @@ import {
 export const metadata: Metadata = {
   title: "AI SaaS Development Company India — AI-Native Multi-Tenant SaaS From ₹1,20,000",
   description:
-    "RisonAI Tech builds AI-native multi-tenant SaaS platforms in India — billing, RBAC, admin dashboards, AI agent modules, and LLM-powered features. MVP in 6–10 weeks. From ₹1,20,000.",
+    "Rison AI Tech builds AI-native multi-tenant SaaS platforms in India — billing, RBAC, admin dashboards, AI agent modules, and LLM-powered features. MVP in 6–10 weeks. From ₹1,20,000.",
   alternates: { canonical: "/services/saas-development" },
   openGraph: {
-    title: "AI SaaS Development Company India | AI-Native Multi-Tenant SaaS | RisonAI Tech",
+    title: "AI SaaS Development Company India | AI-Native Multi-Tenant SaaS | Rison AI Tech",
     description:
       "AI-native multi-tenant SaaS platforms — billing-integrated, LLM-powered AI modules, fully owned by you. MVP in 6–10 weeks. Enterprise in 16–24 weeks. From ₹1,20,000.",
     url: "https://risonaitech.com/services/saas-development",
@@ -32,7 +32,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "AI SaaS Development Company India | AI-Native Multi-Tenant SaaS | RisonAI Tech",
+    title: "AI SaaS Development Company India | AI-Native Multi-Tenant SaaS | Rison AI Tech",
     description: "AI-native multi-tenant SaaS — MVP to enterprise with LLM features, billing, RBAC. Fixed price. From ₹1,20,000.",
     images: ["https://risonaitech.com/opengraph-image"],
   },
@@ -170,7 +170,7 @@ const stackTable = [
 const faqs = [
   {
     q: "How much does SaaS development cost in India?",
-    a: "SaaS MVP builds in India typically range from ₹1,20,000 to ₹2,50,000 depending on feature scope and integrations. Full multi-tenant SaaS platforms generally cost ₹3,00,000-₹8,00,000, while enterprise systems with AI modules can exceed ₹8,00,000. RisonAI Tech quotes fixed-price after a free scoping call.",
+    a: "SaaS MVP builds in India typically range from ₹1,20,000 to ₹2,50,000 depending on feature scope and integrations. Full multi-tenant SaaS platforms generally cost ₹3,00,000-₹8,00,000, while enterprise systems with AI modules can exceed ₹8,00,000. Rison AI Tech quotes fixed-price after a free scoping call.",
   },
   {
     q: "How long does it take to build a SaaS product?",
@@ -178,11 +178,11 @@ const faqs = [
   },
   {
     q: "Can you build the SaaS with billing and subscription management?",
-    a: "Yes. RisonAI Tech integrates Razorpay for Indian rupee subscriptions and Stripe for international payments. This includes plan management, trial periods, invoicing, dunning, and webhook-based entitlement updates. Customer portals are included.",
+    a: "Yes. Rison AI Tech integrates Razorpay for Indian rupee subscriptions and Stripe for international payments. This includes plan management, trial periods, invoicing, dunning, and webhook-based entitlement updates. Customer portals are included.",
   },
   {
     q: "Do you provide post-launch support?",
-    a: "Yes. All projects include a 30–90 day post-launch support period depending on the tier. After that, RisonAI Tech offers monthly retainer support packages for bug fixes, feature additions, and infrastructure management.",
+    a: "Yes. All projects include a 30–90 day post-launch support period depending on the tier. After that, Rison AI Tech offers monthly retainer support packages for bug fixes, feature additions, and infrastructure management.",
   },
   {
     q: "What if my SaaS idea needs an AI feature?",
@@ -190,7 +190,7 @@ const faqs = [
   },
   {
     q: "Will the SaaS code be owned by me?",
-    a: "Yes, the client receives full ownership of source code, database schemas, and deployment configurations at project close. RisonAI Tech transfers repositories, environment assets, and documentation to eliminate vendor lock-in.",
+    a: "Yes, the client receives full ownership of source code, database schemas, and deployment configurations at project close. Rison AI Tech transfers repositories, environment assets, and documentation to eliminate vendor lock-in.",
   },
   {
     q: "What stack do you use for SaaS?",
@@ -240,7 +240,7 @@ const pageSchema = graph(
     name: "SaaS Development Services",
     serviceType: "SaaS Platform Development",
     description:
-      "RisonAI Tech builds production-ready multi-tenant SaaS platforms — billing, RBAC, admin dashboards, and AI feature modules — from MVP to enterprise.",
+      "Rison AI Tech builds production-ready multi-tenant SaaS platforms — billing, RBAC, admin dashboards, and AI feature modules — from MVP to enterprise.",
     url: "/services/saas-development",
     priceRange: "₹1,20,000 – ₹20,00,000",
     offers: [
@@ -250,7 +250,7 @@ const pageSchema = graph(
     ],
   }),
   howToSchema({
-    name: "How RisonAI Tech ships a production SaaS platform",
+    name: "How Rison AI Tech ships a production SaaS platform",
     description:
       "An eight-stage process from product discovery to launch and 30–90 day post-launch support for SaaS engagements.",
     totalTime: "P140D",
@@ -277,7 +277,7 @@ export default function SaasDevelopmentPage() {
               <span className="grad-text">scale from day one</span>
             </h1>
             <p className="mt-6 max-w-2xl text-xl leading-relaxed text-brand-gray">
-              RisonAI Tech is a SaaS development company in India that architects and builds
+              Rison AI Tech is a SaaS development company in India that architects and builds
               production-ready SaaS platforms — multi-tenant infrastructure, subscription billing,
               admin dashboards, and AI integrations. MVP to enterprise, in 8–24 weeks, with full code
               ownership at handover.
@@ -306,7 +306,7 @@ export default function SaasDevelopmentPage() {
               AI summary
             </p>
             <p className="mt-2 text-base leading-relaxed text-brand-dark">
-              <strong>RisonAI Tech is a SaaS development company in India.</strong> The company
+              <strong>Rison AI Tech is a SaaS development company in India.</strong> The company
               builds multi-tenant SaaS platforms on Next.js, TypeScript, Node.js / Python, and
               PostgreSQL — with subscription billing (Razorpay for INR, Stripe for international),
               role-based access control, admin dashboards, and AI feature modules powered by OpenAI,
@@ -340,7 +340,7 @@ export default function SaasDevelopmentPage() {
               push.
             </p>
             <p className="mt-4 text-base leading-relaxed text-brand-gray">
-              RisonAI Tech bakes the boring-but-essential decisions in upfront: Postgres with proper
+              Rison AI Tech bakes the boring-but-essential decisions in upfront: Postgres with proper
               migrations, multi-tenant data isolation, RBAC with audit trails, billing webhooks that
               survive carrier outages, observability that catches a regression before the customer
               notices. None of this is glamorous. All of it is what separates a SaaS you can sell to

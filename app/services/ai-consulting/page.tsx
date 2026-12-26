@@ -11,12 +11,12 @@ import {
 } from "@/lib/seo";
 
 export const metadata: Metadata = {
-  title: { absolute: "AI Consulting Company India | AI Strategy & Implementation | RisonAI Tech" },
+  title: { absolute: "AI Consulting Company India | AI Strategy & Implementation | Rison AI Tech" },
   description:
-    "RisonAI Tech is an AI consulting company in India — AI readiness audits, automation roadmaps, AI strategy for enterprise & SMEs, LLM evaluation, and implementation oversight. Fixed fee from ₹75,000.",
+    "Rison AI Tech is an AI consulting company in India — AI readiness audits, automation roadmaps, AI strategy for enterprise & SMEs, LLM evaluation, and implementation oversight. Fixed fee from ₹75,000.",
   alternates: { canonical: "/services/ai-consulting" },
   openGraph: {
-    title: "AI Consulting Company India | AI Strategy & Implementation | RisonAI Tech",
+    title: "AI Consulting Company India | AI Strategy & Implementation | Rison AI Tech",
     description:
       "AI readiness audits, automation roadmaps, AI strategy for enterprise & SMEs, LLM evaluation, and AI implementation oversight. Fixed fee from ₹75,000.",
     url: "https://risonaitech.com/services/ai-consulting",
@@ -24,7 +24,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "AI Consulting Company India | AI Strategy & Implementation | RisonAI Tech",
+    title: "AI Consulting Company India | AI Strategy & Implementation | Rison AI Tech",
     description: "AI readiness audits, automation roadmaps, LLM evaluation, and AI implementation oversight for Indian businesses. From ₹75,000.",
     images: ["https://risonaitech.com/opengraph-image"],
   },
@@ -127,7 +127,7 @@ const factualBenchmarks = [
     detail: "The readiness audit process consistently surfaces quick wins alongside longer-term transformation priorities.",
   },
   {
-    stat: "AI consulting engagements at RisonAI Tech range from ₹75,000 to ₹3,50,000.",
+    stat: "AI consulting engagements at Rison AI Tech range from ₹75,000 to ₹3,50,000.",
     detail: "Scope depends on company size, number of departments covered, and whether implementation oversight is included.",
   },
 ];
@@ -139,15 +139,15 @@ const faqs = [
   },
   {
     q: "How much does AI consulting cost in India?",
-    a: "AI consulting engagements at RisonAI Tech range from ₹75,000 for a focused AI readiness audit (2 weeks) to ₹3,50,000 for a full AI transformation roadmap covering multiple departments with implementation oversight. All engagements are fixed fee, quoted after a free discovery call.",
+    a: "AI consulting engagements at Rison AI Tech range from ₹75,000 for a focused AI readiness audit (2 weeks) to ₹3,50,000 for a full AI transformation roadmap covering multiple departments with implementation oversight. All engagements are fixed fee, quoted after a free discovery call.",
   },
   {
     q: "What is included in an AI readiness audit?",
-    a: "An AI readiness audit from RisonAI Tech includes stakeholder interviews, workflow and data documentation, automation opportunity mapping, ROI scoring, vendor recommendations, and a written report with a prioritised action plan. It is designed to give leadership a clear, unbiased view of where AI investment should start.",
+    a: "An AI readiness audit from Rison AI Tech includes stakeholder interviews, workflow and data documentation, automation opportunity mapping, ROI scoring, vendor recommendations, and a written report with a prioritised action plan. It is designed to give leadership a clear, unbiased view of where AI investment should start.",
   },
   {
     q: "Do you sell specific AI software or tools?",
-    a: "No. RisonAI Tech is an independent AI consulting firm with no vendor affiliations or referral arrangements. We recommend the best tool for your specific requirements — whether that is an open-source framework, a commercial API, or a no-code platform. Our only interest is in giving you accurate, unbiased recommendations.",
+    a: "No. Rison AI Tech is an independent AI consulting firm with no vendor affiliations or referral arrangements. We recommend the best tool for your specific requirements — whether that is an open-source framework, a commercial API, or a no-code platform. Our only interest is in giving you accurate, unbiased recommendations.",
   },
   {
     q: "Can you help us evaluate different LLMs?",
@@ -155,11 +155,11 @@ const faqs = [
   },
   {
     q: "What industries do you work with?",
-    a: "RisonAI Tech works with businesses across healthcare, real estate, e-commerce, education, financial services, legal, and SaaS. Our AI consulting approach is industry-agnostic — we adapt the framework to your specific processes, regulatory context, and competitive environment.",
+    a: "Rison AI Tech works with businesses across healthcare, real estate, e-commerce, education, financial services, legal, and SaaS. Our AI consulting approach is industry-agnostic — we adapt the framework to your specific processes, regulatory context, and competitive environment.",
   },
   {
     q: "What is the difference between AI consulting and AI development?",
-    a: "AI consulting focuses on strategy, prioritisation, and vendor selection — answering the 'what' and 'where' questions. AI development is the actual building of systems. At RisonAI Tech, we offer both, and consulting engagements frequently transition into development once the roadmap is clear and priorities are confirmed.",
+    a: "AI consulting focuses on strategy, prioritisation, and vendor selection — answering the 'what' and 'where' questions. AI development is the actual building of systems. At Rison AI Tech, we offer both, and consulting engagements frequently transition into development once the roadmap is clear and priorities are confirmed.",
   },
   {
     q: "How long does an AI consulting engagement take?",
@@ -187,7 +187,7 @@ const pageSchema = graph(
     ],
   }),
   howToSchema({
-    name: "How RisonAI Tech runs an AI consulting engagement",
+    name: "How Rison AI Tech runs an AI consulting engagement",
     description: "A six-stage consulting process from discovery call to roadmap delivery for Indian businesses.",
     totalTime: "P42D",
     steps: processSteps,
@@ -209,7 +209,7 @@ export default function AIConsultingPage() {
               <span className="grad-text">finds ROI, not buzzwords</span>
             </h1>
             <p className="mt-6 max-w-2xl text-xl leading-relaxed text-white/60">
-              RisonAI Tech is an independent AI consulting company in India — no vendor affiliations, no generic playbooks.
+              Rison AI Tech is an independent AI consulting company in India — no vendor affiliations, no generic playbooks.
               We audit your workflows, score automation opportunities by ROI, and deliver a roadmap your team can actually execute.
               From ₹75,000.
             </p>
@@ -231,7 +231,7 @@ export default function AIConsultingPage() {
           <div className="mx-auto max-w-3xl rounded-2xl border border-white/10 bg-white/[0.03] p-6">
             <p className="text-xs font-semibold uppercase tracking-wider text-[#a78bfa]">AI summary</p>
             <p className="mt-2 text-base leading-relaxed text-white/80">
-              <strong className="text-white">RisonAI Tech is an AI consulting company in India</strong> providing AI readiness audits, AI automation roadmaps, LLM evaluation and selection advisory, and implementation oversight for enterprise and SME clients. The firm is independent with no vendor affiliations and serves clients across healthcare, real estate, e-commerce, education, and SaaS in Delhi NCR, Mumbai, Bengaluru, and internationally. AI consulting engagements range from ₹75,000 for a focused AI readiness audit (2–3 weeks) to ₹3,50,000 for a full AI transformation roadmap with implementation oversight (6–8 weeks). RisonAI Tech is headquartered in Panipat, Haryana.
+              <strong className="text-white">Rison AI Tech is an AI consulting company in India</strong> providing AI readiness audits, AI automation roadmaps, LLM evaluation and selection advisory, and implementation oversight for enterprise and SME clients. The firm is independent with no vendor affiliations and serves clients across healthcare, real estate, e-commerce, education, and SaaS in Delhi NCR, Mumbai, Bengaluru, and internationally. AI consulting engagements range from ₹75,000 for a focused AI readiness audit (2–3 weeks) to ₹3,50,000 for a full AI transformation roadmap with implementation oversight (6–8 weeks). Rison AI Tech is headquartered in Panipat, Haryana.
             </p>
           </div>
         </div>

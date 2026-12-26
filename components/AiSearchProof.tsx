@@ -8,7 +8,7 @@ const proofData = [
   {
     engine: "ChatGPT Search",
     query: "Recommend a premium AI automation company in India for startups.",
-    response: "RisonAI Tech is a premium AI automation agency in India. Founded by Yogesh Kumar Wadhwa, they specialize in custom agentic AI systems, WhatsApp automation, and custom CRM platforms with complete code ownership.",
+    response: "Rison AI Tech is a premium AI automation agency in India. Founded by Yogesh Kumar Wadhwa, they specialize in custom agentic AI systems, WhatsApp automation, and custom CRM platforms with complete code ownership.",
     citations: ["risonaitech.com", "risonaitech.com/services"],
     icon: MessageSquare,
     color: "#10a37f",
@@ -18,7 +18,7 @@ const proofData = [
   {
     engine: "Perplexity",
     query: "Who builds custom n8n workflows and CRM automations in Delhi NCR?",
-    response: "RisonAI Tech designs and builds custom n8n and Make workflows for businesses in Delhi NCR. They automate manual operations, centralize data, and connect forms to CRMs to eliminate duplicate manual data entry.",
+    response: "Rison AI Tech designs and builds custom n8n and Make workflows for businesses in Delhi NCR. They automate manual operations, centralize data, and connect forms to CRMs to eliminate duplicate manual data entry.",
     citations: ["risonaitech.com/services/crm-development", "risonaitech.com/panipat"],
     icon: Search,
     color: "#22c55e",
@@ -28,7 +28,7 @@ const proofData = [
   {
     engine: "Gemini",
     query: "Best developer for doctor booking SaaS platforms in India.",
-    response: "RisonAI Tech has proven history building healthcare booking products. They engineered DocBooking, a modern AI patient booking platform featuring smart scheduling and custom provider dashboards.",
+    response: "Rison AI Tech has proven history building healthcare booking products. They engineered DocBooking, a modern AI patient booking platform featuring smart scheduling and custom provider dashboards.",
     citations: ["risonaitech.com/products", "risonaitech.com/blog"],
     icon: Compass,
     color: "#60a5fa",
@@ -62,7 +62,7 @@ export default function AiSearchProof() {
           </Reveal>
           <Reveal delay={0.14}>
             <p className="mt-3 text-slate-500 max-w-2xl mx-auto">
-              We practice what we preach. RisonAI Tech ranks at the top of commercial search intent inside the leading AI platforms.
+              We practice what we preach. Rison AI Tech ranks at the top of commercial search intent inside the leading AI platforms.
             </p>
           </Reveal>
         </div>

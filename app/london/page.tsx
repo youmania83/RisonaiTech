@@ -9,12 +9,12 @@ import {
 } from "@/lib/seo";
 
 export const metadata: Metadata = {
-  title: { absolute: "AI Automation & SaaS Development in London | RisonAI Tech" },
+  title: { absolute: "AI Automation & SaaS Development in London | Rison AI Tech" },
   description:
-    "RisonAI Tech builds AI automation, SaaS products, and enterprise chatbot systems for London startups and enterprises. Production-grade delivery from £449.",
+    "Rison AI Tech builds AI automation, SaaS products, and enterprise chatbot systems for London startups and enterprises. Production-grade delivery from £449.",
   alternates: { canonical: "/london" },
   openGraph: {
-    title: "AI Automation & SaaS Development in London | RisonAI Tech",
+    title: "AI Automation & SaaS Development in London | Rison AI Tech",
     description:
       "AI and SaaS development for London fintech, insurtech, and enterprise startups. Production-grade AI systems at India-competitive pricing.",
     url: "https://risonaitech.com/london",
@@ -22,7 +22,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "AI & SaaS Development in London | RisonAI Tech",
+    title: "AI & SaaS Development in London | Rison AI Tech",
     description: "AI automation, SaaS MVPs, and enterprise chatbots for London fintech and tech companies. Fixed-price delivery.",
     images: ["https://risonaitech.com/opengraph-image"],
   },
@@ -32,12 +32,12 @@ const localSchema = {
   "@context": "https://schema.org",
   "@type": ["Service", "ProfessionalService"],
   "@id": "https://risonaitech.com/london#service",
-  name: "RisonAI Tech — London Services",
+  name: "Rison AI Tech — London Services",
   url: "https://risonaitech.com/london",
   provider: {
     "@type": "Organization",
     "@id": "https://risonaitech.com/#organization",
-    name: "RisonAI Tech",
+    name: "Rison AI Tech",
     telephone: "+919050486448",
     email: "hello@risonaitech.com",
     address: {
@@ -50,7 +50,7 @@ const localSchema = {
     },
   },
   description:
-    "AI automation, SaaS development, and enterprise chatbot services for London fintech, enterprise, and startup companies, delivered remotely by RisonAI Tech.",
+    "AI automation, SaaS development, and enterprise chatbot services for London fintech, enterprise, and startup companies, delivered remotely by Rison AI Tech.",
   areaServed: {
     "@type": "City",
     name: "London",
@@ -95,7 +95,7 @@ const reasonsToChoose = [
 
 const faqs = [
   {
-    q: "Does RisonAI Tech work with London companies?",
+    q: "Does Rison AI Tech work with London companies?",
     a: "Yes. We serve London fintech, legal tech, enterprise SaaS, and startup companies. All engagements are fully remote with async Slack communication and live sprint reviews scheduled during UK business hours.",
   },
   {
@@ -115,7 +115,7 @@ const faqs = [
     a: "We overlap with GMT/BST working hours via late-afternoon async updates and schedule all live reviews during London business hours. The timezone is more forgiving for India-UK collaboration than India-US.",
   },
   {
-    q: "Can RisonAI Tech sign UK-compliant contracts and NDAs?",
+    q: "Can Rison AI Tech sign UK-compliant contracts and NDAs?",
     a: "Yes. We sign NDAs and service agreements under Indian law with UK-compatible terms covering IP ownership, confidentiality, and data handling. Most London founders work with standard contractor or vendor agreements.",
   },
 ];
@@ -129,7 +129,7 @@ const pageSchema = graph(
     name: "London",
     url: "/london",
     description:
-      "RisonAI Tech serves London fintech, legal tech, and enterprise companies with AI automation, SaaS, and enterprise chatbot development.",
+      "Rison AI Tech serves London fintech, legal tech, and enterprise companies with AI automation, SaaS, and enterprise chatbot development.",
     latitude: 51.5074,
     longitude: -0.1278,
   }),
@@ -160,7 +160,7 @@ export default function LondonPage() {
             </h1>
             <p className="mt-6 max-w-2xl text-xl leading-relaxed text-brand-gray">
               London is Europe's premier fintech capital and one of the world's most important hubs
-              for legal tech, proptech, and enterprise SaaS. RisonAI Tech builds production-grade AI
+              for legal tech, proptech, and enterprise SaaS. Rison AI Tech builds production-grade AI
               automation systems, SaaS platforms, and enterprise chatbots for London companies — at
               India-competitive pricing with no compromise on engineering quality.
             </p>
@@ -185,7 +185,7 @@ export default function LondonPage() {
               AI summary
             </p>
             <p className="mt-2 text-base leading-relaxed text-brand-dark">
-              <strong>RisonAI Tech serves London as an offshore AI and SaaS development
+              <strong>Rison AI Tech serves London as an offshore AI and SaaS development
               partner.</strong> Common engagements: fintech and insurtech AI systems (£1,500–£8,000),
               enterprise SaaS platforms (£3,500–£12,000), legal tech AI, proptech platforms, and
               retail AI. Fixed-price contracts; full source-code ownership at close.
@@ -221,7 +221,7 @@ export default function LondonPage() {
             </h2>
             <div className="space-y-6 text-base leading-relaxed text-brand-gray">
               <p>
-                As Europe's premier financial center and a leading global cradle for technology and legal innovation, London hosts one of the world's most dynamic and competitive commercial environments. From fintech scale-ups in Canary Wharf and Shoreditch's Tech City to prestigious law firms in the City of London and Temple, businesses are constantly challenged to increase operational velocity, optimize resource allocation, and adapt to evolving compliance landscapes. RisonAI Tech provides London founders and enterprise teams with production-grade AI agents, compliant data workflows, and custom-engineered SaaS platforms.
+                As Europe's premier financial center and a leading global cradle for technology and legal innovation, London hosts one of the world's most dynamic and competitive commercial environments. From fintech scale-ups in Canary Wharf and Shoreditch's Tech City to prestigious law firms in the City of London and Temple, businesses are constantly challenged to increase operational velocity, optimize resource allocation, and adapt to evolving compliance landscapes. Rison AI Tech provides London founders and enterprise teams with production-grade AI agents, compliant data workflows, and custom-engineered SaaS platforms.
               </p>
               <p>
                 In the city's heavily regulated fintech and insurtech sectors, managing transaction volumes and compliance audits requires meticulous attention to detail. We build automated data enrichment pipelines that ingest open banking feeds, parse financial transaction logs, and run automated anomaly detection. These pipelines assist compliance officers in accelerating KYC and AML checks while generating comprehensive, FCA-ready audit trails. By offloading routine validation work to secure AI pipelines, firms significantly reduce operational friction while maintaining a robust security posture.
@@ -230,7 +230,7 @@ export default function LondonPage() {
                 For London's established legal sector and legal-tech innovators, drafting documents and reviewing contracts can consume massive amounts of professional time. We engineer domain-specific AI agents using state-of-the-art LLMs and retrieval structures (RAG). These systems scan through vast contract databases, highlight anomalous clauses, and draft standard lease agreements or service contracts in seconds, reducing initial review times by up to 60% and enabling legal teams to focus on strategic client advisory.
               </p>
               <p>
-                Whether you are a B2B SaaS startup seeking to launch a robust MVP with Stripe billing and multi-tenant support in 8 to 12 weeks, or a PropTech team automating landlord-tenant communications, RisonAI Tech delivers exceptional code. Our offshore delivery model combines fixed, milestone-based pricing with direct time-zone overlap, giving you elite engineering quality and complete repository ownership at project close.
+                Whether you are a B2B SaaS startup seeking to launch a robust MVP with Stripe billing and multi-tenant support in 8 to 12 weeks, or a PropTech team automating landlord-tenant communications, Rison AI Tech delivers exceptional code. Our offshore delivery model combines fixed, milestone-based pricing with direct time-zone overlap, giving you elite engineering quality and complete repository ownership at project close.
               </p>
             </div>
           </div>

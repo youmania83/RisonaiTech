@@ -97,7 +97,7 @@ export default function WhatsAppLeadNurturingPost() {
               Why relying solely on email drips burns your marketing ad spend, how to design intelligent multi-day WhatsApp follow-ups, and how Indian businesses achieve 45%+ response rates.
             </p>
             <div className="mt-6 flex items-center gap-4 text-sm text-white/40">
-              <span>By Yogesh Kumar Wadhwa, RisonAI Tech</span>
+              <span>By Yogesh Kumar Wadhwa, Rison AI Tech</span>
               <span>·</span>
               <time dateTime="2026-10-27">27 October 2026</time>
               <span>·</span>

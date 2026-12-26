@@ -154,7 +154,7 @@ export default function AiAutomationToolsPost() {
               n8n, Make.com, Zapier, LangChain, OpenAI — there are now dozens of AI automation tools. This guide cuts through the noise and tells you exactly which tool to use for which job.
             </p>
             <div className="mt-6 flex items-center gap-4 text-sm text-white/40">
-              <span>By Yogesh Kumar Wadhwa, RisonAI Tech</span>
+              <span>By Yogesh Kumar Wadhwa, Rison AI Tech</span>
               <span>·</span>
               <time dateTime="2026-06-01">1 June 2026</time>
               <span>·</span>
@@ -202,7 +202,7 @@ export default function AiAutomationToolsPost() {
               The AI automation tools comparison table
             </h2>
             <p className="text-white/65 leading-relaxed">
-              These are the five tools we use or evaluate regularly at RisonAI Tech. Prices are approximate conversions to INR for Indian context:
+              These are the five tools we use or evaluate regularly at Rison AI Tech. Prices are approximate conversions to INR for Indian context:
             </p>
             <div className="not-prose mt-5 rounded-xl overflow-x-auto border border-white/10">
               <table className="w-full text-xs min-w-[700px]">
@@ -259,7 +259,7 @@ export default function AiAutomationToolsPost() {
               LangChain is not a workflow GUI — it is a Python and TypeScript framework for building sophisticated AI agent systems. If n8n is the assembly line, LangChain is the precision robot arm. Use it when you need multi-step reasoning chains, retrieval-augmented generation (RAG) over your own documents, or tool-calling agents that browse the web, query databases, and make multi-step decisions.
             </p>
             <p className="text-white/65 leading-relaxed mt-4">
-              At RisonAI Tech, we use LangChain inside n8n workflows via custom Python nodes — the best of both worlds. LangChain handles the AI reasoning, n8n handles the orchestration and integrations.
+              At Rison AI Tech, we use LangChain inside n8n workflows via custom Python nodes — the best of both worlds. LangChain handles the AI reasoning, n8n handles the orchestration and integrations.
             </p>
 
             <h2 className="font-display text-2xl font-bold text-white mt-10 mb-4">

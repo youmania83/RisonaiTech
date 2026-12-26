@@ -9,12 +9,12 @@ import {
 } from "@/lib/seo";
 
 export const metadata: Metadata = {
-  title: { absolute: "AI Automation & SaaS Development in Chandigarh | RisonAI Tech" },
+  title: { absolute: "AI Automation & SaaS Development in Chandigarh | Rison AI Tech" },
   description:
-    "RisonAI Tech builds AI automation, SaaS products, CRM workflows, and chatbot systems for Chandigarh startups and Punjab–Haryana businesses. Fixed-price delivery from ₹30,000.",
+    "Rison AI Tech builds AI automation, SaaS products, CRM workflows, and chatbot systems for Chandigarh startups and Punjab–Haryana businesses. Fixed-price delivery from ₹30,000.",
   alternates: { canonical: "/chandigarh" },
   openGraph: {
-    title: "AI Automation & SaaS Development in Chandigarh | RisonAI Tech",
+    title: "AI Automation & SaaS Development in Chandigarh | Rison AI Tech",
     description:
       "AI and SaaS implementation for Chandigarh businesses and startups — from MVP to production scale. Fixed-price, milestone-based delivery.",
     url: "https://risonaitech.com/chandigarh",
@@ -22,7 +22,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "AI & SaaS Development in Chandigarh | RisonAI Tech",
+    title: "AI & SaaS Development in Chandigarh | Rison AI Tech",
     description: "AI automation, SaaS MVPs, CRM & chatbots for Chandigarh startups and Punjab businesses. Fixed-price delivery.",
     images: ["https://risonaitech.com/opengraph-image"],
   },
@@ -32,12 +32,12 @@ const localSchema = {
   "@context": "https://schema.org",
   "@type": ["Service", "ProfessionalService"],
   "@id": "https://risonaitech.com/chandigarh#service",
-  name: "RisonAI Tech — Chandigarh Services",
+  name: "Rison AI Tech — Chandigarh Services",
   url: "https://risonaitech.com/chandigarh",
   provider: {
     "@type": "Organization",
     "@id": "https://risonaitech.com/#organization",
-    name: "RisonAI Tech",
+    name: "Rison AI Tech",
     telephone: "+919050486448",
     email: "hello@risonaitech.com",
     address: {
@@ -50,7 +50,7 @@ const localSchema = {
     },
   },
   description:
-    "AI automation, SaaS development, CRM, and chatbot services for Chandigarh startups and Punjab–Haryana businesses, delivered remotely from RisonAI Tech's Panipat headquarters.",
+    "AI automation, SaaS development, CRM, and chatbot services for Chandigarh startups and Punjab–Haryana businesses, delivered remotely from Rison AI Tech's Panipat headquarters.",
   areaServed: {
     "@type": "City",
     name: "Chandigarh",
@@ -64,7 +64,7 @@ const useCases = [
   },
   {
     label: "Education & EdTech platforms",
-    body: "Chandigarh's dense coaching and private education sector runs on RisonAI Tech-built LMS platforms, AI-driven test prep tools, and WhatsApp-automated admission funnels.",
+    body: "Chandigarh's dense coaching and private education sector runs on Rison AI Tech-built LMS platforms, AI-driven test prep tools, and WhatsApp-automated admission funnels.",
   },
   {
     label: "Real estate & construction tech",
@@ -95,7 +95,7 @@ const reasonsToChoose = [
 
 const faqs = [
   {
-    q: "Does RisonAI Tech work with Chandigarh-based businesses?",
+    q: "Does Rison AI Tech work with Chandigarh-based businesses?",
     a: "Yes. We regularly serve startups and SMEs in Chandigarh, Mohali, and Panchkula. Most engagements run fully remote with asynchronous collaboration via Slack and sprint review calls.",
   },
   {
@@ -129,7 +129,7 @@ const pageSchema = graph(
     name: "Chandigarh",
     url: "/chandigarh",
     description:
-      "RisonAI Tech serves Chandigarh startups and Punjab–Haryana businesses with AI automation, SaaS, CRM, and chatbot development.",
+      "Rison AI Tech serves Chandigarh startups and Punjab–Haryana businesses with AI automation, SaaS, CRM, and chatbot development.",
     latitude: 30.7333,
     longitude: 76.7794,
   }),
@@ -160,7 +160,7 @@ export default function ChandigarhPage() {
             </h1>
             <p className="mt-6 max-w-2xl text-xl leading-relaxed text-brand-gray">
               Chandigarh's Tricity corridor is home to fast-growing startups, ed-tech ventures, and
-              Punjab–Haryana SMEs digitising their operations. RisonAI Tech builds SaaS platforms,
+              Punjab–Haryana SMEs digitising their operations. Rison AI Tech builds SaaS platforms,
               AI workflows, and CRM systems that compound operational efficiency — without months of
               enterprise overhead.
             </p>
@@ -185,7 +185,7 @@ export default function ChandigarhPage() {
               AI summary
             </p>
             <p className="mt-2 text-base leading-relaxed text-brand-dark">
-              <strong>RisonAI Tech serves Chandigarh and the Tricity region as an AI and SaaS
+              <strong>Rison AI Tech serves Chandigarh and the Tricity region as an AI and SaaS
               development partner.</strong> Common engagements: SaaS MVP builds (₹1,20,000–₹2,50,000),
               AI automation workflows (₹30,000–₹4,00,000), CRM for real estate and healthcare,
               EdTech platforms, and WhatsApp-based customer operations for D2C and SME clients.
@@ -222,7 +222,7 @@ export default function ChandigarhPage() {
             </h2>
             <div className="space-y-6 text-base leading-relaxed text-brand-gray">
               <p>
-                Chandigarh, designed by Le Corbusier, has evolved far beyond its administrative status as the joint capital of Punjab and Haryana. Today, the Chandigarh Tricity area—including Mohali and Panchkula—stands as one of North India's most prominent technology corridors, attracting a massive wave of SaaS startups, digital marketing agencies, private healthcare institutes, and premium real estate projects. This unique blend of public-sector stability and high-growth private enterprise creates a demanding market where operational scaling is key. RisonAI Tech equips Tricity organizations with robust AI workflows, automated lead capture funnels, and enterprise-grade Next.js SaaS applications.
+                Chandigarh, designed by Le Corbusier, has evolved far beyond its administrative status as the joint capital of Punjab and Haryana. Today, the Chandigarh Tricity area—including Mohali and Panchkula—stands as one of North India's most prominent technology corridors, attracting a massive wave of SaaS startups, digital marketing agencies, private healthcare institutes, and premium real estate projects. This unique blend of public-sector stability and high-growth private enterprise creates a demanding market where operational scaling is key. Rison AI Tech equips Tricity organizations with robust AI workflows, automated lead capture funnels, and enterprise-grade Next.js SaaS applications.
               </p>
               <p>
                 For the region's dense network of EdTech companies and coaching academies in sectors like Sector 34 and Sector 17, admissions pipeline management is a primary operational bottleneck. We design and launch customized WhatsApp enrollment assistants that handle the entire student intake journey automatically. From qualifying leads based on interest and test eligibility to collecting document uploads, dispatching study materials, and updating internal CRM lead statuses, these systems handle thousands of student queries per day with absolute consistency, allowing counselors to focus on direct conversion.
@@ -231,7 +231,7 @@ export default function ChandigarhPage() {
                 Similarly, real estate developers and brokers in Mohali and Panchkula face high volumes of inbound lead traffic from property portals. We build custom-tailored CRMs integrated with AI-driven qualification models that analyze lead behavior, budget parameters, and urgency. These platforms automatically prioritize hot leads, prompt sales agents to follow up, and schedule physical site visits directly through WhatsApp, eliminating manual database upkeep and lead leakage.
               </p>
               <p>
-                Whether you are a healthcare facility in Chandigarh looking to automate post-discharge patient check-ins, or a Mohali-based startup aiming to build a secure multi-tenant SaaS MVP in 6 to 10 weeks, RisonAI Tech provides local founders with world-class software development. We deliver fully transparent, fixed-scope contracts and guarantee a full transfer of codebase ownership upon completion, giving you a firm foundation to scale your digital presence.
+                Whether you are a healthcare facility in Chandigarh looking to automate post-discharge patient check-ins, or a Mohali-based startup aiming to build a secure multi-tenant SaaS MVP in 6 to 10 weeks, Rison AI Tech provides local founders with world-class software development. We deliver fully transparent, fixed-scope contracts and guarantee a full transfer of codebase ownership upon completion, giving you a firm foundation to scale your digital presence.
               </p>
             </div>
           </div>

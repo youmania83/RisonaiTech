@@ -21,7 +21,7 @@ export default function RoiCalculator() {
   };
 
   const whatsappMessage = encodeURIComponent(
-    `Hi RisonAI Tech,\n\nI calculated our monthly revenue loss at ${formatCurrency(monthlyRevenueLoss)} based on missing ~${leadsMissed} leads/day with a deal value of ${formatCurrency(dealValue)}. How can your AI systems help us recover this?`
+    `Hi Rison AI Tech,\n\nI calculated our monthly revenue loss at ${formatCurrency(monthlyRevenueLoss)} based on missing ~${leadsMissed} leads/day with a deal value of ${formatCurrency(dealValue)}. How can your AI systems help us recover this?`
   );
 
   return (

@@ -9,13 +9,13 @@ import ServiceIcon from "@/components/ServiceIcon";
 import { breadcrumbSchema, graph } from "@/lib/seo";
 
 export const metadata: Metadata = {
-  title: { absolute: "AI & Software Services for Indian Businesses | RisonAI Tech" },
+  title: { absolute: "AI & Software Services for Indian Businesses | Rison AI Tech" },
   description:
-    "RisonAI Tech offers enterprise AI services: AI automation, AI agent development, AI search visibility (AEO & GEO), CRM solutions, AI chatbots, website development, and WhatsApp automation. Fixed-price, full code ownership.",
+    "Rison AI Tech offers enterprise AI services: AI automation, AI agent development, AI search visibility (AEO & GEO), CRM solutions, AI chatbots, website development, and WhatsApp automation. Fixed-price, full code ownership.",
   alternates: { canonical: "/services" },
   authors: [{ name: "Yogesh Kumar Wadhwa", url: "https://risonaitech.com/about" }],
   openGraph: {
-    title: "Services | RisonAI Tech — AI Automation, AI Agents & CRM Development",
+    title: "Services | Rison AI Tech — AI Automation, AI Agents & CRM Development",
     description:
       "AI automation, AI agent development, AI-powered resume screening, CRM solutions, AI chatbots, websites, and WhatsApp automation. Seven core disciplines, one team.",
     url: "https://risonaitech.com/services",
@@ -23,7 +23,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "7 AI & Software Services | RisonAI Tech India",
+    title: "7 AI & Software Services | Rison AI Tech India",
     description: "AI automation, AI agents, AI-powered resume screening, CRM, chatbots, WhatsApp automation, websites. Fixed-price. Full code ownership. Starting ₹20,000.",
     images: ["https://risonaitech.com/opengraph-image"],
   },

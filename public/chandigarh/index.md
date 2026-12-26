@@ -1,11 +1,11 @@
 ---
-title: "AI Automation & SaaS Development in Chandigarh — RisonAI Tech"
-description: "RisonAI Tech provides AI workflow automation, CRM software, and custom SaaS engineering for Chandigarh, Mohali, and Panchkula businesses."
+title: "AI Automation & SaaS Development in Chandigarh — Rison AI Tech"
+description: "Rison AI Tech provides AI workflow automation, CRM software, and custom SaaS engineering for Chandigarh, Mohali, and Panchkula businesses."
 url: "https://risonaitech.com/chandigarh"
 last_updated: "2026-11-18"
 ---
 
-## RisonAI Tech — Chandigarh Services
+## Rison AI Tech — Chandigarh Services
 
 We help IT service providers, startups, and agencies in the Chandigarh Tricity area automate sales triage, lead tracking, and operations dashboards.
 

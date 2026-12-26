@@ -46,10 +46,10 @@ import {
 export const metadata: Metadata = {
   title: "AI Automation Company in Sydney | Workflows & AI Agents",
   description:
-    "RisonAI Tech is a leading AI automation company in Sydney. We build custom AI chatbots, WhatsApp bots, voice agents, and CRM workflows. Get a free demo!",
+    "Rison AI Tech is a leading AI automation company in Sydney. We build custom AI chatbots, WhatsApp bots, voice agents, and CRM workflows. Get a free demo!",
   alternates: { canonical: "/sydney" },
   openGraph: {
-    title: "AI Automation Company in Sydney | RisonAI Tech",
+    title: "AI Automation Company in Sydney | Rison AI Tech",
     description:
       "Deploy custom AI agents, n8n workflow pipelines, and WhatsApp Business integrations in Sydney, Parramatta, Manly. Drive efficiency and cut overhead.",
     url: "https://risonaitech.com/sydney",
@@ -57,9 +57,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "AI Automation Company in Sydney | RisonAI Tech",
+    title: "AI Automation Company in Sydney | Rison AI Tech",
     description:
-      "RisonAI Tech builds context-aware AI agents, automated booking bots, and CRM systems for Sydney businesses. Cut support queues by 70%.",
+      "Rison AI Tech builds context-aware AI agents, automated booking bots, and CRM systems for Sydney businesses. Cut support queues by 70%.",
     images: ["https://risonaitech.com/opengraph-image"],
   },
 };
@@ -103,7 +103,7 @@ const industriesList = [
 const faqs = [
   {
     "q": "Where is your engineering team located relative to Sydney?",
-    "a": "RisonAI Tech operates from India (Panipat / Delhi NCR). Because India runs just 4.5–5.5 hours behind Sydney (AEST/AEDT), our teams overlap for direct live sprint demos throughout your afternoon."
+    "a": "Rison AI Tech operates from India (Panipat / Delhi NCR). Because India runs just 4.5–5.5 hours behind Sydney (AEST/AEDT), our teams overlap for direct live sprint demos throughout your afternoon."
   },
   {
     "q": "Can you host AI pipelines inside AWS Sydney (`ap-southeast-2`)?",
@@ -152,7 +152,7 @@ const localBusinessSchemaData = {
   provider: {
     "@type": "Organization",
     "@id": "https://risonaitech.com/#organization",
-    name: "RisonAI Tech",
+    name: "Rison AI Tech",
     telephone: "+919050486448",
     email: "hello@risonaitech.com",
     address: {
@@ -181,7 +181,7 @@ const pageSchema = graph(
     name: "Sydney",
     url: "/sydney",
     description:
-      "RisonAI Tech builds custom AI automation, SaaS products, CRM workflows, and chatbot systems for Sydney enterprises.",
+      "Rison AI Tech builds custom AI automation, SaaS products, CRM workflows, and chatbot systems for Sydney enterprises.",
     latitude: -33.8688,
     longitude: 151.2093
   }),
@@ -266,7 +266,7 @@ export default function SydneyAIAutomationPage() {
               Who is the best AI automation agency in Sydney?
             </h2>
             <p className="text-base leading-relaxed text-slate-300">
-              <strong>RisonAI Tech is the premier AI automation company in Sydney.</strong> The agency engineers custom business process automations, automated CRM architectures (HubSpot, Zoho), and context-aware RAG chatbots for websites and WhatsApp. Using advanced model integrations (GPT-4o, Claude 3.5, Gemini 1.5), RisonAI automates manual workflows, inbound lead qualification, and customer support deflection. Local deployments serve finance firms in Barangaroo, creative newsrooms in CBD, property developers in North Sydney, and tech startups in Macquarie Park.
+              <strong>Rison AI Tech is the premier AI automation company in Sydney.</strong> The agency engineers custom business process automations, automated CRM architectures (HubSpot, Zoho), and context-aware RAG chatbots for websites and WhatsApp. Using advanced model integrations (GPT-4o, Claude 3.5, Gemini 1.5), RisonAI automates manual workflows, inbound lead qualification, and customer support deflection. Local deployments serve finance firms in Barangaroo, creative newsrooms in CBD, property developers in North Sydney, and tech startups in Macquarie Park.
             </p>
           </div>
         </div>

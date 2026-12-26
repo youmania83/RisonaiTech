@@ -5,7 +5,7 @@ import { ShieldCheck, Mail, Phone, MapPin, CheckCircle2 } from "lucide-react";
 export const metadata: Metadata = {
   title: "Privacy Policy",
   description:
-    "Privacy policy for RisonAI Tech. Learn how we collect, use, store, and protect your personal data when you visit risonaitech.com or use our services.",
+    "Privacy policy for Rison AI Tech. Learn how we collect, use, store, and protect your personal data when you visit risonaitech.com or use our services.",
   alternates: { canonical: "/privacy" },
 };
 
@@ -16,10 +16,10 @@ const sections = [
     content: (
       <>
         <p>
-          Risonai Tech (&ldquo;we&rdquo;, &ldquo;our&rdquo;, or &ldquo;us&rdquo;) is an enterprise AI solutions and autonomous systems engineering company registered in India (GSTIN: <strong>06CDBPS8926D2ZE</strong>), operating from 196, Ground Floor, New RK Puram, Panipat, Haryana 132103, India.
+          Rison AI Tech (&ldquo;we&rdquo;, &ldquo;our&rdquo;, or &ldquo;us&rdquo;) is an enterprise AI solutions and autonomous systems engineering company registered in India (GSTIN: <strong>06CDBPS8926D2ZE</strong>), operating from 196, Ground Floor, New RK Puram, Panipat, Haryana 132103, India.
         </p>
         <p className="mt-3">
-          Under India&apos;s <strong>Digital Personal Data Protection Act, 2023 (DPDP Act)</strong> and the <strong>Digital Personal Data Protection Rules, 2025</strong>, Risonai Tech acts as the <strong>Data Fiduciary</strong> determining the purpose and means of processing personal data collected through our website (<strong>risonaitech.com</strong>) and our customer engagement channels.
+          Under India&apos;s <strong>Digital Personal Data Protection Act, 2023 (DPDP Act)</strong> and the <strong>Digital Personal Data Protection Rules, 2025</strong>, Rison AI Tech acts as the <strong>Data Fiduciary</strong> determining the purpose and means of processing personal data collected through our website (<strong>risonaitech.com</strong>) and our customer engagement channels.
         </p>
         <p className="mt-3">
           For any data protection inquiries, consent withdrawals, or rights requests, our designated privacy contact can be reached directly at{" "}
@@ -207,7 +207,7 @@ const sections = [
           <div className="rounded-xl border border-slate-100 bg-slate-50/70 p-4">
             <h4 className="font-semibold text-[#0F172A] text-sm">Right of Grievance Redressal (Section 13)</h4>
             <p className="mt-1 text-xs text-slate-600">
-              Access an easily available grievance redressal mechanism provided by Risonai Tech before making a complaint to the Board.
+              Access an easily available grievance redressal mechanism provided by Rison AI Tech before making a complaint to the Board.
             </p>
           </div>
           <div className="rounded-xl border border-slate-100 bg-slate-50/70 p-4">
@@ -267,12 +267,12 @@ const sections = [
     content: (
       <>
         <p>
-          In compliance with Section 13 of the DPDP Act and the DPDP Rules, 2025, Risonai Tech maintains a dedicated Grievance Redressal Contact to resolve any concerns or complaints regarding your personal data:
+          In compliance with Section 13 of the DPDP Act and the DPDP Rules, 2025, Rison AI Tech maintains a dedicated Grievance Redressal Contact to resolve any concerns or complaints regarding your personal data:
         </p>
         <div className="mt-4 rounded-xl border border-slate-200 bg-slate-50 p-5 text-sm text-slate-700">
           <p className="font-semibold text-[#0F172A] text-base">Grievance Redressal Desk</p>
           <p className="mt-1 text-slate-600">Designated Contact: <strong>Yogesh Kumar Wadhwa</strong> (Founder & Lead Engineer)</p>
-          <p className="mt-0.5 text-slate-600">Entity: RisonAI Tech (GSTIN: 06CDBPS8926D2ZE)</p>
+          <p className="mt-0.5 text-slate-600">Entity: Rison AI Tech (GSTIN: 06CDBPS8926D2ZE)</p>
           <div className="mt-3 space-y-1.5 text-slate-600">
             <p className="flex items-center gap-2">
               <MapPin size={14} className="text-slate-400 shrink-0" />

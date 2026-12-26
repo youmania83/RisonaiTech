@@ -22,7 +22,7 @@ export async function GET() {
   const rss = `<?xml version="1.0" encoding="UTF-8" ?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
-    <title>RisonAI Tech - AI Automation Blog</title>
+    <title>Rison AI Tech - AI Automation Blog</title>
     <link>${BASE_URL}/blog</link>
     <description>Practical guides on AI automation, SaaS development, and chatbot deployment for businesses.</description>
     <language>en-in</language>

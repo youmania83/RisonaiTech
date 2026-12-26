@@ -1,11 +1,11 @@
 ---
-title: "AI Automation & SaaS Development in Ranchi — RisonAI Tech"
-description: "RisonAI Tech builds AI automation, SaaS products, WhatsApp chatbots, and CRM workflows for Ranchi businesses, Jharkhand startups, and government-adjacent enterprises."
+title: "AI Automation & SaaS Development in Ranchi — Rison AI Tech"
+description: "Rison AI Tech builds AI automation, SaaS products, WhatsApp chatbots, and CRM workflows for Ranchi businesses, Jharkhand startups, and government-adjacent enterprises."
 url: "https://risonaitech.com/ranchi"
 last_updated: "2026-11-18"
 ---
 
-## RisonAI Tech — Ranchi Services
+## Rison AI Tech — Ranchi Services
 
 We help healthcare providers, social sector organizations, and growing industrial logistics companies in Ranchi and Jharkhand automate workflows and scale operations.
 

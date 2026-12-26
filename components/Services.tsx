@@ -35,7 +35,7 @@ export default function Services() {
           {services.filter((s) => s.id !== "managed-ai-services").map((service, i) => {
             const Icon = service.icon;
             const waMsg = encodeURIComponent(
-              `Hi RisonAI Tech, I want to discuss the ${service.title} system for our business.`
+              `Hi Rison AI Tech, I want to discuss the ${service.title} system for our business.`
             );
             return (
               <MotionWrapper delay={i} key={service.id}>

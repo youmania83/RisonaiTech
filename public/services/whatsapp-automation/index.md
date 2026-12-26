@@ -1,13 +1,13 @@
 ---
 title: "WhatsApp Automation — Lead Capture, Support, and CRM Workflows"
-description: "RisonAI Tech builds WhatsApp automation systems for lead capture, support, and CRM workflows. Official API setup, routing, and analytics included."
+description: "Rison AI Tech builds WhatsApp automation systems for lead capture, support, and CRM workflows. Official API setup, routing, and analytics included."
 url: "https://risonaitech.com/services/whatsapp-automation"
 last_updated: "2026-11-18"
 ---
 
 ## WhatsApp Automation
 
-RisonAI Tech implements intelligent WhatsApp automation systems for businesses that need faster response and better lead handling.
+Rison AI Tech implements intelligent WhatsApp automation systems for businesses that need faster response and better lead handling.
 
 ### What We Build
 - WhatsApp Business API automation setup

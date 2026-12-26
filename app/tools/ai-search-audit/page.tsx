@@ -8,16 +8,16 @@ const BASE_URL = "https://risonaitech.com";
 const PAGE_URL = `${BASE_URL}/tools/ai-search-audit`;
 
 export const metadata: Metadata = {
-  title: { absolute: "Free AI Search Ranking Audit | Check AI Visibility | RisonAI Tech" },
+  title: { absolute: "Free AI Search Ranking Audit | Check AI Visibility | Rison AI Tech" },
   description:
-    "Free AI search ranking audit by RisonAI Tech. Enter your URL or business name to see how ChatGPT, Perplexity, Claude, Gemini, and Google AI Overviews evaluate your brand.",
+    "Free AI search ranking audit by Rison AI Tech. Enter your URL or business name to see how ChatGPT, Perplexity, Claude, Gemini, and Google AI Overviews evaluate your brand.",
   alternates: { canonical: PAGE_URL },
   openGraph: {
-    title: "Free AI Search Ranking Audit — RisonAI Tech",
+    title: "Free AI Search Ranking Audit — Rison AI Tech",
     description:
       "Check your AI visibility score in seconds. See how ChatGPT, Perplexity, Claude and Gemini see your brand — and what to fix.",
     url: PAGE_URL,
-    siteName: "RisonAI Tech",
+    siteName: "Rison AI Tech",
     type: "website",
     locale: "en_IN",
     images: [
@@ -25,13 +25,13 @@ export const metadata: Metadata = {
         url: `${BASE_URL}/opengraph-image`,
         width: 1200,
         height: 630,
-        alt: "Free AI Search Ranking Audit by RisonAI Tech",
+        alt: "Free AI Search Ranking Audit by Rison AI Tech",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Free AI Search Ranking Audit — RisonAI Tech",
+    title: "Free AI Search Ranking Audit — Rison AI Tech",
     description:
       "Enter your URL or business name. Get your AI visibility score in seconds — free.",
     site: "@risonaitech",
@@ -89,7 +89,7 @@ const howToSchema = {
   "@type": "HowTo",
   name: "How to run an AI search ranking audit",
   description:
-    "Run a free AI visibility audit on RisonAI Tech to see how AI search engines rank your brand.",
+    "Run a free AI visibility audit on Rison AI Tech to see how AI search engines rank your brand.",
   totalTime: "PT30S",
   step: [
     {
@@ -130,7 +130,7 @@ const faqSchema = {
       name: "Is the AI visibility audit free?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Yes. The RisonAI Tech AI Search Ranking Audit is 100% free, requires no signup, and returns a score in seconds. We rate-limit to keep it fair.",
+        text: "Yes. The Rison AI Tech AI Search Ranking Audit is 100% free, requires no signup, and returns a score in seconds. We rate-limit to keep it fair.",
       },
     },
     {
@@ -159,10 +159,10 @@ const faqSchema = {
     },
     {
       "@type": "Question",
-      name: "Can RisonAI Tech help me improve my score?",
+      name: "Can Rison AI Tech help me improve my score?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Yes. RisonAI Tech offers AI Search Optimisation (GEO/AEO) engagements where we implement the audit’s recommendations — schema.org rollout, content restructuring, brand authority building and AI crawler enablement. Contact us for a scoped quote.",
+        text: "Yes. Rison AI Tech offers AI Search Optimisation (GEO/AEO) engagements where we implement the audit’s recommendations — schema.org rollout, content restructuring, brand authority building and AI crawler enablement. Contact us for a scoped quote.",
       },
     },
   ],
@@ -191,12 +191,12 @@ const articleSchema = {
   author: {
     "@type": "Organization",
     "@id": `${BASE_URL}/#organization`,
-    name: "RisonAI Tech",
+    name: "Rison AI Tech",
   },
   publisher: {
     "@type": "Organization",
     "@id": `${BASE_URL}/#organization`,
-    name: "RisonAI Tech",
+    name: "Rison AI Tech",
   },
   mainEntityOfPage: { "@type": "WebPage", "@id": PAGE_URL },
   inLanguage: "en-IN",
@@ -308,8 +308,8 @@ const visibleFaqs = [
     a: "Start with the highest-priority gaps: entity clarity, FAQ content, schema markup, llms.txt, and stronger direct-answer pages. Once the basics are in place, improve citations, third-party mentions, and supporting proof across the site.",
   },
   {
-    q: "Can RisonAI Tech fix the issues found in the audit?",
-    a: "Yes. RisonAI Tech offers GEO and AEO implementation for businesses that want help improving AI visibility through content restructuring, schema rollout, internal linking, entity optimization, and AI crawler readiness.",
+    q: "Can Rison AI Tech fix the issues found in the audit?",
+    a: "Yes. Rison AI Tech offers GEO and AEO implementation for businesses that want help improving AI visibility through content restructuring, schema rollout, internal linking, entity optimization, and AI crawler readiness.",
   },
 ];
 
@@ -585,14 +585,14 @@ export default function AiSearchAuditPage() {
               Want help implementing the recommendations?
             </h2>
             <p className="leading-relaxed">
-              RisonAI Tech builds AI Search Optimisation programs for Indian
+              Rison AI Tech builds AI Search Optimisation programs for Indian
               businesses — schema rollout, content restructuring, brand
               authority building, and llms.txt / AI crawler enablement.
               Engagements start at ₹40,000 for a 30-day sprint.
             </p>
             <div className="flex flex-wrap gap-3 pt-2">
               <Link href="/contact" className="btn-primary">
-                Talk to RisonAI Tech
+                Talk to Rison AI Tech
                 <ArrowRight size={14} />
               </Link>
               <Link

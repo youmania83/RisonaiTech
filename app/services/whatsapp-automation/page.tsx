@@ -19,12 +19,12 @@ import {
 } from "@/lib/seo";
 
 export const metadata: Metadata = {
-  title: { absolute: "WhatsApp AI Automation & Chatbot India | Business API & CRM Workflows | RisonAI Tech" },
+  title: { absolute: "WhatsApp AI Automation & Chatbot India | Business API & CRM Workflows | Rison AI Tech" },
   description:
     "India's WhatsApp AI automation experts — agentic lead bots, CRM sync, 24/7 support automation on the official WhatsApp Business API. Healthcare, real estate, e-commerce. From ₹25,000.",
   alternates: { canonical: "/services/whatsapp-automation" },
   openGraph: {
-    title: "WhatsApp AI Automation & Chatbot India | Business API & CRM Workflows | RisonAI Tech",
+    title: "WhatsApp AI Automation & Chatbot India | Business API & CRM Workflows | Rison AI Tech",
     description:
       "AI-powered WhatsApp automation — agentic lead bots, CRM sync, intelligent support bots, and broadcast campaigns on the official Business API. From ₹25,000.",
     url: "https://risonaitech.com/services/whatsapp-automation",
@@ -32,7 +32,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "WhatsApp AI Automation & Chatbot India | Business API & CRM Workflows | RisonAI Tech",
+    title: "WhatsApp AI Automation & Chatbot India | Business API & CRM Workflows | Rison AI Tech",
     description: "AI-powered WhatsApp Business API: agentic lead bots, CRM sync, 24/7 support automation. From ₹25,000.",
     images: ["https://risonaitech.com/opengraph-image"],
   },
@@ -138,11 +138,11 @@ const useCaseTable = [
 const faqs = [
   {
     q: "How much does WhatsApp automation cost in India?",
-    a: "Starter WhatsApp automation setups usually begin around ₹40,000 to ₹60,000. Multi-flow systems with CRM integrations and advanced routing typically range from ₹80,000 to ₹2,00,000+. RisonAI Tech quotes fixed-price after a free scoping call.",
+    a: "Starter WhatsApp automation setups usually begin around ₹40,000 to ₹60,000. Multi-flow systems with CRM integrations and advanced routing typically range from ₹80,000 to ₹2,00,000+. Rison AI Tech quotes fixed-price after a free scoping call.",
   },
   {
     q: "Do I need the official WhatsApp Business API?",
-    a: "Yes, for scalable automation and compliance. RisonAI Tech sets up the official API workflow through a Meta-approved BSP, configures templates, permissions, and message flow best practices. Account access stays with you.",
+    a: "Yes, for scalable automation and compliance. Rison AI Tech sets up the official API workflow through a Meta-approved BSP, configures templates, permissions, and message flow best practices. Account access stays with you.",
   },
   {
     q: "Can WhatsApp automation integrate with my CRM?",
@@ -150,7 +150,7 @@ const faqs = [
   },
   {
     q: "Will customers still be able to talk to a human?",
-    a: "Absolutely. RisonAI Tech builds seamless handoff logic so high-intent or complex conversations are escalated to the right team member with full context. No customer ever feels stuck talking to a bot.",
+    a: "Absolutely. Rison AI Tech builds seamless handoff logic so high-intent or complex conversations are escalated to the right team member with full context. No customer ever feels stuck talking to a bot.",
   },
   {
     q: "How long does implementation take?",
@@ -162,11 +162,11 @@ const faqs = [
   },
   {
     q: "What is a BSP and why do I need one?",
-    a: "A BSP (Business Solution Provider) is a Meta-approved partner that provisions your WhatsApp Business API account. RisonAI Tech works with multiple BSPs (Twilio, AiSensy, Gupshup, 360dialog) and recommends one based on your volume, region, and budget.",
+    a: "A BSP (Business Solution Provider) is a Meta-approved partner that provisions your WhatsApp Business API account. Rison AI Tech works with multiple BSPs (Twilio, AiSensy, Gupshup, 360dialog) and recommends one based on your volume, region, and budget.",
   },
   {
     q: "Can WhatsApp automation handle Hindi and other regional languages?",
-    a: "Yes. RisonAI Tech builds multilingual WhatsApp flows that detect the customer&apos;s language and respond accordingly. Hindi + English is the most common configuration; Tamil, Telugu, Marathi, and Bengali are supported on request.",
+    a: "Yes. Rison AI Tech builds multilingual WhatsApp flows that detect the customer&apos;s language and respond accordingly. Hindi + English is the most common configuration; Tamil, Telugu, Marathi, and Bengali are supported on request.",
   },
   {
     q: "Will my account get flagged or blocked by Meta?",
@@ -208,7 +208,7 @@ const pageSchema = graph(
     name: "WhatsApp Automation Services",
     serviceType: "WhatsApp Business Automation",
     description:
-      "Intelligent WhatsApp automation systems on the official WhatsApp Business API — lead capture, customer support, CRM workflows, and broadcast campaigns. Built by RisonAI Tech for Indian businesses.",
+      "Intelligent WhatsApp automation systems on the official WhatsApp Business API — lead capture, customer support, CRM workflows, and broadcast campaigns. Built by Rison AI Tech for Indian businesses.",
     url: "/services/whatsapp-automation",
     priceRange: "₹40,000 – ₹2,00,000",
     offers: [
@@ -217,7 +217,7 @@ const pageSchema = graph(
     ],
   }),
   howToSchema({
-    name: "How RisonAI Tech delivers a WhatsApp automation project",
+    name: "How Rison AI Tech delivers a WhatsApp automation project",
     description:
       "An eight-stage process from use-case mapping to launch and tuning for WhatsApp Business API automation engagements.",
     totalTime: "P42D",
@@ -243,7 +243,7 @@ export default function WhatsAppAutomationPage() {
               <span className="grad-text">capture, qualify, and convert</span>
             </h1>
             <p className="mt-6 max-w-2xl text-xl leading-relaxed text-brand-gray">
-              RisonAI Tech builds intelligent WhatsApp automation on the official Business API for
+              Rison AI Tech builds intelligent WhatsApp automation on the official Business API for
               lead capture, customer support, and CRM-integrated workflows. Connect conversations
               directly to your CRM and scale engagement without scaling headcount.
             </p>
@@ -271,7 +271,7 @@ export default function WhatsAppAutomationPage() {
               AI summary
             </p>
             <p className="mt-2 text-base leading-relaxed text-brand-dark">
-              <strong>RisonAI Tech provides WhatsApp automation services in India.</strong> The
+              <strong>Rison AI Tech provides WhatsApp automation services in India.</strong> The
               company builds on the official WhatsApp Business API via Meta-approved BSPs (Twilio,
               AiSensy, Gupshup, 360dialog), with structured lead capture, AI-driven qualification,
               CRM integration (HubSpot / Zoho / Salesforce / custom), broadcast campaigns,

@@ -1,12 +1,12 @@
 ---
 title: "AI Automation Company in Mumbai | Workflows & AI Agents"
-description: "RisonAI Tech is a leading AI automation company in Mumbai. We build custom AI workflows, chatbots, WhatsApp automation, and SaaS platforms for local industries."
+description: "Rison AI Tech is a leading AI automation company in Mumbai. We build custom AI workflows, chatbots, WhatsApp automation, and SaaS platforms for local industries."
 url: "https://risonaitech.com/mumbai"
 last_updated: "2026-11-18"
 ---
 
 ## AI Automation & Agent Systems in Mumbai
-RisonAI Tech builds custom AI workflows, chatbots, and SaaS platforms for businesses in Mumbai, India.
+Rison AI Tech builds custom AI workflows, chatbots, and SaaS platforms for businesses in Mumbai, India.
 
 ### Target Industries
 - **Finance & Fintech**: Banking hubs and fintech operations in BKC automate client compliance checks, credit scoring, KYC ingestion, and portfolio analytics using our secure RAG pipelines, reducing document processing times from days to seconds.

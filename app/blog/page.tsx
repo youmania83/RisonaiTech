@@ -4,13 +4,13 @@ import { ArrowRight, Calendar, Clock } from "lucide-react";
 import { breadcrumbSchema, graph } from "@/lib/seo";
 
 export const metadata: Metadata = {
-  title: { absolute: "AI Automation Blog — 2026 Guides & Architecture | RisonAI Tech" },
+  title: { absolute: "AI Automation Blog — 2026 Guides & Architecture | Rison AI Tech" },
   description:
     "2026 engineering guides on AI automation, autonomous agents, WhatsApp chatbots, voice AI, AI resume screening & GEO for businesses.",
   alternates: { canonical: "/blog" },
   authors: [{ name: "Yogesh Kumar Wadhwa", url: "https://risonaitech.com/about" }],
   openGraph: {
-    title: "AI Automation Blog — 2026 Guides on AI Agents, Chatbots & Workflows | RisonAI Tech",
+    title: "AI Automation Blog — 2026 Guides on AI Agents, Chatbots & Workflows | Rison AI Tech",
     description:
       "Practical guides on AI automation, agentic AI, WhatsApp chatbots, voice AI, and GEO optimization for Indian businesses.",
     url: "https://risonaitech.com/blog",
@@ -18,7 +18,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "AI Automation Blog 2026 | RisonAI Tech",
+    title: "AI Automation Blog 2026 | Rison AI Tech",
     description: "Practical guides on AI automation, agentic AI, WhatsApp chatbots, voice AI, and GEO for Indian businesses.",
     images: ["https://risonaitech.com/opengraph-image"],
   },
@@ -328,13 +328,13 @@ const jsonLd = graph(
   {
     "@type": "CollectionPage",
     "@id": "https://risonaitech.com/blog/#collection",
-    name: "RisonAI Tech Blog — AI Automation, Agentic AI & GEO Guides",
+    name: "Rison AI Tech Blog — AI Automation, Agentic AI & GEO Guides",
     url: "https://risonaitech.com/blog",
     description:
       "Practical 2026 guides on AI automation, agentic AI agents, WhatsApp chatbots, voice AI, AI resume screening, and GEO optimization — written by engineers who ship production AI systems for Indian businesses.",
     publisher: {
       "@type": "Organization",
-      name: "RisonAI Tech",
+      name: "Rison AI Tech",
       url: "https://risonaitech.com",
     },
   },

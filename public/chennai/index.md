@@ -1,12 +1,12 @@
 ---
 title: "AI Automation Company in Chennai | Workflows & AI Agents"
-description: "RisonAI Tech is a leading AI automation company in Chennai. We build custom AI workflows, chatbots, WhatsApp automation, and SaaS platforms for local industries."
+description: "Rison AI Tech is a leading AI automation company in Chennai. We build custom AI workflows, chatbots, WhatsApp automation, and SaaS platforms for local industries."
 url: "https://risonaitech.com/chennai"
 last_updated: "2026-11-18"
 ---
 
 ## AI Automation & Agent Systems in Chennai
-RisonAI Tech builds custom AI workflows, chatbots, and SaaS platforms for businesses in Chennai, India.
+Rison AI Tech builds custom AI workflows, chatbots, and SaaS platforms for businesses in Chennai, India.
 
 ### Target Industries
 - **IT & SaaS Startups**: SaaS startups on OMR and Tidel Park automate support tickets, customer success workflows, and developer documentation search.

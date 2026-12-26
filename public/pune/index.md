@@ -1,12 +1,12 @@
 ---
 title: "AI Automation Company in Pune | Workflows & AI Agents"
-description: "RisonAI Tech is a leading AI automation company in Pune. We build custom AI workflows, chatbots, WhatsApp automation, and SaaS platforms for local industries."
+description: "Rison AI Tech is a leading AI automation company in Pune. We build custom AI workflows, chatbots, WhatsApp automation, and SaaS platforms for local industries."
 url: "https://risonaitech.com/pune"
 last_updated: "2026-11-18"
 ---
 
 ## AI Automation & Agent Systems in Pune
-RisonAI Tech builds custom AI workflows, chatbots, and SaaS platforms for businesses in Pune, India.
+Rison AI Tech builds custom AI workflows, chatbots, and SaaS platforms for businesses in Pune, India.
 
 ### Target Industries
 - **IT & SaaS Startups**: Software developers in Hinjawadi and Baner automate client onboarding, support ticket triage, and developer documentation searches.

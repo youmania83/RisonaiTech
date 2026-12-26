@@ -5,7 +5,7 @@ import { ShieldCheck, Scale, FileText, CheckCircle2 } from "lucide-react";
 export const metadata: Metadata = {
   title: "Terms of Service",
   description:
-    "Terms of service for RisonAI Tech covering enterprise AI solutions, automation engineering, consulting engagements, and website usage.",
+    "Terms of service for Rison AI Tech covering enterprise AI solutions, automation engineering, consulting engagements, and website usage.",
   alternates: { canonical: "/terms" },
 };
 
@@ -16,7 +16,7 @@ const termsSections = [
     content: (
       <>
         <p>
-          These Terms of Service (&ldquo;Terms&rdquo;) constitute a legally binding agreement between you (&ldquo;Client&rdquo;, &ldquo;User&rdquo;, or &ldquo;you&rdquo;) and <strong>RisonAI Tech</strong> (&ldquo;Company&rdquo;, &ldquo;we&rdquo;, &ldquo;us&rdquo;, or &ldquo;our&rdquo;), a registered entity in India (GSTIN: <strong>06CDBPS8926D2ZE</strong>), operating from 196, Ground Floor, New RK Puram, Panipat, Haryana 132103, India.
+          These Terms of Service (&ldquo;Terms&rdquo;) constitute a legally binding agreement between you (&ldquo;Client&rdquo;, &ldquo;User&rdquo;, or &ldquo;you&rdquo;) and <strong>Rison AI Tech</strong> (&ldquo;Company&rdquo;, &ldquo;we&rdquo;, &ldquo;us&rdquo;, or &ldquo;our&rdquo;), a registered entity in India (GSTIN: <strong>06CDBPS8926D2ZE</strong>), operating from 196, Ground Floor, New RK Puram, Panipat, Haryana 132103, India.
         </p>
         <p className="mt-3">
           By accessing or using our website (<strong>risonaitech.com</strong>), engaging our enterprise AI services, or utilizing our diagnostic AI tools, you agree to be bound by these Terms. If you are entering into these Terms on behalf of an entity, you represent that you have legal authority to bind that entity.

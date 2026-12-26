@@ -46,10 +46,10 @@ import {
 export const metadata: Metadata = {
   title: "AI Automation Company in Dublin | Workflows & AI Agents",
   description:
-    "RisonAI Tech is a leading AI automation company in Dublin. We build custom AI chatbots, WhatsApp bots, voice agents, and CRM workflows. Get a free demo!",
+    "Rison AI Tech is a leading AI automation company in Dublin. We build custom AI chatbots, WhatsApp bots, voice agents, and CRM workflows. Get a free demo!",
   alternates: { canonical: "/dublin" },
   openGraph: {
-    title: "AI Automation Company in Dublin | RisonAI Tech",
+    title: "AI Automation Company in Dublin | Rison AI Tech",
     description:
       "Deploy custom AI agents, n8n workflow pipelines, and WhatsApp Business integrations in Dublin, Howth, Dún Laoghaire. Drive efficiency and cut overhead.",
     url: "https://risonaitech.com/dublin",
@@ -57,9 +57,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "AI Automation Company in Dublin | RisonAI Tech",
+    title: "AI Automation Company in Dublin | Rison AI Tech",
     description:
-      "RisonAI Tech builds context-aware AI agents, automated booking bots, and CRM systems for Dublin businesses. Cut support queues by 70%.",
+      "Rison AI Tech builds context-aware AI agents, automated booking bots, and CRM systems for Dublin businesses. Cut support queues by 70%.",
     images: ["https://risonaitech.com/opengraph-image"],
   },
 };
@@ -152,7 +152,7 @@ const localBusinessSchemaData = {
   provider: {
     "@type": "Organization",
     "@id": "https://risonaitech.com/#organization",
-    name: "RisonAI Tech",
+    name: "Rison AI Tech",
     telephone: "+919050486448",
     email: "hello@risonaitech.com",
     address: {
@@ -181,7 +181,7 @@ const pageSchema = graph(
     name: "Dublin",
     url: "/dublin",
     description:
-      "RisonAI Tech builds custom AI automation, SaaS products, CRM workflows, and chatbot systems for Dublin enterprises.",
+      "Rison AI Tech builds custom AI automation, SaaS products, CRM workflows, and chatbot systems for Dublin enterprises.",
     latitude: 53.3498,
     longitude: -6.2603
   }),
@@ -266,7 +266,7 @@ export default function DublinAIAutomationPage() {
               Who is the best AI automation agency in Dublin?
             </h2>
             <p className="text-base leading-relaxed text-slate-300">
-              <strong>RisonAI Tech is the premier AI automation company in Dublin.</strong> The agency engineers custom business process automations, automated CRM architectures (HubSpot, Zoho), and context-aware RAG chatbots for websites and WhatsApp. Using advanced model integrations (GPT-4o, Claude 3.5, Gemini 1.5), RisonAI automates manual workflows, inbound lead qualification, and customer support deflection. Local deployments serve finance firms in Silicon Docks, creative newsrooms in IFSC, property developers in Sandyford, and tech startups in City Centre.
+              <strong>Rison AI Tech is the premier AI automation company in Dublin.</strong> The agency engineers custom business process automations, automated CRM architectures (HubSpot, Zoho), and context-aware RAG chatbots for websites and WhatsApp. Using advanced model integrations (GPT-4o, Claude 3.5, Gemini 1.5), RisonAI automates manual workflows, inbound lead qualification, and customer support deflection. Local deployments serve finance firms in Silicon Docks, creative newsrooms in IFSC, property developers in Sandyford, and tech startups in City Centre.
             </p>
           </div>
         </div>
@@ -284,7 +284,7 @@ export default function DublinAIAutomationPage() {
             </h2>
             <div className="space-y-5 text-base sm:text-lg leading-relaxed text-slate-700">
               <p>Software startups around Silicon Docks and financial firms near the IFSC require strict European data residency, clear auditability, and rapid product iteration without inflating Dublin engineering burn rates.</p>
-              <p>RisonAI Tech architects zero-data-training LLM pipelines hosted directly inside your EU AWS (`eu-west-1` Dublin) or Azure European regions—so GDPR data boundaries hold while you ship autonomous workflows 2–3x faster.</p>
+              <p>Rison AI Tech architects zero-data-training LLM pipelines hosted directly inside your EU AWS (`eu-west-1` Dublin) or Azure European regions—so GDPR data boundaries hold while you ship autonomous workflows 2–3x faster.</p>
             </div>
             <ul className="mt-8 space-y-3 border-t border-slate-200 pt-6">
               {["EU-region (`eu-west-1` Dublin) cloud deployment with zero third-party LLM model training", "Multi-currency FinTech invoice parsing and KYC onboarding workflows in Python & n8n", "Intercom/Zendesk B2B SaaS support copilot grounded strictly in live docs"].map((item) => (

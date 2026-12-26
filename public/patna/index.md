@@ -1,11 +1,11 @@
 ---
-title: "AI Automation & SaaS Development in Patna — RisonAI Tech"
-description: "RisonAI Tech builds AI automation, SaaS products, WhatsApp chatbots, and CRM systems for Patna businesses, Bihar startups, and education-sector enterprises."
+title: "AI Automation & SaaS Development in Patna — Rison AI Tech"
+description: "Rison AI Tech builds AI automation, SaaS products, WhatsApp chatbots, and CRM systems for Patna businesses, Bihar startups, and education-sector enterprises."
 url: "https://risonaitech.com/patna"
 last_updated: "2026-11-18"
 ---
 
-## RisonAI Tech — Patna Services
+## Rison AI Tech — Patna Services
 
 We build custom LMS platforms, doubt-resolution bots, patient booking integrations, and agricultural marketplace portals for Patna, Bihar startups and coaching corridors.
 

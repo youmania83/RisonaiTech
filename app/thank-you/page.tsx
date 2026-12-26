@@ -38,7 +38,7 @@ export default function ThankYouPage() {
   const isConsultation = type === "consultation";
 
   // Formulate the WhatsApp URL
-  const waPrefix = isConsultation ? "Hi Risonai Tech, I've requested a 30-min strategy session!" : "Hi Risonai Tech!";
+  const waPrefix = isConsultation ? "Hi Rison AI Tech, I've requested a 30-min strategy session!" : "Hi Rison AI Tech!";
   const waMessage = `${waPrefix}\nName: ${name}\nPhone: ${phone}\nMessage: ${message}`;
   const whatsappUrl = `https://wa.me/919050486448?text=${encodeURIComponent(waMessage)}`;
 

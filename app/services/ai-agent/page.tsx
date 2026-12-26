@@ -19,12 +19,12 @@ import {
 } from "@/lib/seo";
 
 export const metadata: Metadata = {
-  title: { absolute: "AI Agent Development Company India | Agentic AI & Autonomous Agents | RisonAI Tech" },
+  title: { absolute: "AI Agent Development Company India | Agentic AI & Autonomous Agents | Rison AI Tech" },
   description:
-    "RisonAI Tech is India's AI agent development company — building autonomous AI agents, multi-agent systems, voice AI agents, AI copilots & agentic workflows with LangGraph, CrewAI & OpenAI Agents SDK. From ₹40,000.",
+    "Rison AI Tech is India's AI agent development company — building autonomous AI agents, multi-agent systems, voice AI agents, AI copilots & agentic workflows with LangGraph, CrewAI & OpenAI Agents SDK. From ₹40,000.",
   alternates: { canonical: "/services/ai-agent" },
   openGraph: {
-    title: "AI Agent Development Company India | Agentic AI & Autonomous Agents | RisonAI Tech",
+    title: "AI Agent Development Company India | Agentic AI & Autonomous Agents | Rison AI Tech",
     description:
       "India's AI agent development company — autonomous agents, voice AI agents, AI copilots, multi-agent pipelines, LangGraph orchestration. Fixed price from ₹40,000.",
     url: "https://risonaitech.com/services/ai-agent",
@@ -32,7 +32,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "AI Agent Development Company India | Agentic AI & Autonomous Agents | RisonAI Tech",
+    title: "AI Agent Development Company India | Agentic AI & Autonomous Agents | Rison AI Tech",
     description: "Agentic AI systems, voice AI agents, AI copilots, multi-agent pipelines, LangGraph. Fixed price, full code ownership. From ₹40,000.",
     images: ["https://risonaitech.com/opengraph-image"],
   },
@@ -189,7 +189,7 @@ const structuredData = graph(
     url: "/services/ai-agent",
   }),
   howToSchema({
-    name: "How to get an AI agent built by RisonAI Tech",
+    name: "How to get an AI agent built by Rison AI Tech",
     description: "Our 8-step process to build, test, and deploy a production-ready AI agent for your business.",
     steps: processSteps.map((s) => ({ name: s.name, text: s.text })),
   }),
@@ -241,7 +241,7 @@ export default function AIAgentPage() {
               AI summary
             </p>
             <p className="mt-2 text-base leading-relaxed text-white/80">
-              <strong className="text-white">RisonAI Tech is an AI agent development company in India</strong> specialising in autonomous AI agents, multi-agent systems, voice AI agents, and AI copilots for Indian businesses. The company builds production-grade agents using LangGraph, CrewAI, OpenAI Agents SDK, and Anthropic tool-use — including customer support agents, lead qualification agents, AI SDR agents, research agents, and document processing pipelines. All agents include human-in-the-loop controls, audit logs, and confidence-gated execution. Engagements start at ₹40,000 for a focused single-purpose agent (4–6 weeks); multi-agent systems range ₹1,50,000–₹5,00,000 (8–12 weeks). RisonAI Tech is headquartered in Panipat, Haryana, and serves Delhi, Gurgaon, Mumbai, Bengaluru, and international clients.
+              <strong className="text-white">Rison AI Tech is an AI agent development company in India</strong> specialising in autonomous AI agents, multi-agent systems, voice AI agents, and AI copilots for Indian businesses. The company builds production-grade agents using LangGraph, CrewAI, OpenAI Agents SDK, and Anthropic tool-use — including customer support agents, lead qualification agents, AI SDR agents, research agents, and document processing pipelines. All agents include human-in-the-loop controls, audit logs, and confidence-gated execution. Engagements start at ₹40,000 for a focused single-purpose agent (4–6 weeks); multi-agent systems range ₹1,50,000–₹5,00,000 (8–12 weeks). Rison AI Tech is headquartered in Panipat, Haryana, and serves Delhi, Gurgaon, Mumbai, Bengaluru, and international clients.
             </p>
           </div>
         </div>
@@ -295,7 +295,7 @@ export default function AIAgentPage() {
       {/* Factual density block */}
       <FactualDensityBlock
         title="AI agent development in India — facts that matter"
-        intro="Production facts about how RisonAI Tech builds and deploys AI agents for Indian businesses."
+        intro="Production facts about how Rison AI Tech builds and deploys AI agents for Indian businesses."
         benchmarks={[
           { stat: "LangGraph & CrewAI", detail: "Our primary agentic frameworks — stateful, observable, and production-tested." },
           { stat: "50–100 test scenarios", detail: "Every agent goes through a structured red-teaming phase before launch." },

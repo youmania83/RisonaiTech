@@ -8,13 +8,13 @@ import { products } from "@/lib/constants";
 import CTA from "@/components/CTA";
 
 export const metadata: Metadata = {
-  title: { absolute: "Our Products — DocBooking & Expreality | RisonAI Tech" },
+  title: { absolute: "Our Products — DocBooking & Expreality | Rison AI Tech" },
   description:
-    "DocBooking (AI clinic management SaaS) and Expreality (real estate intelligence platform) engineered and shipped in-house by RisonAI Tech.",
+    "DocBooking (AI clinic management SaaS) and Expreality (real estate intelligence platform) engineered and shipped in-house by Rison AI Tech.",
   alternates: { canonical: "/products" },
   authors: [{ name: "Yogesh Kumar Wadhwa", url: "https://risonaitech.com/about" }],
   openGraph: {
-    title: "Products | RisonAI Tech — DocBooking & Expreality",
+    title: "Products | Rison AI Tech — DocBooking & Expreality",
     description:
       "In-house products we designed, engineered, and launched — demonstrating what we build for clients.",
     url: "https://risonaitech.com/products",
@@ -22,7 +22,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Products | RisonAI Tech — DocBooking & Expreality",
+    title: "Products | Rison AI Tech — DocBooking & Expreality",
     description: "DocBooking (AI clinic SaaS) + Expreality (property intelligence). Built in-house, shipped to production.",
     images: ["https://risonaitech.com/opengraph-image"],
   },
@@ -39,11 +39,11 @@ const productsSchema = {
       operatingSystem: "Web",
       url: "https://docbooking.in",
       description:
-        "AI healthcare clinic booking, patient intake, and WhatsApp follow-up SaaS platform engineered in-house by RisonAI Tech.",
+        "AI healthcare clinic booking, patient intake, and WhatsApp follow-up SaaS platform engineered in-house by Rison AI Tech.",
       creator: {
         "@type": "Organization",
         "@id": "https://risonaitech.com/#organization",
-        name: "RisonAI Tech",
+        name: "Rison AI Tech",
       },
     },
     {
@@ -58,7 +58,7 @@ const productsSchema = {
       creator: {
         "@type": "Organization",
         "@id": "https://risonaitech.com/#organization",
-        name: "RisonAI Tech",
+        name: "Rison AI Tech",
       },
     },
   ],
@@ -181,7 +181,7 @@ export default function ProductsPage() {
               How Our Production Platforms Prove Client Delivery
             </h2>
             <p className="mt-3 text-sm leading-relaxed text-white/65">
-              Rather than building speculative prototypes, RisonAI Tech runs commercial SaaS platforms in production before adapting the underlying architecture for enterprise clients. Every client platform inherits battle-tested patterns for authentication, multi-tenant data isolation, webhook reliability, WhatsApp Business API messaging, and LLM retrieval guardrails.
+              Rather than building speculative prototypes, Rison AI Tech runs commercial SaaS platforms in production before adapting the underlying architecture for enterprise clients. Every client platform inherits battle-tested patterns for authentication, multi-tenant data isolation, webhook reliability, WhatsApp Business API messaging, and LLM retrieval guardrails.
             </p>
             <div className="mt-8 grid gap-6 md:grid-cols-2">
               <div className="rounded-xl border border-white/10 bg-white/5 p-6">

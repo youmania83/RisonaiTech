@@ -1,11 +1,11 @@
 ---
-title: "AI and SaaS Development Across India — RisonAI Tech"
-description: "RisonAI Tech is a remote-first AI and SaaS development company serving clients across 18+ cities in India."
+title: "AI and SaaS Development Across India — Rison AI Tech"
+description: "Rison AI Tech is a remote-first AI and SaaS development company serving clients across 18+ cities in India."
 url: "https://risonaitech.com/locations/india"
 last_updated: "2026-11-18"
 ---
 
-## RisonAI Tech — Across India
+## Rison AI Tech — Across India
 
 Remote-first product engineering company serving clients in Delhi, Gurgaon, Mumbai, Bengaluru, Pune, Hyderabad and 12+ other cities.
 

@@ -5,7 +5,7 @@ import { ShieldCheck, UserCheck, RefreshCw, FileText, Mail, Phone, MapPin, Alert
 export const metadata: Metadata = {
   title: "DPDP Compliance & Data Protection",
   description:
-    "Data Principal rights under India's DPDP Act, 2023 and DPDP Rules, 2025. Submit access, correction, erasure, or grievance requests to RisonAI Tech.",
+    "Data Principal rights under India's DPDP Act, 2023 and DPDP Rules, 2025. Submit access, correction, erasure, or grievance requests to Rison AI Tech.",
   alternates: { canonical: "/data-protection" },
 };
 
@@ -24,7 +24,7 @@ export default function DataProtectionPage() {
         "@type": "WebPage",
         "@id": "https://risonaitech.com/data-protection#webpage",
         url: "https://risonaitech.com/data-protection",
-        name: "DPDP Compliance & Data Protection Rights | RisonAI Tech",
+        name: "DPDP Compliance & Data Protection Rights | Rison AI Tech",
         description: "Official Data Principal rights, grievance redressal framework, and privacy procedures under India's Digital Personal Data Protection Act, 2023.",
       },
     ],
@@ -202,7 +202,7 @@ export default function DataProtectionPage() {
               <div className="rounded-xl border border-slate-200 bg-slate-50 p-5 text-sm text-slate-700">
                 <p className="font-semibold text-[#0F172A] text-base">Grievance Redressal Contact</p>
                 <p className="text-slate-600 mt-1">Contact Person: <strong>Yogesh Kumar Wadhwa</strong> (Founder &amp; Lead Engineer)</p>
-                <p className="text-slate-600 mt-0.5">Entity: RisonAI Tech (GSTIN: 06CDBPS8926D2ZE)</p>
+                <p className="text-slate-600 mt-0.5">Entity: Rison AI Tech (GSTIN: 06CDBPS8926D2ZE)</p>
                 <div className="mt-3 space-y-2 text-slate-600">
                   <p className="flex items-center gap-2">
                     <MapPin size={14} className="text-slate-400 shrink-0" />

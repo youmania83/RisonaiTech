@@ -21,7 +21,7 @@ import HumanVsAi from "@/components/HumanVsAi";
 import ManagedAiServices from "@/components/ManagedAiServices";
 
 export const metadata: Metadata = {
-  title: "RisonAI Tech | AI Automation Agency & Agentic AI Systems India",
+  title: "Rison AI Tech | AI Automation Agency & Agentic AI Systems India",
   description:
     "India's AI automation agency. We engineer autonomous AI agents, voice AI callers, WhatsApp automation & custom CRM workflows. 40+ systems shipped. Fixed-price sprints.",
   alternates: { canonical: "/" },

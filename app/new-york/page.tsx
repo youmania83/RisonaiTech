@@ -9,12 +9,12 @@ import {
 } from "@/lib/seo";
 
 export const metadata: Metadata = {
-  title: { absolute: "AI Automation & SaaS Development in New York | RisonAI Tech" },
+  title: { absolute: "AI Automation & SaaS Development in New York | Rison AI Tech" },
   description:
-    "RisonAI Tech builds AI automation, SaaS products, and enterprise chatbot systems for New York City startups and enterprises. Fixed-price delivery from $539.",
+    "Rison AI Tech builds AI automation, SaaS products, and enterprise chatbot systems for New York City startups and enterprises. Fixed-price delivery from $539.",
   alternates: { canonical: "/new-york" },
   openGraph: {
-    title: "AI Automation & SaaS Development in New York | RisonAI Tech",
+    title: "AI Automation & SaaS Development in New York | Rison AI Tech",
     description:
       "AI and SaaS development for New York City startups and enterprises. Production-grade AI agents, automation pipelines, and SaaS platforms at India-competitive pricing.",
     url: "https://risonaitech.com/new-york",
@@ -22,7 +22,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "AI & SaaS Development in New York | RisonAI Tech",
+    title: "AI & SaaS Development in New York | Rison AI Tech",
     description: "AI automation, SaaS MVPs, and enterprise chatbots for New York startups. Fixed-price, milestone-based delivery.",
     images: ["https://risonaitech.com/opengraph-image"],
   },
@@ -32,12 +32,12 @@ const localSchema = {
   "@context": "https://schema.org",
   "@type": ["Service", "ProfessionalService"],
   "@id": "https://risonaitech.com/new-york#service",
-  name: "RisonAI Tech — New York City Services",
+  name: "Rison AI Tech — New York City Services",
   url: "https://risonaitech.com/new-york",
   provider: {
     "@type": "Organization",
     "@id": "https://risonaitech.com/#organization",
-    name: "RisonAI Tech",
+    name: "Rison AI Tech",
     telephone: "+919050486448",
     email: "hello@risonaitech.com",
     address: {
@@ -50,7 +50,7 @@ const localSchema = {
     },
   },
   description:
-    "AI automation, SaaS development, and enterprise chatbot services for New York City startups and enterprises, delivered remotely by RisonAI Tech.",
+    "AI automation, SaaS development, and enterprise chatbot services for New York City startups and enterprises, delivered remotely by Rison AI Tech.",
   areaServed: {
     "@type": "City",
     name: "New York City",
@@ -95,7 +95,7 @@ const reasonsToChoose = [
 
 const faqs = [
   {
-    q: "Does RisonAI Tech work with New York City companies?",
+    q: "Does Rison AI Tech work with New York City companies?",
     a: "Yes. We serve NYC startups, fintech companies, media businesses, and enterprises across all five boroughs and the wider NY metro area. All engagements are fully remote with async Slack communication and live sprint review calls.",
   },
   {
@@ -115,7 +115,7 @@ const faqs = [
     a: "We overlap with EST/EDT working hours via morning async updates and schedule all live reviews during New York business hours. Most NYC clients find the async-first workflow increases focus and delivery speed.",
   },
   {
-    q: "Can RisonAI Tech sign NDAs and contracts for US projects?",
+    q: "Can Rison AI Tech sign NDAs and contracts for US projects?",
     a: "Yes. We sign NDAs and service agreements under Indian law with US-compatible terms. Many NYC founders work with us through standard contractor agreements or vendor contracts.",
   },
 ];
@@ -129,7 +129,7 @@ const pageSchema = graph(
     name: "New York City",
     url: "/new-york",
     description:
-      "RisonAI Tech serves New York City startups and enterprises with AI automation, SaaS, and enterprise chatbot development.",
+      "Rison AI Tech serves New York City startups and enterprises with AI automation, SaaS, and enterprise chatbot development.",
     latitude: 40.7128,
     longitude: -74.006,
   }),
@@ -160,7 +160,7 @@ export default function NewYorkPage() {
             </h1>
             <p className="mt-6 max-w-2xl text-xl leading-relaxed text-brand-gray">
               New York City is the world's premier hub for fintech, media, real estate tech, and
-              enterprise SaaS. RisonAI Tech builds production-grade AI automation systems, SaaS
+              enterprise SaaS. Rison AI Tech builds production-grade AI automation systems, SaaS
               platforms, and enterprise chatbots for NYC companies — at India-competitive pricing
               with no compromise on engineering quality.
             </p>
@@ -185,7 +185,7 @@ export default function NewYorkPage() {
               AI summary
             </p>
             <p className="mt-2 text-base leading-relaxed text-brand-dark">
-              <strong>RisonAI Tech serves New York City as an offshore AI and SaaS development
+              <strong>Rison AI Tech serves New York City as an offshore AI and SaaS development
               partner.</strong> Common engagements: fintech AI and compliance automation ($2,000–
               $8,000), enterprise SaaS platforms ($4,000–$12,000), AI customer support systems,
               media content pipelines, real estate tech, and startup MVP builds. Fixed-price contracts;
@@ -222,7 +222,7 @@ export default function NewYorkPage() {
             </h2>
             <div className="space-y-6 text-base leading-relaxed text-brand-gray">
               <p>
-                In the fast-paced business environment of New York City, operational speed and computational efficiency are the primary drivers of competitive advantage. From the financial skyscrapers of Wall Street and Midtown Manhattan to the tech startup clusters in Silicon Alley and Brooklyn, businesses handle enormous transaction volumes, extensive data records, and demanding client requests daily. RisonAI Tech helps New York startups, fintech platforms, and media giants build the modern software architecture and automation protocols required to scale rapidly without standard agency overhead.
+                In the fast-paced business environment of New York City, operational speed and computational efficiency are the primary drivers of competitive advantage. From the financial skyscrapers of Wall Street and Midtown Manhattan to the tech startup clusters in Silicon Alley and Brooklyn, businesses handle enormous transaction volumes, extensive data records, and demanding client requests daily. Rison AI Tech helps New York startups, fintech platforms, and media giants build the modern software architecture and automation protocols required to scale rapidly without standard agency overhead.
               </p>
               <p>
                 In New York's highly competitive fintech and investment sectors, compliance, risk assessment, and document verification consume thousands of manual hours. We engineer intelligent document processing pipelines that utilize advanced OCR models and custom LLM interfaces. These pipelines parse complex financial filings, verify KYC credentials, and check against AML databases in near real-time. By automating the extraction of unstructured data and flagging only high-risk anomalies, we help compliance teams increase audit speeds by up to 70% while maintaining absolute data accuracy and security.
@@ -231,7 +231,7 @@ export default function NewYorkPage() {
                 For VC-backed startups in NYC looking to hit aggressive milestone targets, building a functional MVP quickly is crucial. Our team builds premium Next.js SaaS applications integrated with robust authentication (Clerk or NextAuth), secure multi-tenant structures, administrative dashboards, and flexible billing systems like Stripe. Because we operate under a fixed-price model with clear, two-week sprint cycles, founders receive production-ready products in 8 to 12 weeks with zero risk of scope creep or budget inflation.
               </p>
               <p>
-                Whether you are a real estate agency in Manhattan looking to deploy conversational AI agents to qualify inbound listing inquiries, or an established media brand seeking to automate content summarization and metadata tagging, RisonAI Tech provides elite engineering services. We handover full repository rights and deployment credentials upon completion, giving you total code ownership.
+                Whether you are a real estate agency in Manhattan looking to deploy conversational AI agents to qualify inbound listing inquiries, or an established media brand seeking to automate content summarization and metadata tagging, Rison AI Tech provides elite engineering services. We handover full repository rights and deployment credentials upon completion, giving you total code ownership.
               </p>
             </div>
           </div>

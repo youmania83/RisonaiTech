@@ -1,6 +1,6 @@
 ---
-title: "Privacy Policy | Risonai Tech"
-description: "Privacy policy for Risonai Tech. Learn how we collect, use, store, and protect your personal data when you visit risonaitech.com or use our services."
+title: "Privacy Policy | Rison AI Tech"
+description: "Privacy policy for Rison AI Tech. Learn how we collect, use, store, and protect your personal data when you visit risonaitech.com or use our services."
 url: "https://risonaitech.com/privacy"
 last_updated: "2026-11-18"
 ---

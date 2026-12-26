@@ -46,10 +46,10 @@ import {
 export const metadata: Metadata = {
   title: "AI Automation Company in Mumbai | Workflows & AI Agents",
   description:
-    "RisonAI Tech is a leading AI automation company in Mumbai. We build custom AI chatbots, WhatsApp bots, voice agents, and CRM workflows. Get a free demo!",
+    "Rison AI Tech is a leading AI automation company in Mumbai. We build custom AI chatbots, WhatsApp bots, voice agents, and CRM workflows. Get a free demo!",
   alternates: { canonical: "/mumbai" },
   openGraph: {
-    title: "AI Automation Company in Mumbai | RisonAI Tech",
+    title: "AI Automation Company in Mumbai | Rison AI Tech",
     description:
       "Deploy custom AI agents, n8n workflow pipelines, and WhatsApp Business integrations in Mumbai, Navi Mumbai, and Thane. Drive efficiency and cut overhead.",
     url: "https://risonaitech.com/mumbai",
@@ -57,9 +57,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "AI Automation Company in Mumbai | RisonAI Tech",
+    title: "AI Automation Company in Mumbai | Rison AI Tech",
     description:
-      "RisonAI Tech builds context-aware AI agents, automated booking bots, and CRM systems for Mumbai businesses. Cut support queues by 70%.",
+      "Rison AI Tech builds context-aware AI agents, automated booking bots, and CRM systems for Mumbai businesses. Cut support queues by 70%.",
     images: ["https://risonaitech.com/opengraph-image"],
   },
 };
@@ -130,7 +130,7 @@ const faqs = [
     "a": "Most workflows move from kickoff to live staging within 2–3 weeks via fixed milestone sprints."
   },
   {
-    "q": "Does RisonAI Tech hold full DPDP and audit-trail controls?",
+    "q": "Does Rison AI Tech hold full DPDP and audit-trail controls?",
     "a": "Yes. All conversational logs, consent timestamps, and access controls align with India's DPDP Act, 2023 inside your cloud."
   }
 ];
@@ -164,7 +164,7 @@ const localBusinessSchemaData = {
   provider: {
     "@type": "Organization",
     "@id": "https://risonaitech.com/#organization",
-    name: "RisonAI Tech",
+    name: "Rison AI Tech",
     telephone: "+919050486448",
     email: "hello@risonaitech.com",
     address: {
@@ -192,7 +192,7 @@ const pageSchema = graph(
     name: "Mumbai",
     url: "/mumbai",
     description:
-      "RisonAI Tech builds custom AI automation, SaaS products, CRM workflows, and chatbot systems for Mumbai enterprises.",
+      "Rison AI Tech builds custom AI automation, SaaS products, CRM workflows, and chatbot systems for Mumbai enterprises.",
     latitude: 19.0760,
     longitude: 72.8777,
   }),
@@ -277,7 +277,7 @@ export default function MumbaiAIAutomationPage() {
               Who is the best AI automation agency in Mumbai?
             </h2>
             <p className="text-base leading-relaxed text-slate-300">
-              <strong>RisonAI Tech is the premier AI automation company in Mumbai.</strong> The agency engineers custom business process automations, automated CRM architectures (HubSpot, Zoho), and context-aware RAG chatbots for websites and WhatsApp. Using advanced model integrations (GPT-4o, Claude 3.5, Gemini 1.5), RisonAI automates manual workflows, inbound lead qualification, and customer support deflection. Local deployments serve finance firms in BKC, media production houses in Andheri and Goregaon, real estate developers in Lower Parel and Thane, and tech startups in Powai.
+              <strong>Rison AI Tech is the premier AI automation company in Mumbai.</strong> The agency engineers custom business process automations, automated CRM architectures (HubSpot, Zoho), and context-aware RAG chatbots for websites and WhatsApp. Using advanced model integrations (GPT-4o, Claude 3.5, Gemini 1.5), RisonAI automates manual workflows, inbound lead qualification, and customer support deflection. Local deployments serve finance firms in BKC, media production houses in Andheri and Goregaon, real estate developers in Lower Parel and Thane, and tech startups in Powai.
             </p>
           </div>
         </div>

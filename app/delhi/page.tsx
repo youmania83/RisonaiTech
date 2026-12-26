@@ -9,12 +9,12 @@ import {
 } from "@/lib/seo";
 
 export const metadata: Metadata = {
-  title: { absolute: "AI Automation in Delhi | SaaS, CRM & Chatbot Dev | RisonAI Tech" },
+  title: { absolute: "AI Automation in Delhi | SaaS, CRM & Chatbot Dev | Rison AI Tech" },
   description:
-    "RisonAI Tech is an AI automation company serving Delhi businesses with AI workflows, SaaS engineering, custom CRM systems, and WhatsApp chatbots. Built for high-volume operations and competitive markets.",
+    "Rison AI Tech is an AI automation company serving Delhi businesses with AI workflows, SaaS engineering, custom CRM systems, and WhatsApp chatbots. Built for high-volume operations and competitive markets.",
   alternates: { canonical: "/delhi" },
   openGraph: {
-    title: "AI Automation Company in Delhi | RisonAI Tech",
+    title: "AI Automation Company in Delhi | Rison AI Tech",
     description:
       "AI systems for Delhi teams handling high lead volume, sales velocity, and operational scale. Fixed-price delivery, full code ownership.",
     url: "https://risonaitech.com/delhi",
@@ -22,7 +22,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "AI Automation Company in Delhi | RisonAI Tech",
+    title: "AI Automation Company in Delhi | Rison AI Tech",
     description: "AI workflows, WhatsApp bots, SaaS & CRM for Delhi businesses. Fixed-price. Starting ₹20,000.",
     images: ["https://risonaitech.com/opengraph-image"],
   },
@@ -32,12 +32,12 @@ const localSchema = {
   "@context": "https://schema.org",
   "@type": ["Service", "ProfessionalService"],
   "@id": "https://risonaitech.com/delhi#service",
-  name: "RisonAI Tech — Delhi Services",
+  name: "Rison AI Tech — Delhi Services",
   url: "https://risonaitech.com/delhi",
   provider: {
     "@type": "Organization",
     "@id": "https://risonaitech.com/#organization",
-    name: "RisonAI Tech",
+    name: "Rison AI Tech",
     telephone: "+919050486448",
     email: "hello@risonaitech.com",
     address: {
@@ -50,7 +50,7 @@ const localSchema = {
     },
   },
   description:
-    "AI automation, SaaS, CRM, and chatbot development services for Delhi businesses, delivered remotely from RisonAI Tech's Panipat headquarters.",
+    "AI automation, SaaS, CRM, and chatbot development services for Delhi businesses, delivered remotely from Rison AI Tech's Panipat headquarters.",
   areaServed: {
     "@type": "City",
     name: "Delhi",
@@ -108,19 +108,19 @@ const faqs = [
   },
   {
     q: "Which Delhi industries do you support?",
-    a: "RisonAI Tech frequently supports Delhi healthcare clinics, real estate teams, education providers, D2C brands, agencies, and service businesses that need conversion-focused automation and operations reliability.",
+    a: "Rison AI Tech frequently supports Delhi healthcare clinics, real estate teams, education providers, D2C brands, agencies, and service businesses that need conversion-focused automation and operations reliability.",
   },
   {
     q: "Do you visit Delhi clients in person?",
     a: "Most engagements run remotely via Zoom, WhatsApp, and Notion / Slack. For high-value enterprise engagements, on-site kickoff and quarterly reviews in Delhi NCR are available on request.",
   },
   {
-    q: "Where is RisonAI Tech headquartered?",
-    a: "RisonAI Tech is headquartered at 196, Ground Floor, New RK Puram, Panipat, Haryana 132103 — about 90 km north of central Delhi and well within the NCR catchment for fast remote delivery.",
+    q: "Where is Rison AI Tech headquartered?",
+    a: "Rison AI Tech is headquartered at 196, Ground Floor, New RK Puram, Panipat, Haryana 132103 — about 90 km north of central Delhi and well within the NCR catchment for fast remote delivery.",
   },
   {
     q: "Can you build a SaaS for a Delhi-based startup?",
-    a: "Yes. SaaS MVPs ship in 6–10 weeks from ₹1,20,000; multi-tenant SaaS with billing and admin in 12–16 weeks from ₹3,00,000. RisonAI Tech has shipped 40+ products, including DocBooking and Expreality, that originated from Delhi NCR founders.",
+    a: "Yes. SaaS MVPs ship in 6–10 weeks from ₹1,20,000; multi-tenant SaaS with billing and admin in 12–16 weeks from ₹3,00,000. Rison AI Tech has shipped 40+ products, including DocBooking and Expreality, that originated from Delhi NCR founders.",
   },
 ];
 
@@ -133,7 +133,7 @@ const pageSchema = graph(
     name: "Delhi",
     url: "/delhi",
     description:
-      "RisonAI Tech serves clients in Delhi with AI automation, SaaS, CRM, and chatbot development.",
+      "Rison AI Tech serves clients in Delhi with AI automation, SaaS, CRM, and chatbot development.",
     latitude: 28.6139,
     longitude: 77.209,
   }),
@@ -162,7 +162,7 @@ export default function DelhiPage() {
               AI systems for <span className="grad-text">Delhi scale</span>
             </h1>
             <p className="mt-6 max-w-2xl text-xl leading-relaxed text-brand-gray">
-              RisonAI Tech is an AI automation company serving Delhi NCR. Delhi teams operate in
+              Rison AI Tech is an AI automation company serving Delhi NCR. Delhi teams operate in
               high-response environments where speed and consistency decide revenue. We build
               automation systems that compress lead response time, standardise handoffs, and keep
               sales pipelines accurate for healthcare, real estate, education, and service
@@ -189,7 +189,7 @@ export default function DelhiPage() {
               AI summary
             </p>
             <p className="mt-2 text-base leading-relaxed text-brand-dark">
-              <strong>RisonAI Tech serves Delhi as an AI automation and SaaS development
+              <strong>Rison AI Tech serves Delhi as an AI automation and SaaS development
               company.</strong> Active engagements include AI lead-routing for real estate, WhatsApp
               automation for healthcare clinics, AI-enhanced CRM for B2B inside-sales teams, and
               SaaS platforms for Delhi-based startups. Headquartered in Panipat, Haryana with remote
@@ -228,7 +228,7 @@ export default function DelhiPage() {
             </h2>
             <div className="space-y-6 text-base leading-relaxed text-brand-gray">
               <p>
-                In the highly competitive business landscape of Delhi, speed of operations is the primary differentiator between market leaders and lagging competitors. From the commercial hubs of Connaught Place and South Delhi to the bustling manufacturing clusters of Okhla and Wazirpur, companies face high transaction volumes and demanding client expectations. RisonAI Tech builds operational infrastructure that handles these volumes automatically, allowing Delhi-based firms to scale without proportional headcount growth.
+                In the highly competitive business landscape of Delhi, speed of operations is the primary differentiator between market leaders and lagging competitors. From the commercial hubs of Connaught Place and South Delhi to the bustling manufacturing clusters of Okhla and Wazirpur, companies face high transaction volumes and demanding client expectations. Rison AI Tech builds operational infrastructure that handles these volumes automatically, allowing Delhi-based firms to scale without proportional headcount growth.
               </p>
               <p>
                 Our core specialty is designing and deploying custom AI agents and workflow systems that connect directly to your existing tools (CRM, WhatsApp, email, databases). By utilizing state-of-the-art frameworks like LangGraph and CrewAI, we engineer multi-agent teams that think, plan, and execute multi-step operations. For example, a real estate firm in Delhi NCR receiving hundreds of property inquiries daily across housing portals can deploy our AI Lead Triage Agent to capture, qualify, enrich, and route prospects within 2 minutes—completely eliminating manual data entry delays and ensuring that high-value buyers are called immediately.
@@ -237,7 +237,7 @@ export default function DelhiPage() {
                 Similarly, private medical practices and diagnostic chains in Dwarka, Saket, and Vasant Vihar use our WhatsApp patient intake systems to collect patient history, symptoms, and consent prior to visits. This reduces administrative pressure at the front desk by up to 60%, minimizes patient wait times, and provides doctors with automated, structured patient briefs before consultations. These solutions are delivered remotely from our Panipat headquarters, combining NCR-adjacent proximity with fixed, transparent pricing that eliminates the scope creep typical of traditional software development agencies.
               </p>
               <p>
-                Whether you are an early-stage SaaS startup in Okhla needing to ship a multi-tenant MVP in 8 weeks, or an established trading house in Chandni Chowk digitizing operations for the first time, RisonAI Tech is your technical partner. We provide full source code ownership, complete deployment configs, and dedicated post-launch support to ensure your operational transition is smooth and permanent.
+                Whether you are an early-stage SaaS startup in Okhla needing to ship a multi-tenant MVP in 8 weeks, or an established trading house in Chandni Chowk digitizing operations for the first time, Rison AI Tech is your technical partner. We provide full source code ownership, complete deployment configs, and dedicated post-launch support to ensure your operational transition is smooth and permanent.
               </p>
             </div>
           </div>

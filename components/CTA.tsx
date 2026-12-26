@@ -172,11 +172,11 @@ export default function CTA() {
               <Reveal delay={0.24}>
                 <div className="mt-8 grid gap-3 max-w-md mx-auto">
                   {[
-                    { label: "Generate More Leads", msg: "Hi RisonAI Tech, I want to discuss generating more leads with AI automation." },
-                    { label: "Automate WhatsApp", msg: "Hi RisonAI Tech, I want to discuss automating our WhatsApp channel with AI." },
-                    { label: "Build AI Agent", msg: "Hi RisonAI Tech, I want to discuss building a custom AI agent for our business." },
-                    { label: "Replace Manual Data Entry", msg: "Hi RisonAI Tech, I want to discuss replacing manual data entry processes with AI workflows." },
-                    { label: "Launch SaaS Product", msg: "Hi RisonAI Tech, I want to discuss launching a custom SaaS platform." }
+                    { label: "Generate More Leads", msg: "Hi Rison AI Tech, I want to discuss generating more leads with AI automation." },
+                    { label: "Automate WhatsApp", msg: "Hi Rison AI Tech, I want to discuss automating our WhatsApp channel with AI." },
+                    { label: "Build AI Agent", msg: "Hi Rison AI Tech, I want to discuss building a custom AI agent for our business." },
+                    { label: "Replace Manual Data Entry", msg: "Hi Rison AI Tech, I want to discuss replacing manual data entry processes with AI workflows." },
+                    { label: "Launch SaaS Product", msg: "Hi Rison AI Tech, I want to discuss launching a custom SaaS platform." }
                   ].map((btn) => (
                     <a
                       key={btn.label}

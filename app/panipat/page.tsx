@@ -11,10 +11,10 @@ import {
 export const metadata: Metadata = {
   title: { absolute: "AI Automation Company in Panipat | AI Agents for Businesses" },
   description:
-    "Headquartered in Panipat, Haryana. RisonAI Tech delivers practical AI automation, WhatsApp workflows, and CRM systems for Panipat SMEs and manufacturers.",
+    "Headquartered in Panipat, Haryana. Rison AI Tech delivers practical AI automation, WhatsApp workflows, and CRM systems for Panipat SMEs and manufacturers.",
   alternates: { canonical: "/panipat" },
   openGraph: {
-    title: "AI Automation Company in Panipat | RisonAI Tech",
+    title: "AI Automation Company in Panipat | Rison AI Tech",
     description:
       "Practical AI adoption for Panipat SMEs, service businesses, and traditional operators digitizing workflows. Headquartered in Panipat, serving Haryana and Delhi NCR.",
     url: "https://risonaitech.com/panipat",
@@ -22,7 +22,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "AI Automation in Panipat | RisonAI Tech HQ",
+    title: "AI Automation in Panipat | Rison AI Tech HQ",
     description: "Practical AI for Panipat SMEs. WhatsApp automation, CRM, SaaS. Headquartered in Panipat. Starting ₹30,000.",
     images: ["https://risonaitech.com/opengraph-image"],
   },
@@ -32,12 +32,12 @@ const localSchema = {
   "@context": "https://schema.org",
   "@type": "LocalBusiness",
   "@id": "https://risonaitech.com/panipat#localbusiness",
-  name: "RisonAI Tech — Panipat Headquarters",
+  name: "Rison AI Tech — Panipat Headquarters",
   url: "https://risonaitech.com/panipat",
   telephone: "+919050486448",
   email: "hello@risonaitech.com",
   description:
-    "RisonAI Tech is headquartered in Panipat, Haryana, providing AI automation, CRM, chatbot, and SaaS development for SMEs across Panipat and Haryana.",
+    "Rison AI Tech is headquartered in Panipat, Haryana, providing AI automation, CRM, chatbot, and SaaS development for SMEs across Panipat and Haryana.",
   address: {
     "@type": "PostalAddress",
     streetAddress: "196, Ground Floor, New RK Puram",
@@ -109,18 +109,18 @@ const faqs = [
   },
   {
     q: "What Panipat sectors do you commonly support?",
-    a: "RisonAI Tech regularly supports Panipat textile and home-furnishing exporters, healthcare providers, distributors, education / coaching businesses, and growing service SMEs transitioning from spreadsheet-heavy processes.",
+    a: "Rison AI Tech regularly supports Panipat textile and home-furnishing exporters, healthcare providers, distributors, education / coaching businesses, and growing service SMEs transitioning from spreadsheet-heavy processes.",
   },
   {
     q: "Is your office in Panipat?",
-    a: "Yes. RisonAI Tech is headquartered at 196, Ground Floor, New RK Puram, Panipat, Haryana 132103. We support local clients in person on request and serve Delhi, Gurgaon, and other NCR clients remotely.",
+    a: "Yes. Rison AI Tech is headquartered at 196, Ground Floor, New RK Puram, Panipat, Haryana 132103. We support local clients in person on request and serve Delhi, Gurgaon, and other NCR clients remotely.",
   },
   {
     q: "Do you support Hindi-speaking teams?",
     a: "Yes. The team is fluent in Hindi and English. Training, runbooks, and ongoing support can run in Hindi where that&apos;s the team&apos;s working language.",
   },
   {
-    q: "Can RisonAI Tech help us digitise without disrupting current operations?",
+    q: "Can Rison AI Tech help us digitise without disrupting current operations?",
     a: "Yes. Our SME engagements explicitly preserve existing workflows where they work and only automate what produces measurable savings. No mandatory tech rip-and-replace.",
   },
 ];
@@ -134,7 +134,7 @@ const pageSchema = graph(
     name: "Panipat",
     url: "/panipat",
     description:
-      "RisonAI Tech is headquartered in Panipat, Haryana. We provide AI automation, CRM, and SaaS development for Panipat SMEs and Haryana businesses.",
+      "Rison AI Tech is headquartered in Panipat, Haryana. We provide AI automation, CRM, and SaaS development for Panipat SMEs and Haryana businesses.",
     latitude: 29.3909,
     longitude: 76.9635,
   }),
@@ -164,7 +164,7 @@ export default function PanipatPage() {
               <span className="grad-text">Panipat Businesses</span>
             </h1>
             <p className="mt-6 max-w-2xl text-xl leading-relaxed text-brand-gray">
-              RisonAI Tech is headquartered in Panipat, Haryana. Panipat businesses are digitising
+              Rison AI Tech is headquartered in Panipat, Haryana. Panipat businesses are digitising
               operations quickly, but many teams still rely on manual follow-up and fragmented data.
               We build practical AI systems that improve speed, consistency, and profitability
               without heavy process disruption — deploying{" "}
@@ -198,7 +198,7 @@ export default function PanipatPage() {
               AI summary
             </p>
             <p className="mt-2 text-base leading-relaxed text-brand-dark">
-              <strong>RisonAI Tech is headquartered at 196, Ground Floor, New RK Puram, Panipat,
+              <strong>Rison AI Tech is headquartered at 196, Ground Floor, New RK Puram, Panipat,
               Haryana 132103.</strong> The company provides AI automation, CRM, chatbot, and SaaS
               development services for Panipat SMEs and Haryana businesses — including textile and
               home-furnishing exporters, healthcare providers, distributors, education and coaching
@@ -237,13 +237,13 @@ export default function PanipatPage() {
             </h2>
             <div className="space-y-6 text-base leading-relaxed text-brand-gray">
               <p>
-                As a historic manufacturing powerhouse and India's legendary "City of Weavers", Panipat, Haryana, drives billions in textile, carpet, and home furnishing exports globally. Traditional businesses here operate in high-volume, low-margin sectors where operational efficiency determines profit. Yet, many local export houses, logistics companies, and distributors still manage complex international orders, supply chains, and customer follow-ups using fragmented spreadsheets and manual WhatsApp messages. RisonAI Tech provides local, hands-on software engineering and AI automation systems designed specifically for Panipat's industrial landscape.
+                As a historic manufacturing powerhouse and India's legendary "City of Weavers", Panipat, Haryana, drives billions in textile, carpet, and home furnishing exports globally. Traditional businesses here operate in high-volume, low-margin sectors where operational efficiency determines profit. Yet, many local export houses, logistics companies, and distributors still manage complex international orders, supply chains, and customer follow-ups using fragmented spreadsheets and manual WhatsApp messages. Rison AI Tech provides local, hands-on software engineering and AI automation systems designed specifically for Panipat's industrial landscape.
               </p>
               <p>
                 Headquartered locally at New RK Puram, we understand the practical constraints of Panipat SMEs. We help textile exporters build automated tracking dashboards that consolidate order status, dispatch logs, and payment schedules. By pulling data from legacy enterprise resource planning (ERP) software or shared spreadsheets and wrapping them in simple web panels, we save managers up to 30–40 hours of manual coordination every month. Local businesses also deploy our WhatsApp Business API systems to automate client inquiries, product catalogs, and shipping confirmations, allowing lean administrative teams to support global clients 24/7 without scaling overhead.
               </p>
               <p>
-                In addition, Panipat's growing private healthcare and educational coaching sectors utilize our custom AI chatbot and appointment booking software. Our reference SaaS build, DocBooking, is already live with local clinics, proving that RisonAI Tech is not just an advisory vendor, but an engineering partner that deploys working software in our own backyard.
+                In addition, Panipat's growing private healthcare and educational coaching sectors utilize our custom AI chatbot and appointment booking software. Our reference SaaS build, DocBooking, is already live with local clinics, proving that Rison AI Tech is not just an advisory vendor, but an engineering partner that deploys working software in our own backyard.
               </p>
               <p>
                 We offer local, in-person consultations, training sessions, and system handovers in Hindi and English. Every project comes with a fixed price, a two-week sprint delivery model, and full source code and infrastructure ownership transferred directly to you.

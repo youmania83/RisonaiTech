@@ -1,11 +1,11 @@
 ---
-title: "Contact RisonAI Tech — Book Free AI Consultation"
-description: "Contact RisonAI Tech for a free 30-minute consultation for AI automation, SaaS development, CRM, or chatbot projects."
+title: "Contact Rison AI Tech — Book Free AI Consultation"
+description: "Contact Rison AI Tech for a free 30-minute consultation for AI automation, SaaS development, CRM, or chatbot projects."
 url: "https://risonaitech.com/contact"
 last_updated: "2026-11-18"
 ---
 
-## Contact RisonAI Tech
+## Contact Rison AI Tech
 
 Email: hello@risonaitech.com
 Phone: +91 90504 86448

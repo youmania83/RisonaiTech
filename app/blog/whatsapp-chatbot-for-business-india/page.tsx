@@ -5,7 +5,7 @@ import { graph, breadcrumbSchema, articleSchema, faqSchemaFromPairs } from "@/li
 import BlogTopicCluster from "@/components/BlogTopicCluster";
 
 export const metadata: Metadata = {
-  title: { absolute: "WhatsApp Chatbot for Business India: 2026 Guide | RisonAI Tech" },
+  title: { absolute: "WhatsApp Chatbot for Business India: 2026 Guide | Rison AI Tech" },
   description:
     "How to build a WhatsApp chatbot for your Indian business in 2026 — lead qualification, appointment booking, customer support, and 24/7 response. Costs, timelines, and real examples.",
   alternates: { canonical: "/blog/whatsapp-chatbot-for-business-india" },
@@ -103,7 +103,7 @@ export default function WhatsappChatbotPost() {
               that qualifies leads, books appointments, and handles FAQs 24/7.
             </p>
             <div className="mt-6 flex items-center gap-4 text-sm text-white/40">
-              <span>By Yogesh Kumar Wadhwa, RisonAI Tech</span>
+              <span>By Yogesh Kumar Wadhwa, Rison AI Tech</span>
               <span>·</span>
               <time dateTime="2026-05-12">12 May 2026</time>
               <span>·</span>
@@ -125,7 +125,7 @@ export default function WhatsappChatbotPost() {
                 A WhatsApp chatbot for an Indian business costs ₹20,000–₹3,50,000 depending on
                 complexity. A basic FAQ bot costs ₹20,000–₹50,000 and goes live in 2–3 weeks.
                 An AI-powered lead qualification bot with CRM integration costs ₹50,000–₹1,20,000.
-                You need the WhatsApp Business API (not the free app) — RisonAI Tech handles the
+                You need the WhatsApp Business API (not the free app) — Rison AI Tech handles the
                 setup end-to-end.
               </p>
             </div>

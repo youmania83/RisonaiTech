@@ -7,7 +7,7 @@ last_updated: "2026-11-18"
 
 ## Production AI Automation Stack
 
-Skip the hype. These are the tools RisonAI Tech deploys for real-world business systems:
+Skip the hype. These are the tools Rison AI Tech deploys for real-world business systems:
 
 - **Orchestration**: n8n, LangGraph (for complex state machines).
 - **LLM API Providers**: OpenAI, Anthropic Claude, Google Gemini (via Vertex AI).

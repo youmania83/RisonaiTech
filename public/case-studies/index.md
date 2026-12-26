@@ -1,5 +1,5 @@
 ---
-title: "AI Case Studies & Technical Architecture Whitepapers | RisonAI Tech"
+title: "AI Case Studies & Technical Architecture Whitepapers | Rison AI Tech"
 description: "Production engineering case studies detailing system architecture diagrams, LangGraph agent pipelines, prompt guardrails, and PostgreSQL schemas for DocBooking, Expreality, and enterprise AIOps."
 url: "https://risonaitech.com/case-studies"
 last_updated: "2026-11-18"
@@ -7,7 +7,7 @@ last_updated: "2026-11-18"
 
 ## Technical Architecture & Production Case Studies
 
-RisonAI Tech publishes deep architectural documentation covering system designs, prompt pipelines, guardrail layers, and database schemas behind our in-house platforms (DocBooking, Expreality) deployed across live partner clinics and brokerages, alongside enterprise client AIOps.
+Rison AI Tech publishes deep architectural documentation covering system designs, prompt pipelines, guardrail layers, and database schemas behind our in-house platforms (DocBooking, Expreality) deployed across live partner clinics and brokerages, alongside enterprise client AIOps.
 
 ### Case Study 1: DocBooking Clinical Intake & Triage Engine
 - Category: In-House Healthcare SaaS · Partner Pilot Deployment (Panipat Clinics)

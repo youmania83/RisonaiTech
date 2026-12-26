@@ -5,7 +5,7 @@ import { graph, breadcrumbSchema, articleSchema, faqSchemaFromPairs } from "@/li
 import BlogTopicCluster from "@/components/BlogTopicCluster";
 
 export const metadata: Metadata = {
-  title: { absolute: "AI vs Automation: Key Differences Every Business Owner Should Know | RisonAI Tech" },
+  title: { absolute: "AI vs Automation: Key Differences Every Business Owner Should Know | Rison AI Tech" },
   description:
     "AI and automation are not the same thing. Here's a clear breakdown of AI vs automation — what each does, where they overlap, and which one your business needs right now.",
   alternates: { canonical: "/blog/ai-vs-automation" },
@@ -102,7 +102,7 @@ export default function AiVsAutomationPost() {
               Business owners often use &quot;AI&quot; and &quot;automation&quot; interchangeably — but they are fundamentally different technologies. Understanding the distinction determines whether you build the right system or spend money on the wrong one.
             </p>
             <div className="mt-6 flex items-center gap-4 text-sm text-white/40">
-              <span>By Yogesh Kumar Wadhwa, RisonAI Tech</span>
+              <span>By Yogesh Kumar Wadhwa, Rison AI Tech</span>
               <span>·</span>
               <time dateTime="2026-06-04">4 June 2026</time>
               <span>·</span>

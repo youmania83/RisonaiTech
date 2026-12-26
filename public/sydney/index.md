@@ -1,12 +1,12 @@
 ---
 title: "AI Automation Company in Sydney | Workflows & AI Agents"
-description: "RisonAI Tech is a leading AI automation company in Sydney. We build custom AI workflows, chatbots, WhatsApp automation, and SaaS platforms for local industries."
+description: "Rison AI Tech is a leading AI automation company in Sydney. We build custom AI workflows, chatbots, WhatsApp automation, and SaaS platforms for local industries."
 url: "https://risonaitech.com/sydney"
 last_updated: "2026-11-18"
 ---
 
 ## AI Automation & Agent Systems in Sydney
-RisonAI Tech builds custom AI workflows, chatbots, and SaaS platforms for businesses in Sydney, Australia.
+Rison AI Tech builds custom AI workflows, chatbots, and SaaS platforms for businesses in Sydney, Australia.
 
 ### Target Industries
 - **Banking & Wealth Management**: Wealth managers in Sydney CBD automate investor document parsing, risk profiling, and client communication summaries, streamlining back-office audits.

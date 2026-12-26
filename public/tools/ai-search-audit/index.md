@@ -1,13 +1,13 @@
 ---
-title: "Free AI Search Ranking Audit | Check AI Visibility | RisonAI Tech"
-description: "Free AI search ranking audit by RisonAI Tech. Enter your website URL or business name and instantly see how visible your brand is to ChatGPT, Perplexity, Claude, Gemini and Google AI Overviews."
+title: "Free AI Search Ranking Audit | Check AI Visibility | Rison AI Tech"
+description: "Free AI search ranking audit by Rison AI Tech. Enter your website URL or business name and instantly see how visible your brand is to ChatGPT, Perplexity, Claude, Gemini and Google AI Overviews."
 url: "https://risonaitech.com/tools/ai-search-audit"
 last_updated: "2026-11-18"
 ---
 
 ## Free AI Search Ranking Audit
 
-The RisonAI Tech AI Search Ranking Audit is a free diagnostic tool that evaluates whether your website is discoverable, understandable, and citable across AI answer engines including ChatGPT Search, Perplexity, Claude, Google Gemini, and Google AI Overviews.
+The Rison AI Tech AI Search Ranking Audit is a free diagnostic tool that evaluates whether your website is discoverable, understandable, and citable across AI answer engines including ChatGPT Search, Perplexity, Claude, Google Gemini, and Google AI Overviews.
 
 ### Core Evaluation Dimensions
 - Brand Authority & Entity Clarity: Identifies whether models recognize your registered entity, founder presence, and industry category.

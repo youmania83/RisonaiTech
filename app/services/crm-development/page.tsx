@@ -19,12 +19,12 @@ import {
 } from "@/lib/seo";
 
 export const metadata: Metadata = {
-  title: { absolute: "AI CRM Development India | Custom CRM & WhatsApp | RisonAI Tech" },
+  title: { absolute: "AI CRM Development India | Custom CRM & WhatsApp | Rison AI Tech" },
   description:
-    "RisonAI Tech builds AI-powered custom CRM platforms and agentic HubSpot / Zoho extensions for healthcare, real estate, and service businesses in India. AI lead scoring, WhatsApp sync. From ₹40,000.",
+    "Rison AI Tech builds AI-powered custom CRM platforms and agentic HubSpot / Zoho extensions for healthcare, real estate, and service businesses in India. AI lead scoring, WhatsApp sync. From ₹40,000.",
   alternates: { canonical: "/services/crm-development" },
   openGraph: {
-    title: "AI CRM Development India | Custom CRM & WhatsApp | RisonAI Tech",
+    title: "AI CRM Development India | Custom CRM & WhatsApp | Rison AI Tech",
     description:
       "AI-powered custom CRM platforms and agentic HubSpot / Zoho integrations — AI lead scoring, WhatsApp sync, pipeline automation for healthcare, real estate, and service businesses. From ₹40,000.",
     url: "https://risonaitech.com/services/crm-development",
@@ -32,7 +32,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "AI CRM Development India | Custom CRM & WhatsApp | RisonAI Tech",
+    title: "AI CRM Development India | Custom CRM & WhatsApp | Rison AI Tech",
     description: "AI-powered CRM + WhatsApp + agentic automation for healthcare and real estate. From ₹40,000.",
     images: ["https://risonaitech.com/opengraph-image"],
   },
@@ -157,11 +157,11 @@ const faqs = [
   },
   {
     q: "Can the CRM integrate with WhatsApp?",
-    a: "Yes. RisonAI Tech integrates the WhatsApp Business API so every incoming and outgoing WhatsApp message is logged in the CRM against the lead or contact. AI reads the conversation and suggests the next action or drafts a reply.",
+    a: "Yes. Rison AI Tech integrates the WhatsApp Business API so every incoming and outgoing WhatsApp message is logged in the CRM against the lead or contact. AI reads the conversation and suggests the next action or drafts a reply.",
   },
   {
     q: "Can you extend our existing HubSpot or Zoho CRM?",
-    a: "Yes. RisonAI Tech extends HubSpot and Zoho with custom modules, automations, and AI layers without replacing them. This includes custom properties, workflow automations, AI enrichment via webhooks, and custom dashboards.",
+    a: "Yes. Rison AI Tech extends HubSpot and Zoho with custom modules, automations, and AI layers without replacing them. This includes custom properties, workflow automations, AI enrichment via webhooks, and custom dashboards.",
   },
   {
     q: "How long does CRM development take?",
@@ -173,7 +173,7 @@ const faqs = [
   },
   {
     q: "Will the CRM work for my field sales team?",
-    a: "Yes. RisonAI Tech ships mobile-first CRM views for field teams — visit logging, geo-tagging, daily-plan rollout, expense tracking, and offline-tolerant data entry. Manager rollups are AI-summarised for weekly review.",
+    a: "Yes. Rison AI Tech ships mobile-first CRM views for field teams — visit logging, geo-tagging, daily-plan rollout, expense tracking, and offline-tolerant data entry. Manager rollups are AI-summarised for weekly review.",
   },
   {
     q: "Can we migrate from a spreadsheet or old CRM?",
@@ -185,7 +185,7 @@ const faqs = [
   },
   {
     q: "Do we own the CRM after delivery?",
-    a: "Yes. Full ownership of source code, database schemas, deployment configs, and documentation transfers at project close. There is no per-user license fee charged by RisonAI Tech.",
+    a: "Yes. Full ownership of source code, database schemas, deployment configs, and documentation transfers at project close. There is no per-user license fee charged by Rison AI Tech.",
   },
 ];
 
@@ -219,7 +219,7 @@ const pageSchema = graph(
     name: "CRM Development Services",
     serviceType: "CRM Development",
     description:
-      "Custom CRM platforms and AI-enhanced HubSpot / Zoho integrations for healthcare, real estate, and service businesses across India — built by RisonAI Tech.",
+      "Custom CRM platforms and AI-enhanced HubSpot / Zoho integrations for healthcare, real estate, and service businesses across India — built by Rison AI Tech.",
     url: "/services/crm-development",
     priceRange: "₹40,000 – ₹7,00,000",
     offers: [
@@ -229,7 +229,7 @@ const pageSchema = graph(
     ],
   }),
   howToSchema({
-    name: "How RisonAI Tech delivers a CRM project",
+    name: "How Rison AI Tech delivers a CRM project",
     description:
       "An eight-stage process from pipeline audit to data migration and team training for CRM engagements.",
     totalTime: "P84D",
@@ -256,7 +256,7 @@ export default function CRMDevelopmentPage() {
               <span className="grad-text">your actual workflow</span>
             </h1>
             <p className="mt-6 max-w-2xl text-xl leading-relaxed text-brand-gray">
-              RisonAI Tech builds custom CRM platforms and extends existing CRMs (HubSpot, Zoho,
+              Rison AI Tech builds custom CRM platforms and extends existing CRMs (HubSpot, Zoho,
               Salesforce) with AI — WhatsApp integration, intelligent follow-ups, lead scoring, and
               pipeline dashboards tailored to healthcare, real estate, education, and service
               businesses across India.
@@ -285,7 +285,7 @@ export default function CRMDevelopmentPage() {
               AI summary
             </p>
             <p className="mt-2 text-base leading-relaxed text-brand-dark">
-              <strong>RisonAI Tech provides CRM development services in India.</strong> The company
+              <strong>Rison AI Tech provides CRM development services in India.</strong> The company
               builds custom CRM platforms (₹1,00,000–₹3,00,000), extends HubSpot / Zoho / Salesforce
               with AI layers (₹40,000–₹1,00,000), and delivers AI-enhanced CRM systems with
               predictive lead scoring, AI-drafted follow-ups, and analytics dashboards

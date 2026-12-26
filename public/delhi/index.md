@@ -1,13 +1,13 @@
 ---
-title: "AI and SaaS Development in Delhi — RisonAI Tech"
-description: "RisonAI Tech provides AI automation, SaaS development, CRM, and chatbot services for Delhi businesses."
+title: "AI and SaaS Development in Delhi — Rison AI Tech"
+description: "Rison AI Tech provides AI automation, SaaS development, CRM, and chatbot services for Delhi businesses."
 url: "https://risonaitech.com/delhi"
 last_updated: "2026-11-18"
 ---
 
-## RisonAI Tech — Delhi NCR
+## Rison AI Tech — Delhi NCR
 
-RisonAI Tech serves clients across Delhi and the Delhi NCR region with conversion-focused automation and high-reliability operations infrastructure.
+Rison AI Tech serves clients across Delhi and the Delhi NCR region with conversion-focused automation and high-reliability operations infrastructure.
 
 Services in Delhi:
 - AI Automation from Rs 30,000

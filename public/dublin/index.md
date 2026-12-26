@@ -1,12 +1,12 @@
 ---
 title: "AI Automation Company in Dublin | Workflows & AI Agents"
-description: "RisonAI Tech is a leading AI automation company in Dublin. We build custom AI workflows, chatbots, WhatsApp automation, and SaaS platforms for local industries."
+description: "Rison AI Tech is a leading AI automation company in Dublin. We build custom AI workflows, chatbots, WhatsApp automation, and SaaS platforms for local industries."
 url: "https://risonaitech.com/dublin"
 last_updated: "2026-11-18"
 ---
 
 ## AI Automation & Agent Systems in Dublin
-RisonAI Tech builds custom AI workflows, chatbots, and SaaS platforms for businesses in Dublin, Ireland.
+Rison AI Tech builds custom AI workflows, chatbots, and SaaS platforms for businesses in Dublin, Ireland.
 
 ### Target Industries
 - **SaaS & Tech Startups**: Tech startups and global SaaS teams in Silicon Docks automate customer onboarding, feature walk-throughs, and ticket triages, scaling operations without additional headcount.

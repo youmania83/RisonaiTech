@@ -41,7 +41,7 @@ const OPEN_STATE_KEY = 'risonai_chat_open';
 const INITIAL_MESSAGE: Message = {
   id: 'init',
   role: 'assistant',
-  content: 'Hi! I am the RisonAI Tech assistant. How can I help you scale your business today?',
+  content: 'Hi! I am the Rison AI Tech assistant. How can I help you scale your business today?',
   createdAt: Date.now(),
 };
 

@@ -7,7 +7,7 @@ last_updated: "2026-11-18"
 
 ## AI Automation Systems
 
-RisonAI Tech builds end-to-end AI automation for Indian businesses.
+Rison AI Tech builds end-to-end AI automation for Indian businesses.
 
 ### What We Build
 - LLM-powered intake and lead qualification agents

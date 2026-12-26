@@ -5,7 +5,7 @@ import { graph, breadcrumbSchema, articleSchema, faqSchemaFromPairs } from "@/li
 import BlogTopicCluster from "@/components/BlogTopicCluster";
 
 export const metadata: Metadata = {
-  title: { absolute: "Free AI SEO Audit Checklist for 2026 | RisonAI Tech" },
+  title: { absolute: "Free AI SEO Audit Checklist for 2026 | Rison AI Tech" },
   description:
     "Use this free AI SEO audit checklist to improve your website's visibility in ChatGPT, Perplexity, Gemini, Claude, and Google AI Overviews before paying an agency.",
   alternates: { canonical: "/blog/free-ai-seo-audit-checklist" },
@@ -50,7 +50,7 @@ const faqItems = [
   },
   {
     q: "Is there a tool to speed up this checklist?",
-    a: "Yes. The RisonAI Tech AI Search Ranking Audit gives you a score, factor breakdown, and recommendations so you can prioritize which checklist items matter most for your website right now.",
+    a: "Yes. The Rison AI Tech AI Search Ranking Audit gives you a score, factor breakdown, and recommendations so you can prioritize which checklist items matter most for your website right now.",
   },
 ];
 
@@ -102,7 +102,7 @@ export default function FreeAiSeoAuditChecklistPost() {
               If you want your website to show up in ChatGPT, Perplexity, Gemini, Claude, and Google AI Overviews, start here. This checklist covers the highest-impact GEO fixes before you spend money on consulting.
             </p>
             <div className="mt-6 flex items-center gap-4 text-sm text-white/40">
-              <span>By Yogesh Kumar Wadhwa, RisonAI Tech</span>
+              <span>By Yogesh Kumar Wadhwa, Rison AI Tech</span>
               <span>·</span>
               <time dateTime="2026-06-12">12 June 2026</time>
               <span>·</span>
@@ -243,7 +243,7 @@ export default function FreeAiSeoAuditChecklistPost() {
                 href: "/contact",
                 tag: "Get help",
                 title: "Need implementation support?",
-                desc: "RisonAI Tech can implement GEO fixes across structure, schema, content, and internal linking.",
+                desc: "Rison AI Tech can implement GEO fixes across structure, schema, content, and internal linking.",
               },
             ].map((item) => (
               <Link

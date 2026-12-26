@@ -5,7 +5,7 @@ import { graph, breadcrumbSchema, articleSchema, faqSchemaFromPairs } from "@/li
 import BlogTopicCluster from "@/components/BlogTopicCluster";
 
 export const metadata: Metadata = {
-  title: { absolute: "How to Check If Your Website Appears in ChatGPT and AI Search | RisonAI Tech" },
+  title: { absolute: "How to Check If Your Website Appears in ChatGPT and AI Search | Rison AI Tech" },
   description:
     "Learn how to check whether your website appears in ChatGPT, Perplexity, Gemini, Claude, and Google AI Overviews. Includes a free AI visibility audit workflow.",
   alternates: { canonical: "/blog/how-to-check-if-your-website-appears-in-chatgpt" },
@@ -42,7 +42,7 @@ const faqItems = [
   },
   {
     q: "Is there a free way to audit AI visibility?",
-    a: "Yes. RisonAI Tech offers a free AI Search Ranking Audit that lets you enter your domain or business name and see a visibility score, grade, factor breakdown, and prioritized recommendations. It is designed as a fast GEO and AEO baseline for websites that want to attract traffic from AI search.",
+    a: "Yes. Rison AI Tech offers a free AI Search Ranking Audit that lets you enter your domain or business name and see a visibility score, grade, factor breakdown, and prioritized recommendations. It is designed as a fast GEO and AEO baseline for websites that want to attract traffic from AI search.",
   },
   {
     q: "What should I do if my site is invisible in ChatGPT or Perplexity?",
@@ -102,7 +102,7 @@ export default function CheckWebsiteInAiSearchPost() {
               If your buyers are using AI search, you need to know whether your website is actually being cited. This guide shows how to check your AI visibility manually and how to run a faster free audit.
             </p>
             <div className="mt-6 flex items-center gap-4 text-sm text-white/40">
-              <span>By Yogesh Kumar Wadhwa, RisonAI Tech</span>
+              <span>By Yogesh Kumar Wadhwa, Rison AI Tech</span>
               <span>·</span>
               <time dateTime="2026-06-13">13 June 2026</time>
               <span>·</span>
@@ -174,7 +174,7 @@ export default function CheckWebsiteInAiSearchPost() {
               The faster method: run a free AI search audit
             </h2>
             <p className="text-white/65 leading-relaxed">
-              Manual checking is useful, but it is slow and subjective. A better first step is to use a tool that estimates your citation readiness. The <Link href="/tools/ai-search-audit" className="text-[#c4b5fd] underline underline-offset-2">RisonAI Tech AI Search Ranking Audit</Link> looks at structured data, brand authority, factual density, AI crawler accessibility, topical clarity, and geographic specificity to produce a visibility score and grade.
+              Manual checking is useful, but it is slow and subjective. A better first step is to use a tool that estimates your citation readiness. The <Link href="/tools/ai-search-audit" className="text-[#c4b5fd] underline underline-offset-2">Rison AI Tech AI Search Ranking Audit</Link> looks at structured data, brand authority, factual density, AI crawler accessibility, topical clarity, and geographic specificity to produce a visibility score and grade.
             </p>
             <p className="text-white/65 leading-relaxed mt-4">
               That matters because most businesses do not need a mystery solved. They need a prioritized list. If your site is missing FAQ schema, weak on entity clarity, and vague in its service pages, that shows up immediately in an audit and gives you a better starting point than random content changes.
@@ -261,7 +261,7 @@ export default function CheckWebsiteInAiSearchPost() {
               {
                 href: "/contact",
                 tag: "Get help",
-                title: "Talk to RisonAI Tech",
+                title: "Talk to Rison AI Tech",
                 desc: "If the audit shows weak visibility, we can implement GEO fixes across structure, content, and schema.",
               },
             ].map((item) => (

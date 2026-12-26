@@ -97,7 +97,7 @@ export default function MultiAgentProductionPost() {
               Why single LLM prompts break at scale, how engineering teams build deterministic supervisor architectures with LangGraph, and what it really costs to run autonomous systems in enterprise production.
             </p>
             <div className="mt-6 flex items-center gap-4 text-sm text-white/40">
-              <span>By Yogesh Kumar Wadhwa, RisonAI Tech</span>
+              <span>By Yogesh Kumar Wadhwa, Rison AI Tech</span>
               <span>·</span>
               <time dateTime="2026-10-27">27 October 2026</time>
               <span>·</span>

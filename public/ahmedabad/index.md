@@ -1,11 +1,11 @@
 ---
-title: "AI & SaaS Development in Ahmedabad — RisonAI Tech"
-description: "RisonAI Tech delivers AI automation, custom CRM solutions, and SaaS development for startups, textile exporters, and manufacturers in Ahmedabad, Gujarat."
+title: "AI & SaaS Development in Ahmedabad — Rison AI Tech"
+description: "Rison AI Tech delivers AI automation, custom CRM solutions, and SaaS development for startups, textile exporters, and manufacturers in Ahmedabad, Gujarat."
 url: "https://risonaitech.com/ahmedabad"
 last_updated: "2026-11-18"
 ---
 
-## RisonAI Tech — Ahmedabad Services
+## Rison AI Tech — Ahmedabad Services
 
 We build operational dashboards, WhatsApp automation, and custom CRM tools for Ahmedabad-based family offices, exporters, and startups to automate administrative overhead.
 

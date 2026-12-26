@@ -105,7 +105,7 @@ export default function AiAutomationSmallBusinesses() {
               Small businesses with 5–50 employees are the biggest AI automation opportunity in India. A practical playbook for implementing AI automation with no technical background required.
             </p>
             <div className="mt-6 flex flex-wrap items-center gap-4 text-sm text-white/40">
-              <span>By Yogesh Kumar Wadhwa, RisonAI Tech</span>
+              <span>By Yogesh Kumar Wadhwa, Rison AI Tech</span>
               <span>·</span>
               <time dateTime="2026-06-10">10 June 2026</time>
               <span>·</span>

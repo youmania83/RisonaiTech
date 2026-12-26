@@ -1,13 +1,13 @@
 ---
-title: "Voice AI Agents India | AI Receptionist & Outbound Calling | RisonAI Tech"
-description: "RisonAI Tech builds voice AI agents for inbound and outbound calls — AI receptionists, appointment confirmation bots, lead callback agents & post-purchase NPS callers. Twilio + LLM. From Rs 1,50,000."
+title: "Voice AI Agents India | AI Receptionist & Outbound Calling | Rison AI Tech"
+description: "Rison AI Tech builds voice AI agents for inbound and outbound calls — AI receptionists, appointment confirmation bots, lead callback agents & post-purchase NPS callers. Twilio + LLM. From Rs 1,50,000."
 url: "https://risonaitech.com/services/voice-ai"
 last_updated: "2026-11-18"
 ---
 
 ## Voice AI Agents
 
-RisonAI Tech builds voice AI agents on Twilio + LLM stacks for automated inbound reception and outbound customer campaigns.
+Rison AI Tech builds voice AI agents on Twilio + LLM stacks for automated inbound reception and outbound customer campaigns.
 
 ### What We Build
 - AI Receptionists for 24/7 inbound answering and routing

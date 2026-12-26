@@ -22,17 +22,17 @@ const founderSchema = {
   familyName: "Wadhwa",
   jobTitle: "Founder & CEO",
   disambiguatingDescription:
-    "Yogesh Kumar Wadhwa is an Indian software engineer, self-taught programmer, and founder of RisonAI Tech and DocBooking, based in Delhi NCR / Panipat (Haryana), India.",
+    "Yogesh Kumar Wadhwa is an Indian software engineer, self-taught programmer, and founder of Rison AI Tech and DocBooking, based in Delhi NCR / Panipat (Haryana), India.",
   identifier: "https://github.com/youmania83",
   worksFor: {
     "@type": "Organization",
     "@id": `${BASE_URL}/#organization`,
-    name: "RisonAI Tech",
+    name: "Rison AI Tech",
     url: BASE_URL,
   },
   url: `${BASE_URL}/about`,
   description:
-    "Yogesh Kumar Wadhwa is the founder of RisonAI Tech and DocBooking. A self-taught programmer who transitioned from business operations to building AI-powered software products for Indian businesses. He brings an operator's lens — not just an engineer's — to every automation project.",
+    "Yogesh Kumar Wadhwa is the founder of Rison AI Tech and DocBooking. A self-taught programmer who transitioned from business operations to building AI-powered software products for Indian businesses. He brings an operator's lens — not just an engineer's — to every automation project.",
   knowsAbout: [
     "AI automation",
     "Agentic AI systems",
@@ -53,7 +53,7 @@ const founderSchema = {
     name: "Self-taught — programming, AI/ML, and product engineering",
   },
   foundedOrganizations: [
-    { "@type": "Organization", name: "RisonAI Tech", url: BASE_URL },
+    { "@type": "Organization", name: "Rison AI Tech", url: BASE_URL },
     { "@type": "Organization", name: "DocBooking", url: "https://docbooking.in" },
   ],
 };
@@ -63,9 +63,9 @@ const aboutPageSchema = {
   "@type": "AboutPage",
   "@id": `${BASE_URL}/about#webpage`,
   url: `${BASE_URL}/about`,
-  name: "About Yogesh Kumar Wadhwa & RisonAI Tech",
+  name: "About Yogesh Kumar Wadhwa & Rison AI Tech",
   description:
-    "Founder profile, company identity, and engineering approach of RisonAI Tech (Panipat, Haryana / Delhi NCR, India).",
+    "Founder profile, company identity, and engineering approach of Rison AI Tech (Panipat, Haryana / Delhi NCR, India).",
   isPartOf: { "@id": `${BASE_URL}/#website` },
   about: { "@id": `${BASE_URL}/#organization` },
   mainEntity: { "@id": `${BASE_URL}/#founder` },
@@ -82,15 +82,15 @@ const aboutGraph = graph(
 );
 
 export const metadata: Metadata = {
-  title: { absolute: "About Yogesh Wadhwa & RisonAI Tech — 40+ Products Shipped" },
+  title: { absolute: "About Yogesh Wadhwa & Rison AI Tech — 40+ Products Shipped" },
   description:
-    "Yogesh Kumar Wadhwa is a self-taught programmer who founded RisonAI Tech. He built DocBooking (live clinic SaaS), Chazo Tea brand, and 40+ AI automation products. 100% client retention.",
+    "Yogesh Kumar Wadhwa is a self-taught programmer who founded Rison AI Tech. He built DocBooking (live clinic SaaS), Chazo Tea brand, and 40+ AI automation products. 100% client retention.",
   authors: [{ name: "Yogesh Kumar Wadhwa", url: `${BASE_URL}/about` }],
   alternates: {
     canonical: "/about",
   },
   openGraph: {
-    title: "About Yogesh Wadhwa & RisonAI Tech | 40+ Products Shipped",
+    title: "About Yogesh Wadhwa & Rison AI Tech | 40+ Products Shipped",
     description:
       "Self-taught programmer and founder. Built DocBooking and 40+ AI automation products for Indian businesses. 100% client retention.",
     url: `${BASE_URL}/about`,
@@ -98,7 +98,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "About Yogesh Wadhwa & RisonAI Tech | 40+ Products Shipped",
+    title: "About Yogesh Wadhwa & Rison AI Tech | 40+ Products Shipped",
     description: "Self-taught programmer & founder. Built DocBooking + 40 AI products for Indian businesses. 100% client retention.",
     images: [`${BASE_URL}/opengraph-image`],
   },
@@ -166,7 +166,7 @@ export default function AboutPage() {
                 Yogesh Kumar Wadhwa
               </h2>
               <p className="mt-2 text-lg font-medium text-brand-gray">
-                Founder &amp; CEO · RisonAI Tech · Panipat, Haryana
+                Founder &amp; CEO · Rison AI Tech · Panipat, Haryana
               </p>
             </Reveal>
             <Reveal delay={0.1}>
@@ -176,18 +176,18 @@ export default function AboutPage() {
                     Yogesh is a self-taught programmer who transitioned from business operations
                     to building AI-powered software products for Indian businesses. That operator
                     background — understanding lead funnels, customer journeys, and business ops
-                    from the inside — is what separates how RisonAI Tech builds automation from
+                    from the inside — is what separates how Rison AI Tech builds automation from
                     every other agency. We&apos;ve lived the problems we automate.
                   </p>
                   <p>
-                    In 2023, he founded RisonAI Tech and immediately put the work into production:
+                    In 2023, he founded Rison AI Tech and immediately put the work into production:
                     DocBooking (a live AI clinic management SaaS with paying customers in Panipat),
                     Chazo Tea (a D2C tea brand at chazotea.com), and Expreality (a luxury real
                     estate intelligence platform). These aren&apos;t demos. They are live, revenue-generating
                     products built with the same stack we use for clients.
                   </p>
                   <p>
-                    RisonAI Tech has since shipped 40+ production systems across healthcare,
+                    Rison AI Tech has since shipped 40+ production systems across healthcare,
                     real estate, e-commerce, and SaaS — with milestone-based sprint delivery and referenceable clients.
                   </p>
                 </div>
@@ -326,7 +326,7 @@ export default function AboutPage() {
               <p className="mt-6 text-lg leading-relaxed text-brand-gray">
                 Most software agencies in India overpromise and under-deliver.
                 They quote low, scope-creep high, and hand over code you can&apos;t
-                maintain. We built RisonAI Tech to be the opposite: fixed
+                maintain. We built Rison AI Tech to be the opposite: fixed
                 prices, clear scope, and software that actually runs in
                 production.
               </p>

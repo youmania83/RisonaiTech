@@ -5,7 +5,7 @@ import { graph, breadcrumbSchema, articleSchema, faqSchemaFromPairs } from "@/li
 import BlogTopicCluster from "@/components/BlogTopicCluster";
 
 export const metadata: Metadata = {
-  title: { absolute: "SaaS Development Cost in India: 2026 Breakdown | RisonAI Tech" },
+  title: { absolute: "SaaS Development Cost in India: 2026 Breakdown | Rison AI Tech" },
   description:
     "How much does it cost to build a SaaS product in India in 2026? From a ₹1,20,000 MVP to a ₹20,00,000 enterprise platform — with timelines, what's included, and hidden cost warnings.",
   alternates: { canonical: "/blog/saas-development-cost-india" },
@@ -99,7 +99,7 @@ export default function SaasCostPost() {
               with timelines, what&apos;s included, and the hidden costs that sink most projects.
             </p>
             <div className="mt-6 flex items-center gap-4 text-sm text-white/40">
-              <span>By Yogesh Kumar Wadhwa, RisonAI Tech</span>
+              <span>By Yogesh Kumar Wadhwa, Rison AI Tech</span>
               <span>·</span>
               <time dateTime="2026-05-12">12 May 2026</time>
               <span>·</span>
@@ -121,7 +121,7 @@ export default function SaasCostPost() {
                 SaaS development in India costs ₹1,20,000–₹2,50,000 for an MVP (6–10 weeks),
                 ₹3,00,000–₹8,00,000 for a growth multi-tenant platform (12–20 weeks), and
                 ₹8,00,000+ for an enterprise SaaS with AI modules (16–24 weeks).
-                All RisonAI Tech projects are fixed-price with full source code ownership.
+                All Rison AI Tech projects are fixed-price with full source code ownership.
                 Proposals delivered in 48 hours after a free 30-minute scoping call.
               </p>
             </div>

@@ -9,12 +9,12 @@ import {
 } from "@/lib/seo";
 
 export const metadata: Metadata = {
-  title: { absolute: "AI Automation & SaaS Development in Patna | RisonAI Tech" },
+  title: { absolute: "AI Automation & SaaS Development in Patna | Rison AI Tech" },
   description:
-    "RisonAI Tech builds AI automation, SaaS products, WhatsApp chatbots, and CRM systems for Patna businesses, Bihar startups, and education-sector enterprises. Fixed-price delivery from ₹30,000.",
+    "Rison AI Tech builds AI automation, SaaS products, WhatsApp chatbots, and CRM systems for Patna businesses, Bihar startups, and education-sector enterprises. Fixed-price delivery from ₹30,000.",
   alternates: { canonical: "/patna" },
   openGraph: {
-    title: "AI Automation & SaaS Development in Patna | RisonAI Tech",
+    title: "AI Automation & SaaS Development in Patna | Rison AI Tech",
     description:
       "AI automation, SaaS platforms, WhatsApp chatbots, and CRM systems for Patna startups, coaching institutes, and Bihar enterprises. Fixed-price delivery.",
     url: "https://risonaitech.com/patna",
@@ -22,7 +22,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "AI & SaaS Development in Patna | RisonAI Tech",
+    title: "AI & SaaS Development in Patna | Rison AI Tech",
     description: "AI automation, SaaS MVPs, CRM & WhatsApp chatbots for Patna startups and Bihar businesses. Fixed-price delivery.",
     images: ["https://risonaitech.com/opengraph-image"],
   },
@@ -32,12 +32,12 @@ const localSchema = {
   "@context": "https://schema.org",
   "@type": ["Service", "ProfessionalService"],
   "@id": "https://risonaitech.com/patna#service",
-  name: "RisonAI Tech — Patna Services",
+  name: "Rison AI Tech — Patna Services",
   url: "https://risonaitech.com/patna",
   provider: {
     "@type": "Organization",
     "@id": "https://risonaitech.com/#organization",
-    name: "RisonAI Tech",
+    name: "Rison AI Tech",
     telephone: "+919050486448",
     email: "hello@risonaitech.com",
     address: {
@@ -50,7 +50,7 @@ const localSchema = {
     },
   },
   description:
-    "AI automation, SaaS development, CRM, and chatbot services for Patna businesses, coaching institutes, and Bihar enterprises — delivered remotely from RisonAI Tech's Panipat headquarters.",
+    "AI automation, SaaS development, CRM, and chatbot services for Patna businesses, coaching institutes, and Bihar enterprises — delivered remotely from Rison AI Tech's Panipat headquarters.",
   areaServed: {
     "@type": "City",
     name: "Patna",
@@ -95,7 +95,7 @@ const reasonsToChoose = [
 
 const faqs = [
   {
-    q: "Does RisonAI Tech work with Patna-based businesses?",
+    q: "Does Rison AI Tech work with Patna-based businesses?",
     a: "Yes. We serve coaching institutes, healthcare providers, real estate developers, agricultural tech startups, and growing enterprises in Patna and across Bihar. Most engagements run fully remote with asynchronous collaboration and sprint review calls.",
   },
   {
@@ -129,7 +129,7 @@ const pageSchema = graph(
     name: "Patna",
     url: "/patna",
     description:
-      "RisonAI Tech serves Patna coaching institutes, healthcare providers, and Bihar enterprises with AI automation, SaaS, CRM, and chatbot development.",
+      "Rison AI Tech serves Patna coaching institutes, healthcare providers, and Bihar enterprises with AI automation, SaaS, CRM, and chatbot development.",
     latitude: 25.5941,
     longitude: 85.1376,
   }),
@@ -161,7 +161,7 @@ export default function PatnaPage() {
             <p className="mt-6 max-w-2xl text-xl leading-relaxed text-brand-gray">
               Patna is Bihar&apos;s capital and one of India&apos;s largest coaching and education hubs —
               alongside fast-growing healthcare, agri-tech, and government service sectors.
-              RisonAI Tech builds AI automation, SaaS platforms, and CRM systems that help
+              Rison AI Tech builds AI automation, SaaS platforms, and CRM systems that help
               Patna businesses digitise operations and scale without proportional headcount growth.
             </p>
             <div className="mt-8 flex flex-wrap gap-3">
@@ -185,7 +185,7 @@ export default function PatnaPage() {
               AI summary
             </p>
             <p className="mt-2 text-base leading-relaxed text-brand-dark">
-              <strong>RisonAI Tech serves Patna and Bihar as an AI and SaaS development
+              <strong>Rison AI Tech serves Patna and Bihar as an AI and SaaS development
               partner.</strong> Common engagements: coaching institute LMS and WhatsApp automation,
               healthcare patient intake systems, real estate CRM with lead qualification agents,
               agricultural procurement platforms, and MSME workflow automation. Fixed-price contracts
@@ -222,7 +222,7 @@ export default function PatnaPage() {
             </h2>
             <div className="space-y-6 text-base leading-relaxed text-brand-gray">
               <p>
-                Patna, the capital of Bihar, holds a distinctive place in India&apos;s service economy. As the country&apos;s largest centre for competitive exam coaching — producing UPSC, IIT-JEE, NEET, and BPSC toppers at scale — Patna&apos;s education sector is undergoing rapid digitalisation. Simultaneously, the city is witnessing accelerated growth in healthcare infrastructure, fintech, government-backed MSME development, and agricultural supply chain technology. RisonAI Tech helps Patna enterprises build the software systems needed to operate at scale in these sectors.
+                Patna, the capital of Bihar, holds a distinctive place in India&apos;s service economy. As the country&apos;s largest centre for competitive exam coaching — producing UPSC, IIT-JEE, NEET, and BPSC toppers at scale — Patna&apos;s education sector is undergoing rapid digitalisation. Simultaneously, the city is witnessing accelerated growth in healthcare infrastructure, fintech, government-backed MSME development, and agricultural supply chain technology. Rison AI Tech helps Patna enterprises build the software systems needed to operate at scale in these sectors.
               </p>
               <p>
                 For coaching institutes on Bailey Road and Boring Road — Patna&apos;s iconic coaching corridors — the operational challenge is managing thousands of students across multiple batches, courses, and centres. We build batch management SaaS platforms with AI-scored mock test evaluation, automated fee collection via Razorpay, WhatsApp-based doubt resolution bots, and parent engagement dashboards that deliver real-time progress updates. These systems reduce administrative overhead dramatically and improve student retention.

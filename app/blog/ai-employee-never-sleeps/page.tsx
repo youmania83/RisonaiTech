@@ -22,7 +22,7 @@ import {
 import BlogTopicCluster from "@/components/BlogTopicCluster";
 
 export const metadata: Metadata = {
-  title: { absolute: "How AI Saves Indian Business Owners Lakhs Every Year | RisonAI Tech" },
+  title: { absolute: "How AI Saves Indian Business Owners Lakhs Every Year | Rison AI Tech" },
   description:
     "True stories of Indian business owners who replaced ₹5–15 lakh/year of manual work with an AI employee that never sleeps, never asks for a hike, never quits, and lets them finally take a real holiday.",
   alternates: { canonical: "/blog/ai-employee-never-sleeps" },
@@ -147,7 +147,7 @@ export default function AiEmployeeNeverSleepsPost() {
               what it felt like the first time they hired him.
             </p>
             <div className="mt-6 flex items-center gap-4 text-sm text-white/40">
-              <span>By Yogesh Kumar Wadhwa, RisonAI Tech</span>
+              <span>By Yogesh Kumar Wadhwa, Rison AI Tech</span>
               <span>·</span>
               <time dateTime="2026-05-20">20 May 2026</time>
               <span>·</span>

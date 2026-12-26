@@ -106,7 +106,7 @@ export default function MakeVsN8nPost() {
               Make.com and n8n are both excellent AI automation platforms. But they are built for very different teams, budgets, and technical requirements. This comparison tells you exactly which one to choose.
             </p>
             <div className="mt-6 flex items-center gap-4 text-sm text-white/40">
-              <span>By Yogesh Kumar Wadhwa, RisonAI Tech</span>
+              <span>By Yogesh Kumar Wadhwa, Rison AI Tech</span>
               <span>·</span>
               <time dateTime="2026-06-07">7 June 2026</time>
               <span>·</span>

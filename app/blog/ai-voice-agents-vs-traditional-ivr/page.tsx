@@ -98,7 +98,7 @@ export default function VoiceAiVsIvrPost() {
               Why 68% of customers abandon legacy keypad phone trees, how modern sub-800ms speech-to-speech architectures work, and how Indian businesses replace IVR with conversational voice AI.
             </p>
             <div className="mt-6 flex items-center gap-4 text-sm text-white/40">
-              <span>By Yogesh Kumar Wadhwa, RisonAI Tech</span>
+              <span>By Yogesh Kumar Wadhwa, Rison AI Tech</span>
               <span>·</span>
               <time dateTime="2026-10-27">27 October 2026</time>
               <span>·</span>

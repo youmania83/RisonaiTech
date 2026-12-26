@@ -5,7 +5,7 @@ import { graph, breadcrumbSchema, articleSchema, faqSchemaFromPairs } from "@/li
 import BlogTopicCluster from "@/components/BlogTopicCluster";
 
 export const metadata: Metadata = {
-  title: { absolute: "What Is AI Automation? Complete Business Guide 2026 | RisonAI Tech" },
+  title: { absolute: "What Is AI Automation? Complete Business Guide 2026 | Rison AI Tech" },
   description:
     "AI automation uses artificial intelligence to perform tasks without human input. Learn how it works, key use cases, and how Indian businesses can implement it for ROI.",
   alternates: { canonical: "/blog/what-is-ai-automation" },
@@ -111,7 +111,7 @@ export default function WhatIsAiAutomationPost() {
               AI automation uses artificial intelligence to execute business tasks — qualifying leads, processing documents, drafting reports — without human intervention. Here&apos;s everything you need to know before implementing it.
             </p>
             <div className="mt-6 flex items-center gap-4 text-sm text-white/40">
-              <span>By Yogesh Kumar Wadhwa, RisonAI Tech</span>
+              <span>By Yogesh Kumar Wadhwa, Rison AI Tech</span>
               <span>·</span>
               <time dateTime="2026-06-01">1 June 2026</time>
               <span>·</span>

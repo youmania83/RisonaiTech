@@ -5,7 +5,7 @@ import { graph, breadcrumbSchema, articleSchema, faqSchemaFromPairs } from "@/li
 import BlogTopicCluster from "@/components/BlogTopicCluster";
 
 export const metadata: Metadata = {
-  title: { absolute: "AI Agents for Business Automation: Complete Guide for 2026 | RisonAI Tech" },
+  title: { absolute: "AI Agents for Business Automation: Complete Guide for 2026 | Rison AI Tech" },
   description:
     "AI agents are autonomous programs that perceive, decide, and act without human input at every step. Learn how to deploy Agentic AI in your business with Skills Graph memory, Contextual Evaluation, real examples, and India pricing.",
   alternates: { canonical: "/blog/ai-agents-for-business-automation" },
@@ -106,7 +106,7 @@ export default function AiAgentsPost() {
               AI agents are not chatbots. They are autonomous programs that pursue goals, use tools, and take action — without a human approving each step. Here is everything you need to know to deploy your first agent in your business.
             </p>
             <div className="mt-6 flex items-center gap-4 text-sm text-white/40">
-              <span>By Yogesh Kumar Wadhwa, RisonAI Tech</span>
+              <span>By Yogesh Kumar Wadhwa, Rison AI Tech</span>
               <span>·</span>
               <time dateTime="2026-06-06">6 June 2026</time>
               <span>·</span>

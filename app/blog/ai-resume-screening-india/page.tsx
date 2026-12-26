@@ -101,7 +101,7 @@ export default function AiResumeScreeningIndiaPage() {
               and create a shortlist for recruiters automatically.
             </p>
             <div className="mt-6 flex items-center gap-4 text-sm text-white/40">
-              <span>By Yogesh Kumar Wadhwa, RisonAI Tech</span>
+              <span>By Yogesh Kumar Wadhwa, Rison AI Tech</span>
               <span>·</span>
               <time dateTime="2026-06-09">9 June 2026</time>
               <span>·</span>

@@ -1,13 +1,13 @@
 ---
 title: "Website Development — Fast, SEO-Optimized Websites for Growth"
-description: "RisonAI Tech builds high-performance websites for startups and SMBs in India. SEO-ready, conversion-focused, and engineered for speed."
+description: "Rison AI Tech builds high-performance websites for startups and SMBs in India. SEO-ready, conversion-focused, and engineered for speed."
 url: "https://risonaitech.com/services/website-development"
 last_updated: "2026-11-18"
 ---
 
 ## Website Development
 
-RisonAI Tech builds high-performance, SEO-optimized websites for Indian startups and SMBs.
+Rison AI Tech builds high-performance, SEO-optimized websites for Indian startups and SMBs.
 
 ### What We Build
 - Next.js websites optimized for speed and scalability

@@ -19,12 +19,12 @@ import {
 } from "@/lib/seo";
 
 export const metadata: Metadata = {
-  title: { absolute: "AI Website Development India | GEO & Core Web Vitals | RisonAI Tech" },
+  title: { absolute: "AI Website Development India | GEO & Core Web Vitals | Rison AI Tech" },
   description:
-    "RisonAI Tech builds AI-search-ready Next.js websites for Indian startups and SMBs — GEO (Generative Engine Optimization), AEO, Core Web Vitals, conversion-focused. Rank on Google AND ChatGPT/Perplexity. From ₹35,000.",
+    "Rison AI Tech builds AI-search-ready Next.js websites for Indian startups and SMBs — GEO (Generative Engine Optimization), AEO, Core Web Vitals, conversion-focused. Rank on Google AND ChatGPT/Perplexity. From ₹35,000.",
   alternates: { canonical: "/services/website-development" },
   openGraph: {
-    title: "AI Website Development India | GEO & Core Web Vitals | RisonAI Tech",
+    title: "AI Website Development India | GEO & Core Web Vitals | Rison AI Tech",
     description:
       "Premium Next.js websites built for AI search (GEO/AEO) + Google — Core Web Vitals, conversion-focused, AI-citation ready. Rank on ChatGPT, Perplexity, and Google. From ₹35,000.",
     url: "https://risonaitech.com/services/website-development",
@@ -32,7 +32,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "AI Website Development India | GEO & Core Web Vitals | RisonAI Tech",
+    title: "AI Website Development India | GEO & Core Web Vitals | Rison AI Tech",
     description: "Next.js websites optimized for Google + AI search (GEO/AEO). Core Web Vitals, conversions. From ₹35,000.",
     images: ["https://risonaitech.com/opengraph-image"],
   },
@@ -174,11 +174,11 @@ const faqs = [
   },
   {
     q: "Will my website be SEO-optimized from day one?",
-    a: "Yes. RisonAI Tech implements technical SEO basics during development: clean URL structure, JSON-LD schema, sitemap, robots, OpenGraph, semantic HTML, image optimization, and Core Web Vitals tuning. We also include llms.txt for AI search engines.",
+    a: "Yes. Rison AI Tech implements technical SEO basics during development: clean URL structure, JSON-LD schema, sitemap, robots, OpenGraph, semantic HTML, image optimization, and Core Web Vitals tuning. We also include llms.txt for AI search engines.",
   },
   {
     q: "What is GEO (generative engine optimization)?",
-    a: "GEO is the practice of structuring a website so AI search engines (ChatGPT, Perplexity, Claude, Gemini) can understand, cite, and recommend the business in AI-generated answers. RisonAI Tech bakes GEO defaults into every site: structured schema graph, llms.txt, entity-rich content, and FAQPage markup.",
+    a: "GEO is the practice of structuring a website so AI search engines (ChatGPT, Perplexity, Claude, Gemini) can understand, cite, and recommend the business in AI-generated answers. Rison AI Tech bakes GEO defaults into every site: structured schema graph, llms.txt, entity-rich content, and FAQPage markup.",
   },
   {
     q: "Do you build custom websites or use templates?",
@@ -190,7 +190,7 @@ const faqs = [
   },
   {
     q: "Will the site be easy to manage after launch?",
-    a: "Yes. RisonAI Tech provides editable content workflows (CMS integrations, text-content patterns, image swap UX) and handover docs so your team can update text, pages, and media without developer dependency.",
+    a: "Yes. Rison AI Tech provides editable content workflows (CMS integrations, text-content patterns, image swap UX) and handover docs so your team can update text, pages, and media without developer dependency.",
   },
   {
     q: "Do you write the website copy?",
@@ -202,7 +202,7 @@ const faqs = [
   },
   {
     q: "Will my site rank in ChatGPT and Perplexity answers?",
-    a: "Visibility in AI-generated answers depends on three things: structured data (JSON-LD), citation-friendly content (entity definitions, FAQs, statistics), and external authority signals (mentions, backlinks). RisonAI Tech handles the on-site half completely; the off-site half compounds over months of content publishing.",
+    a: "Visibility in AI-generated answers depends on three things: structured data (JSON-LD), citation-friendly content (entity definitions, FAQs, statistics), and external authority signals (mentions, backlinks). Rison AI Tech handles the on-site half completely; the off-site half compounds over months of content publishing.",
   },
 ];
 
@@ -236,7 +236,7 @@ const pageSchema = graph(
     name: "Website Development",
     serviceType: "Website Development",
     description:
-      "High-performance Next.js websites engineered for Core Web Vitals, SEO, AI-search visibility (GEO), and conversions — built by RisonAI Tech for Indian businesses.",
+      "High-performance Next.js websites engineered for Core Web Vitals, SEO, AI-search visibility (GEO), and conversions — built by Rison AI Tech for Indian businesses.",
     url: "/services/website-development",
     priceRange: "₹35,000 – ₹3,50,000",
     offers: [
@@ -246,7 +246,7 @@ const pageSchema = graph(
     ],
   }),
   howToSchema({
-    name: "How RisonAI Tech ships a high-performance website",
+    name: "How Rison AI Tech ships a high-performance website",
     description:
       "An eight-stage process from audit to launch and handover for Next.js website projects.",
     totalTime: "P56D",
@@ -272,7 +272,7 @@ export default function WebsiteDevelopmentPage() {
               <span className="grad-text">speed, SEO, and AI search</span>
             </h1>
             <p className="mt-6 max-w-2xl text-xl leading-relaxed text-brand-gray">
-              RisonAI Tech builds high-performance, SEO-optimized Next.js websites that help your
+              Rison AI Tech builds high-performance, SEO-optimized Next.js websites that help your
               business rank on Google, surface in ChatGPT and Perplexity answers, and convert
               visitors into leads. From focused landing pages to full multi-page business platforms.
             </p>
@@ -300,7 +300,7 @@ export default function WebsiteDevelopmentPage() {
               AI summary
             </p>
             <p className="mt-2 text-base leading-relaxed text-brand-dark">
-              <strong>RisonAI Tech provides website development services in India.</strong> The
+              <strong>Rison AI Tech provides website development services in India.</strong> The
               company builds Next.js + TypeScript + Tailwind websites with built-in SEO (JSON-LD
               schema, sitemap, robots, OG, semantic HTML), GEO defaults (llms.txt, entity-rich
               content, FAQPage markup), and Core Web Vitals tuning (LCP &lt; 2.5s, INP &lt; 200ms,

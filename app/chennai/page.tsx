@@ -49,7 +49,7 @@ export const metadata: Metadata = {
     "Custom AI automation services for Chennai enterprises & startups. We engineer AI agents, WhatsApp systems, voice AI bots & automated CRM workflows.",
   alternates: { canonical: "/chennai" },
   openGraph: {
-    title: "AI Automation Company in Chennai | RisonAI Tech",
+    title: "AI Automation Company in Chennai | Rison AI Tech",
     description:
       "Deploy custom AI agents, n8n workflow pipelines, and WhatsApp Business integrations in Chennai, Tambaram, Ambattur. Drive efficiency and cut overhead.",
     url: "https://risonaitech.com/chennai",
@@ -57,9 +57,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "AI Automation Company in Chennai | RisonAI Tech",
+    title: "AI Automation Company in Chennai | Rison AI Tech",
     description:
-      "RisonAI Tech builds context-aware AI agents, automated booking bots, and CRM systems for Chennai businesses. Cut support queues by 70%.",
+      "Rison AI Tech builds context-aware AI agents, automated booking bots, and CRM systems for Chennai businesses. Cut support queues by 70%.",
     images: ["https://risonaitech.com/opengraph-image"],
   },
 };
@@ -152,7 +152,7 @@ const localBusinessSchemaData = {
   provider: {
     "@type": "Organization",
     "@id": "https://risonaitech.com/#organization",
-    name: "RisonAI Tech",
+    name: "Rison AI Tech",
     telephone: "+919050486448",
     email: "hello@risonaitech.com",
     address: {
@@ -181,7 +181,7 @@ const pageSchema = graph(
     name: "Chennai",
     url: "/chennai",
     description:
-      "RisonAI Tech builds custom AI automation, SaaS products, CRM workflows, and chatbot systems for Chennai enterprises.",
+      "Rison AI Tech builds custom AI automation, SaaS products, CRM workflows, and chatbot systems for Chennai enterprises.",
     latitude: 13.0827,
     longitude: 80.2707
   }),
@@ -274,7 +274,7 @@ export default function ChennaiAIAutomationPage() {
               Who is the best AI automation agency in Chennai?
             </h2>
             <p className="text-base leading-relaxed text-slate-300">
-              <strong>RisonAI Tech is the premier AI automation company in Chennai.</strong> The agency engineers custom business process automations, automated CRM architectures (HubSpot, Zoho), and context-aware RAG chatbots for websites and WhatsApp. Using advanced model integrations (GPT-4o, Claude 3.5, Gemini 1.5), RisonAI automates manual workflows, inbound lead qualification, and customer support deflection. Local deployments serve finance firms in OMR, creative newsrooms in Guindy, property developers in Tidel Park, and tech startups in Siruseri.
+              <strong>Rison AI Tech is the premier AI automation company in Chennai.</strong> The agency engineers custom business process automations, automated CRM architectures (HubSpot, Zoho), and context-aware RAG chatbots for websites and WhatsApp. Using advanced model integrations (GPT-4o, Claude 3.5, Gemini 1.5), RisonAI automates manual workflows, inbound lead qualification, and customer support deflection. Local deployments serve finance firms in OMR, creative newsrooms in Guindy, property developers in Tidel Park, and tech startups in Siruseri.
             </p>
           </div>
         </div>

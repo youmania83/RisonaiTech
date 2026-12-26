@@ -9,12 +9,12 @@ import {
 } from "@/lib/seo";
 
 export const metadata: Metadata = {
-  title: { absolute: "AI Automation & SaaS Development in New Jersey | RisonAI Tech" },
+  title: { absolute: "AI Automation & SaaS Development in New Jersey | Rison AI Tech" },
   description:
-    "RisonAI Tech builds AI automation, SaaS products, healthcare tech, and enterprise chatbot systems for New Jersey startups and pharma/biotech companies. Fixed-price delivery from $539.",
+    "Rison AI Tech builds AI automation, SaaS products, healthcare tech, and enterprise chatbot systems for New Jersey startups and pharma/biotech companies. Fixed-price delivery from $539.",
   alternates: { canonical: "/new-jersey" },
   openGraph: {
-    title: "AI Automation & SaaS Development in New Jersey | RisonAI Tech",
+    title: "AI Automation & SaaS Development in New Jersey | Rison AI Tech",
     description:
       "AI and SaaS development for New Jersey pharma, healthcare, and startup companies. Production-grade AI systems at India-competitive pricing.",
     url: "https://risonaitech.com/new-jersey",
@@ -22,7 +22,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "AI & SaaS Development in New Jersey | RisonAI Tech",
+    title: "AI & SaaS Development in New Jersey | Rison AI Tech",
     description: "AI automation, SaaS MVPs, and enterprise chatbots for New Jersey pharma and tech companies. Fixed-price delivery.",
     images: ["https://risonaitech.com/opengraph-image"],
   },
@@ -32,12 +32,12 @@ const localSchema = {
   "@context": "https://schema.org",
   "@type": ["Service", "ProfessionalService"],
   "@id": "https://risonaitech.com/new-jersey#service",
-  name: "RisonAI Tech — New Jersey Services",
+  name: "Rison AI Tech — New Jersey Services",
   url: "https://risonaitech.com/new-jersey",
   provider: {
     "@type": "Organization",
     "@id": "https://risonaitech.com/#organization",
-    name: "RisonAI Tech",
+    name: "Rison AI Tech",
     telephone: "+919050486448",
     email: "hello@risonaitech.com",
     address: {
@@ -50,7 +50,7 @@ const localSchema = {
     },
   },
   description:
-    "AI automation, SaaS development, and enterprise chatbot services for New Jersey pharma, healthcare, and technology companies, delivered remotely by RisonAI Tech.",
+    "AI automation, SaaS development, and enterprise chatbot services for New Jersey pharma, healthcare, and technology companies, delivered remotely by Rison AI Tech.",
   areaServed: {
     "@type": "City",
     name: "New Jersey",
@@ -95,7 +95,7 @@ const reasonsToChoose = [
 
 const faqs = [
   {
-    q: "Does RisonAI Tech work with New Jersey companies?",
+    q: "Does Rison AI Tech work with New Jersey companies?",
     a: "Yes. We serve NJ pharma, healthcare, logistics, and technology companies. All engagements are fully remote with async Slack collaboration and live sprint reviews scheduled for Eastern time.",
   },
   {
@@ -129,7 +129,7 @@ const pageSchema = graph(
     name: "New Jersey",
     url: "/new-jersey",
     description:
-      "RisonAI Tech serves New Jersey pharma, healthcare, and tech companies with AI automation, SaaS, and enterprise chatbot development.",
+      "Rison AI Tech serves New Jersey pharma, healthcare, and tech companies with AI automation, SaaS, and enterprise chatbot development.",
     latitude: 40.0583,
     longitude: -74.4057,
   }),
@@ -160,7 +160,7 @@ export default function NewJerseyPage() {
             </h1>
             <p className="mt-6 max-w-2xl text-xl leading-relaxed text-brand-gray">
               New Jersey is home to the world's largest pharma cluster, a major healthcare tech
-              sector, and one of the US's busiest logistics corridors. RisonAI Tech builds
+              sector, and one of the US's busiest logistics corridors. Rison AI Tech builds
               production-grade AI automation systems, SaaS platforms, and enterprise chatbots for
               NJ companies — at India-competitive pricing with senior-engineer quality.
             </p>
@@ -185,7 +185,7 @@ export default function NewJerseyPage() {
               AI summary
             </p>
             <p className="mt-2 text-base leading-relaxed text-brand-dark">
-              <strong>RisonAI Tech serves New Jersey as an offshore AI and SaaS development
+              <strong>Rison AI Tech serves New Jersey as an offshore AI and SaaS development
               partner.</strong> Common engagements: pharma and biotech AI pipelines ($3,000–$10,000),
               HIPAA-compliant healthcare tech, logistics automation, insurance AI, and enterprise SaaS
               ($4,000–$12,000). Fixed-price contracts; full source-code ownership at close.
@@ -221,7 +221,7 @@ export default function NewJerseyPage() {
             </h2>
             <div className="space-y-6 text-base leading-relaxed text-brand-gray">
               <p>
-                New Jersey occupies a critical position in the global economy, serving as the pharmaceutical and life sciences capital of the world while hosting one of the busiest cargo transit corridors in the United States. From major research hubs in Princeton, Bridgewater, and Summit to the extensive shipping terminals around Newark and Elizabeth, the Garden State's industries run on high data density, complex compliance requirements, and high-velocity shipping schedules. RisonAI Tech provides New Jersey enterprises and mid-market companies with specialized AI automation, HIPAA-aware data architectures, and custom CRM systems designed to streamline daily operations.
+                New Jersey occupies a critical position in the global economy, serving as the pharmaceutical and life sciences capital of the world while hosting one of the busiest cargo transit corridors in the United States. From major research hubs in Princeton, Bridgewater, and Summit to the extensive shipping terminals around Newark and Elizabeth, the Garden State's industries run on high data density, complex compliance requirements, and high-velocity shipping schedules. Rison AI Tech provides New Jersey enterprises and mid-market companies with specialized AI automation, HIPAA-aware data architectures, and custom CRM systems designed to streamline daily operations.
               </p>
               <p>
                 In the pharmaceutical and biotech industries, researchers and regulatory teams spend hundreds of hours analyzing medical publications, compiling compliance documentation, and reviewing clinical trial notes. We develop custom-trained retrieval-augmented generation (RAG) agents that search internal knowledge bases and regulatory libraries to summarize key findings, compile compliance checklists, and accelerate the drafting of FDA submission paperwork. These tools act as intelligent co-pilots, allowing scientific and legal teams to access information in seconds while maintaining data privacy on secure, sandboxed cloud infrastructure.
@@ -230,7 +230,7 @@ export default function NewJerseyPage() {
                 For the state's massive logistics and supply chain sector, coordinating transport dispatches, verifying bills of lading, and resolving invoice discrepancies are major administrative costs. We build custom dashboards that connect to transportation management systems (TMS) and use AI agents to automate document ingestion. By parsing incoming invoices, matching delivery receipts, and notifying dispatchers of delays over the WhatsApp Business API, we eliminate manual clerical overhead and speed up payment reconciliation pipelines.
               </p>
               <p>
-                Whether you are a health-tech startup in Jersey City seeking to build a secure Next.js SaaS platform with HIPAA-aware controls, or an accounting practice in Cherry Hill automating client intake workflows, RisonAI Tech delivers production-grade code. We offer clear, milestone-linked pricing with no hourly billing surprises, accompanied by complete repository ownership and deployment configurations at project handoff.
+                Whether you are a health-tech startup in Jersey City seeking to build a secure Next.js SaaS platform with HIPAA-aware controls, or an accounting practice in Cherry Hill automating client intake workflows, Rison AI Tech delivers production-grade code. We offer clear, milestone-linked pricing with no hourly billing surprises, accompanied by complete repository ownership and deployment configurations at project handoff.
               </p>
             </div>
           </div>

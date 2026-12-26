@@ -10,13 +10,13 @@ import {
 
 export const metadata: Metadata = {
   title: {
-    absolute: "AI Automation & Offshore Engineering for US Teams | RisonAI Tech",
+    absolute: "AI Automation & Offshore Engineering for US Teams | Rison AI Tech",
   },
   description:
     "India-based remote AI engineering for US startups and enterprises. Custom autonomous agents, n8n workflows, RAG chatbots, and SaaS platforms from $1,000.",
   alternates: { canonical: "/locations/us" },
   openGraph: {
-    title: "AI Automation & Offshore Engineering for US Teams | RisonAI Tech",
+    title: "AI Automation & Offshore Engineering for US Teams | Rison AI Tech",
     description:
       "Production AI workflows, autonomous agents, and SaaS builds delivered remotely to US teams with time-zone overlap, fixed pricing, and 100% IP ownership.",
     url: "https://risonaitech.com/locations/us",
@@ -47,8 +47,8 @@ const usFocusAreas = [
 
 const usFaqs = [
   {
-    q: "Where is RisonAI Tech located and how do you work with US companies?",
-    a: "RisonAI Tech is headquartered in Panipat / Delhi NCR, India (GSTIN: 06CDBPS8926D2ZE). All US engagements are delivered remotely with async Slack/Linear reporting, overlapping EST/CST/PST sprint calls, and direct access to our senior engineers.",
+    q: "Where is Rison AI Tech located and how do you work with US companies?",
+    a: "Rison AI Tech is headquartered in Panipat / Delhi NCR, India (GSTIN: 06CDBPS8926D2ZE). All US engagements are delivered remotely with async Slack/Linear reporting, overlapping EST/CST/PST sprint calls, and direct access to our senior engineers.",
   },
   {
     q: "How much does a typical US AI automation or SaaS engagement cost?",
@@ -101,7 +101,7 @@ export default function USLocationsPage() {
               <span className="grad-text">for US Teams</span>
             </h1>
             <p className="mt-5 text-lg text-brand-gray leading-relaxed">
-              Partner directly with RisonAI Tech&apos;s India-based senior engineering team. We design and ship autonomous AI agents, n8n integrations, and multi-tenant SaaS systems with fixed-scope sprints and full US IP ownership.
+              Partner directly with Rison AI Tech&apos;s India-based senior engineering team. We design and ship autonomous AI agents, n8n integrations, and multi-tenant SaaS systems with fixed-scope sprints and full US IP ownership.
             </p>
             <div className="mt-8 flex flex-wrap justify-center gap-4">
               <Link href="/contact" className="btn-primary inline-flex items-center gap-2">

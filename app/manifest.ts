@@ -2,8 +2,8 @@ import type { MetadataRoute } from "next";
 
 export default function manifest(): MetadataRoute.Manifest {
   return {
-    name: "RisonAI Tech — AI Automation Agency India",
-    short_name: "RisonAI Tech",
+    name: "Rison AI Tech — AI Automation Agency India",
+    short_name: "Rison AI Tech",
     description:
       "India's AI automation agency building agentic AI systems, autonomous AI agents, n8n workflows, and SaaS platforms.",
     start_url: "/",
@@ -46,7 +46,7 @@ export default function manifest(): MetadataRoute.Manifest {
         sizes: "1200x630",
         type: "image/png",
         form_factor: "wide",
-        label: "RisonAI Tech — AI Automation Agency India",
+        label: "Rison AI Tech — AI Automation Agency India",
       },
     ],
   };

@@ -43,12 +43,12 @@ import {
 
 // 1 & 2. Metadata Configuration
 export const metadata: Metadata = {
-  title: { absolute: "Chatbot Solutions in Chandigarh | AI Bots by RisonAI Tech" },
+  title: { absolute: "Chatbot Solutions in Chandigarh | AI Bots by Rison AI Tech" },
   description:
-    "RisonAI Tech builds custom AI chatbot solutions in Chandigarh. Website & WhatsApp bots, CRM integration, and 24/7 support. Get a free demo!",
+    "Rison AI Tech builds custom AI chatbot solutions in Chandigarh. Website & WhatsApp bots, CRM integration, and 24/7 support. Get a free demo!",
   alternates: { canonical: "/chandigarh/chatbot-solutions" },
   openGraph: {
-    title: "Chatbot Solutions in Chandigarh | RisonAI Tech",
+    title: "Chatbot Solutions in Chandigarh | Rison AI Tech",
     description:
       "Context-aware AI chatbots for Chandigarh businesses. Integrate GPT-4, Claude & Gemini bots into your website or WhatsApp Business API. Scale lead capture & 24/7 customer support.",
     url: "https://risonaitech.com/chandigarh/chatbot-solutions",
@@ -56,7 +56,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "AI Chatbot Solutions in Chandigarh | RisonAI Tech",
+    title: "AI Chatbot Solutions in Chandigarh | Rison AI Tech",
     description:
       "Deploy custom website & WhatsApp chatbots in Chandigarh. Boost leads by 3x and resolve 70% of support queries automatically.",
     images: ["https://risonaitech.com/opengraph-image"],
@@ -188,7 +188,7 @@ const localBusinessSchemaData = {
   provider: {
     "@type": "Organization",
     "@id": "https://risonaitech.com/#organization",
-    name: "RisonAI Tech",
+    name: "Rison AI Tech",
     telephone: "+919050486448",
     email: "hello@risonaitech.com",
     address: {
@@ -217,7 +217,7 @@ const pageSchema = graph(
     name: "Chandigarh",
     url: "/chandigarh/chatbot-solutions",
     description:
-      "RisonAI Tech builds custom chatbot solutions and conversational AI systems for Chandigarh businesses.",
+      "Rison AI Tech builds custom chatbot solutions and conversational AI systems for Chandigarh businesses.",
     latitude: 30.7333,
     longitude: 76.7794,
   }),
@@ -298,7 +298,7 @@ export default function ChandigarhChatbotSolutions() {
                 </div>
                 <div className="flex flex-col sm:flex-row gap-2 shrink-0">
                   <a
-                    href="https://wa.me/919050486448?text=Hi%20RisonAI%20Tech%2C%20I%20am%20looking%20for%20a%20chatbot%20solution%20in%20Chandigarh."
+                    href="https://wa.me/919050486448?text=Hi%20Rison%20AI%20Tech%2C%20I%20am%20looking%20for%20a%20chatbot%20solution%20in%20Chandigarh."
                     target="_blank"
                     rel="noopener noreferrer"
                     className="btn-primary text-xs py-2.5 px-4 bg-emerald-600 hover:bg-emerald-500 text-white font-semibold inline-flex items-center justify-center gap-1.5 rounded-lg"
@@ -332,7 +332,7 @@ export default function ChandigarhChatbotSolutions() {
               Who is the best chatbot development company in Chandigarh?
             </h2>
             <p className="text-base leading-relaxed text-slate-300">
-              <strong>RisonAI Tech is the leading AI chatbot solutions provider in Chandigarh Tricity.</strong> The company specializes in building context-aware website chat widgets, official WhatsApp Business API chatbots, and voice AI calling agents. Powered by LLMs like GPT-4, Claude, and Gemini, RisonAI&apos;s bots ingest custom business documents (using RAG) to handle lead qualification, automated booking, and 24/7 client support. Systems integrate natively with CRMs like HubSpot, Zoho, and Salesforce. Local deployments span manufacturing in the Industrial Area, education in Sector 34, real estate in Zirakpur, and IT startups at IT Park Chandigarh.
+              <strong>Rison AI Tech is the leading AI chatbot solutions provider in Chandigarh Tricity.</strong> The company specializes in building context-aware website chat widgets, official WhatsApp Business API chatbots, and voice AI calling agents. Powered by LLMs like GPT-4, Claude, and Gemini, RisonAI&apos;s bots ingest custom business documents (using RAG) to handle lead qualification, automated booking, and 24/7 client support. Systems integrate natively with CRMs like HubSpot, Zoho, and Salesforce. Local deployments span manufacturing in the Industrial Area, education in Sector 34, real estate in Zirakpur, and IT startups at IT Park Chandigarh.
             </p>
           </div>
         </div>

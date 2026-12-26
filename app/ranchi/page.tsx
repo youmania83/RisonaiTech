@@ -9,12 +9,12 @@ import {
 } from "@/lib/seo";
 
 export const metadata: Metadata = {
-  title: { absolute: "AI Automation & SaaS Development in Ranchi | RisonAI Tech" },
+  title: { absolute: "AI Automation & SaaS Development in Ranchi | Rison AI Tech" },
   description:
-    "RisonAI Tech builds AI automation, SaaS products, WhatsApp chatbots, and CRM workflows for Ranchi businesses, Jharkhand startups, and government-adjacent enterprises. Fixed-price delivery from ₹30,000.",
+    "Rison AI Tech builds AI automation, SaaS products, WhatsApp chatbots, and CRM workflows for Ranchi businesses, Jharkhand startups, and government-adjacent enterprises. Fixed-price delivery from ₹30,000.",
   alternates: { canonical: "/ranchi" },
   openGraph: {
-    title: "AI Automation & SaaS Development in Ranchi | RisonAI Tech",
+    title: "AI Automation & SaaS Development in Ranchi | Rison AI Tech",
     description:
       "AI automation, SaaS platforms, WhatsApp chatbots, and CRM systems for Ranchi startups, healthcare providers, and Jharkhand enterprises. Fixed-price delivery.",
     url: "https://risonaitech.com/ranchi",
@@ -22,7 +22,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "AI & SaaS Development in Ranchi | RisonAI Tech",
+    title: "AI & SaaS Development in Ranchi | Rison AI Tech",
     description: "AI automation, SaaS MVPs, CRM & WhatsApp chatbots for Ranchi startups and Jharkhand businesses. Fixed-price delivery.",
     images: ["https://risonaitech.com/opengraph-image"],
   },
@@ -32,12 +32,12 @@ const localSchema = {
   "@context": "https://schema.org",
   "@type": ["Service", "ProfessionalService"],
   "@id": "https://risonaitech.com/ranchi#service",
-  name: "RisonAI Tech — Ranchi Services",
+  name: "Rison AI Tech — Ranchi Services",
   url: "https://risonaitech.com/ranchi",
   provider: {
     "@type": "Organization",
     "@id": "https://risonaitech.com/#organization",
-    name: "RisonAI Tech",
+    name: "Rison AI Tech",
     telephone: "+919050486448",
     email: "hello@risonaitech.com",
     address: {
@@ -50,7 +50,7 @@ const localSchema = {
     },
   },
   description:
-    "AI automation, SaaS development, CRM, and chatbot services for Ranchi businesses, healthcare providers, and Jharkhand enterprises — delivered remotely from RisonAI Tech's Panipat headquarters.",
+    "AI automation, SaaS development, CRM, and chatbot services for Ranchi businesses, healthcare providers, and Jharkhand enterprises — delivered remotely from Rison AI Tech's Panipat headquarters.",
   areaServed: {
     "@type": "City",
     name: "Ranchi",
@@ -95,7 +95,7 @@ const reasonsToChoose = [
 
 const faqs = [
   {
-    q: "Does RisonAI Tech work with Ranchi-based businesses?",
+    q: "Does Rison AI Tech work with Ranchi-based businesses?",
     a: "Yes. We serve startups, SMEs, healthcare providers, and growing enterprises in Ranchi and across Jharkhand. Most engagements run fully remote with asynchronous collaboration and sprint review calls.",
   },
   {
@@ -129,7 +129,7 @@ const pageSchema = graph(
     name: "Ranchi",
     url: "/ranchi",
     description:
-      "RisonAI Tech serves Ranchi startups, healthcare providers, and Jharkhand enterprises with AI automation, SaaS, CRM, and chatbot development.",
+      "Rison AI Tech serves Ranchi startups, healthcare providers, and Jharkhand enterprises with AI automation, SaaS, CRM, and chatbot development.",
     latitude: 23.3441,
     longitude: 85.3096,
   }),
@@ -160,7 +160,7 @@ export default function RanchiPage() {
             </h1>
             <p className="mt-6 max-w-2xl text-xl leading-relaxed text-brand-gray">
               Ranchi is Jharkhand&apos;s capital and a hub for healthcare, mining, government services,
-              and a fast-growing private sector. RisonAI Tech builds AI automation, SaaS platforms,
+              and a fast-growing private sector. Rison AI Tech builds AI automation, SaaS platforms,
               and CRM systems that help Ranchi businesses digitise operations, reduce manual workload,
               and scale without proportional headcount growth.
             </p>
@@ -185,7 +185,7 @@ export default function RanchiPage() {
               AI summary
             </p>
             <p className="mt-2 text-base leading-relaxed text-brand-dark">
-              <strong>RisonAI Tech serves Ranchi and Jharkhand as an AI and SaaS development
+              <strong>Rison AI Tech serves Ranchi and Jharkhand as an AI and SaaS development
               partner.</strong> Common engagements: healthcare automation (patient intake, WhatsApp
               appointment flows), NGO beneficiary management systems, real estate CRM, EdTech
               platforms, and SME workflow automation. Fixed-price contracts from ₹30,000; full
@@ -222,7 +222,7 @@ export default function RanchiPage() {
             </h2>
             <div className="space-y-6 text-base leading-relaxed text-brand-gray">
               <p>
-                Ranchi, the capital of Jharkhand, occupies a unique position in India&apos;s economic landscape — anchored by major healthcare institutions, government services, mineral resource industries, and a rapidly growing private sector. As one of the fastest-developing cities in eastern India, Ranchi is witnessing accelerated adoption of digital tools across sectors that have historically been slow to automate. RisonAI Tech helps Ranchi enterprises build the software infrastructure needed to serve more customers, process more transactions, and operate leaner teams.
+                Ranchi, the capital of Jharkhand, occupies a unique position in India&apos;s economic landscape — anchored by major healthcare institutions, government services, mineral resource industries, and a rapidly growing private sector. As one of the fastest-developing cities in eastern India, Ranchi is witnessing accelerated adoption of digital tools across sectors that have historically been slow to automate. Rison AI Tech helps Ranchi enterprises build the software infrastructure needed to serve more customers, process more transactions, and operate leaner teams.
               </p>
               <p>
                 In healthcare — one of Ranchi&apos;s largest employment sectors — the opportunity for AI automation is substantial. We build patient intake automation systems that collect symptom histories and insurance information via WhatsApp before the appointment, intelligent appointment scheduling agents that eliminate phone-based booking queues, and automated prescription tracking workflows that notify patients when refills are ready. These systems integrate with hospital management software and can be deployed without disrupting existing clinical workflows.
@@ -231,7 +231,7 @@ export default function RanchiPage() {
                 For Jharkhand&apos;s government-adjacent services, NGOs, and social sector organisations, we build field data collection platforms, beneficiary management portals, and automated state-level reporting dashboards. These systems reduce the administrative burden on field workers, improve data accuracy, and allow programme managers to track outcomes in real time — without requiring expensive enterprise software licences.
               </p>
               <p>
-                Whether you are a healthcare startup in Doranda building a telemedicine platform, a real estate developer in Harmu needing AI-powered lead qualification, or an established coal sector supply-chain business automating procurement workflows, RisonAI Tech delivers transparent pricing and full technology ownership at project close.
+                Whether you are a healthcare startup in Doranda building a telemedicine platform, a real estate developer in Harmu needing AI-powered lead qualification, or an established coal sector supply-chain business automating procurement workflows, Rison AI Tech delivers transparent pricing and full technology ownership at project close.
               </p>
             </div>
           </div>

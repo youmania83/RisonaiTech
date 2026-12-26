@@ -60,7 +60,7 @@ const packages = [
 export default function Pricing() {
   const getWhatsappLink = (pkgName: string) => {
     const text = encodeURIComponent(
-      `Hi RisonAI Tech,\n\nI want to discuss a project. I am interested in the ${pkgName} package. Please share details on getting a fixed-price quote.`
+      `Hi Rison AI Tech,\n\nI want to discuss a project. I am interested in the ${pkgName} package. Please share details on getting a fixed-price quote.`
     );
     return `https://wa.me/919050486448?text=${text}`;
   };
@@ -163,7 +163,7 @@ export default function Pricing() {
           <Reveal delay={0.3}>
             <div className="inline-flex flex-col items-center gap-2">
               <a
-                href="https://wa.me/919050486448?text=Hi%20RisonAI%20Tech%2C%20I%20want%20to%20get%20a%20fixed%20quote%20for%20our%20automation%20project."
+                href="https://wa.me/919050486448?text=Hi%20Rison%20AI%20Tech%2C%20I%20want%20to%20get%20a%20fixed%20quote%20for%20our%20automation%20project."
                 target="_blank"
                 rel="noopener noreferrer"
                 aria-label="Get Fixed Quote in 48 Hours via WhatsApp"

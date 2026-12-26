@@ -1,11 +1,11 @@
 ---
-title: "AI Automation & SaaS Development in New Jersey (NJ) — RisonAI Tech"
-description: "RisonAI Tech provides SaaS development, custom CRM systems, and autonomous AI agents for businesses and founders in New Jersey."
+title: "AI Automation & SaaS Development in New Jersey (NJ) — Rison AI Tech"
+description: "Rison AI Tech provides SaaS development, custom CRM systems, and autonomous AI agents for businesses and founders in New Jersey."
 url: "https://risonaitech.com/new-jersey"
 last_updated: "2026-11-18"
 ---
 
-## RisonAI Tech — New Jersey Services
+## Rison AI Tech — New Jersey Services
 
 We deliver enterprise-grade multi-tenant SaaS, billing portals, and AI workflows for NJ startups and healthcare tech firms.
 

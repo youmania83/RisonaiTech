@@ -1,8 +1,8 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: { absolute: "Thank You | RisonAI Tech" },
-  description: "Confirmation page for inquiries submitted to RisonAI Tech.",
+  title: { absolute: "Thank You | Rison AI Tech" },
+  description: "Confirmation page for inquiries submitted to Rison AI Tech.",
   alternates: { canonical: "/thank-you" },
   robots: {
     index: false,

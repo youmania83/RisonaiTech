@@ -1,11 +1,11 @@
 ---
-title: "AI Agent & SaaS Development in London — RisonAI Tech"
-description: "RisonAI Tech builds autonomous AI agents, custom CRM integrations, and multi-tenant SaaS platforms for London startups and UK SMEs."
+title: "AI Agent & SaaS Development in London — Rison AI Tech"
+description: "Rison AI Tech builds autonomous AI agents, custom CRM integrations, and multi-tenant SaaS platforms for London startups and UK SMEs."
 url: "https://risonaitech.com/london"
 last_updated: "2026-11-18"
 ---
 
-## RisonAI Tech — London & UK Services
+## Rison AI Tech — London & UK Services
 
 We serve London founders, agencies, and e-commerce brands with modern React/Node/Python stacks and robust AI capabilities.
 

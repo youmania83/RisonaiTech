@@ -4,7 +4,7 @@ import { ArrowRight, CheckCircle2 } from "lucide-react";
 import { graph, breadcrumbSchema, articleSchema, faqSchemaFromPairs } from "@/lib/seo";
 
 export const metadata: Metadata = {
-  title: { absolute: "AI Lead Generation Automation: Build a System That Never Sleeps | RisonAI Tech" },
+  title: { absolute: "AI Lead Generation Automation: Build a System That Never Sleeps | Rison AI Tech" },
   description:
     "Businesses using AI for lead generation respond in under 60 seconds, qualify 100% of leads automatically, and close 30–40% more deals. Here is the system, including AI integration services for business and chatbot plus voice agent workflows.",
   alternates: { canonical: "/blog/ai-lead-generation-systems" },
@@ -105,7 +105,7 @@ export default function AiLeadGenSystems() {
               Businesses using AI for lead generation respond in under 60 seconds, qualify 100% of leads automatically, and close 30–40% more deals. Here is the architecture — and how to build it.
             </p>
             <div className="mt-6 flex items-center gap-4 text-sm text-white/40">
-              <span>By Yogesh Kumar Wadhwa, RisonAI Tech</span>
+              <span>By Yogesh Kumar Wadhwa, Rison AI Tech</span>
               <span>·</span>
               <time dateTime="2026-06-09">9 June 2026</time>
               <span>·</span>

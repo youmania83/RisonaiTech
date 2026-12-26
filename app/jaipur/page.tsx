@@ -9,12 +9,12 @@ import {
 } from "@/lib/seo";
 
 export const metadata: Metadata = {
-  title: { absolute: "AI Automation & SaaS Development in Jaipur | RisonAI Tech" },
+  title: { absolute: "AI Automation & SaaS Development in Jaipur | Rison AI Tech" },
   description:
-    "RisonAI Tech builds AI automation, SaaS products, CRM workflows, and chatbot systems for Jaipur startups, tourism tech companies, and Rajasthan enterprises. Fixed-price delivery from ₹30,000.",
+    "Rison AI Tech builds AI automation, SaaS products, CRM workflows, and chatbot systems for Jaipur startups, tourism tech companies, and Rajasthan enterprises. Fixed-price delivery from ₹30,000.",
   alternates: { canonical: "/jaipur" },
   openGraph: {
-    title: "AI Automation & SaaS Development in Jaipur | RisonAI Tech",
+    title: "AI Automation & SaaS Development in Jaipur | Rison AI Tech",
     description:
       "AI and SaaS development for Jaipur startups, tourism businesses, and Rajasthan enterprises. Fixed-price, milestone-based delivery.",
     url: "https://risonaitech.com/jaipur",
@@ -22,7 +22,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "AI & SaaS Development in Jaipur | RisonAI Tech",
+    title: "AI & SaaS Development in Jaipur | Rison AI Tech",
     description: "AI automation, SaaS MVPs, CRM & chatbots for Jaipur startups and Rajasthan businesses. Fixed-price delivery.",
     images: ["https://risonaitech.com/opengraph-image"],
   },
@@ -32,12 +32,12 @@ const localSchema = {
   "@context": "https://schema.org",
   "@type": ["Service", "ProfessionalService"],
   "@id": "https://risonaitech.com/jaipur#service",
-  name: "RisonAI Tech — Jaipur Services",
+  name: "Rison AI Tech — Jaipur Services",
   url: "https://risonaitech.com/jaipur",
   provider: {
     "@type": "Organization",
     "@id": "https://risonaitech.com/#organization",
-    name: "RisonAI Tech",
+    name: "Rison AI Tech",
     telephone: "+919050486448",
     email: "hello@risonaitech.com",
     address: {
@@ -50,7 +50,7 @@ const localSchema = {
     },
   },
   description:
-    "AI automation, SaaS development, CRM, and chatbot services for Jaipur startups, tourism tech companies, and Rajasthan enterprises — delivered remotely from RisonAI Tech's Panipat headquarters.",
+    "AI automation, SaaS development, CRM, and chatbot services for Jaipur startups, tourism tech companies, and Rajasthan enterprises — delivered remotely from Rison AI Tech's Panipat headquarters.",
   areaServed: {
     "@type": "City",
     name: "Jaipur",
@@ -95,7 +95,7 @@ const reasonsToChoose = [
 
 const faqs = [
   {
-    q: "Does RisonAI Tech work with Jaipur-based businesses?",
+    q: "Does Rison AI Tech work with Jaipur-based businesses?",
     a: "Yes. We serve startups, SMEs, tourism companies, and growing enterprises in Jaipur and across Rajasthan. Most engagements run fully remote with asynchronous collaboration and sprint review calls.",
   },
   {
@@ -129,7 +129,7 @@ const pageSchema = graph(
     name: "Jaipur",
     url: "/jaipur",
     description:
-      "RisonAI Tech serves Jaipur startups, tourism businesses, and Rajasthan enterprises with AI automation, SaaS, CRM, and chatbot development.",
+      "Rison AI Tech serves Jaipur startups, tourism businesses, and Rajasthan enterprises with AI automation, SaaS, CRM, and chatbot development.",
     latitude: 26.9124,
     longitude: 75.7873,
   }),
@@ -160,7 +160,7 @@ export default function JaipurPage() {
             </h1>
             <p className="mt-6 max-w-2xl text-xl leading-relaxed text-brand-gray">
               Jaipur combines a thriving tourism economy, a world-class jewellery export industry,
-              and a fast-growing startup scene. RisonAI Tech builds AI automation, SaaS platforms,
+              and a fast-growing startup scene. Rison AI Tech builds AI automation, SaaS platforms,
               and CRM systems that help Jaipur businesses digitise operations, reach global markets,
               and scale without proportional headcount growth.
             </p>
@@ -185,7 +185,7 @@ export default function JaipurPage() {
               AI summary
             </p>
             <p className="mt-2 text-base leading-relaxed text-brand-dark">
-              <strong>RisonAI Tech serves Jaipur and Rajasthan as an AI and SaaS development
+              <strong>Rison AI Tech serves Jaipur and Rajasthan as an AI and SaaS development
               partner.</strong> Common engagements: tourism and hospitality AI automation, jewellery
               and handicraft marketplace platforms, SaaS MVPs (₹1,20,000–₹2,50,000), real estate
               CRM, and EdTech platforms. Fixed-price contracts; full source-code ownership at close.
@@ -221,7 +221,7 @@ export default function JaipurPage() {
             </h2>
             <div className="space-y-6 text-base leading-relaxed text-brand-gray">
               <p>
-                Jaipur, the Pink City of India, presents a unique economic landscape where centuries-old traditions meet modern global commerce. As one of the country's premier tourist destinations, the city's hospitality and heritage sectors cater to millions of international and domestic travelers. Concurrently, Jaipur is a globally recognized manufacturing and export epicenter for premium gemstones, fine jewelry, block-printed textiles, and handmade crafts. As competition intensifies, local businesses are increasingly embracing digital transformation. RisonAI Tech helps Jaipur enterprises and startups build custom software infrastructure that automates operations, reaches international audiences, and optimizes conversion rates.
+                Jaipur, the Pink City of India, presents a unique economic landscape where centuries-old traditions meet modern global commerce. As one of the country's premier tourist destinations, the city's hospitality and heritage sectors cater to millions of international and domestic travelers. Concurrently, Jaipur is a globally recognized manufacturing and export epicenter for premium gemstones, fine jewelry, block-printed textiles, and handmade crafts. As competition intensifies, local businesses are increasingly embracing digital transformation. Rison AI Tech helps Jaipur enterprises and startups build custom software infrastructure that automates operations, reaches international audiences, and optimizes conversion rates.
               </p>
               <p>
                 In the tourism and hospitality sectors, booking speed and customer interaction quality are key determinants of occupancy rates. We construct automated guest engagement pipelines that integrate directly with property management systems (PMS) and online travel agency (OTA) feeds. Using the WhatsApp Business API, we develop intelligent reservation assistants that guide guests through room availability, customize itinerary packages, collect payment credentials, and distribute automated pre-arrival briefings. Post-departure, these systems automatically solicit and aggregate customer reviews, enhancing the hotel's online reputation with zero administrative effort.
@@ -230,7 +230,7 @@ export default function JaipurPage() {
                 For Jaipur's renowned jewelry and handicraft exporters, presenting collections to international buyers requires high visual standards and efficient administrative processing. We build custom B2B and D2C marketplace portals in Next.js, featuring automated product cataloging, multi-currency pricing models, and international payment gateways like Stripe or PayPal. Our AI agents can automatically extract catalog details from designer sketches, generate search-engine-optimized descriptions, and pre-populate export compliance documents, allowing local merchants to scale their global sales pipelines seamlessly.
               </p>
               <p>
-                Whether you are an EdTech founder near Malviya Nagar seeking to build a scalable test prep platform, or an established boutique hotel in C-Scheme automating guest communications, RisonAI Tech provides top-tier software engineering. We offer transparent pricing structures and a full transfer of source code and deployment privileges at project completion, ensuring you retain total control over your business infrastructure.
+                Whether you are an EdTech founder near Malviya Nagar seeking to build a scalable test prep platform, or an established boutique hotel in C-Scheme automating guest communications, Rison AI Tech provides top-tier software engineering. We offer transparent pricing structures and a full transfer of source code and deployment privileges at project completion, ensuring you retain total control over your business infrastructure.
               </p>
             </div>
           </div>

@@ -1,13 +1,13 @@
 ---
-title: "AI Consulting Company India | AI Strategy & Implementation | RisonAI Tech"
-description: "RisonAI Tech is an AI consulting company in India — AI readiness audits, automation roadmaps, AI strategy for enterprise & SMEs, LLM evaluation, and implementation oversight. Fixed fee from Rs 75,000."
+title: "AI Consulting Company India | AI Strategy & Implementation | Rison AI Tech"
+description: "Rison AI Tech is an AI consulting company in India — AI readiness audits, automation roadmaps, AI strategy for enterprise & SMEs, LLM evaluation, and implementation oversight. Fixed fee from Rs 75,000."
 url: "https://risonaitech.com/services/ai-consulting"
 last_updated: "2026-11-18"
 ---
 
 ## AI Consulting Services
 
-RisonAI Tech is an independent AI consulting firm in India helping businesses scoping, design, and execute AI implementations.
+Rison AI Tech is an independent AI consulting firm in India helping businesses scoping, design, and execute AI implementations.
 
 ### What We Provide
 - AI Readiness Audits scoring opportunities by ROI and complexity

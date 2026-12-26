@@ -19,12 +19,12 @@ import {
 } from "@/lib/seo";
 
 export const metadata: Metadata = {
-  title: { absolute: "AI Resume Screening & HR Automation India | Skills Graph Matching | RisonAI Tech" },
+  title: { absolute: "AI Resume Screening & HR Automation India | Skills Graph Matching | Rison AI Tech" },
   description:
     "AI-powered resume screening for HR teams in India — Skills Graph matching, contextual evaluation, ATS integration & recruiter-in-the-loop controls. Cut first-pass screening time by 70–80%. From ₹35,000.",
   alternates: { canonical: "/services/resume-screening" },
   openGraph: {
-    title: "AI Resume Screening & HR Automation India | Skills Graph Matching | RisonAI Tech",
+    title: "AI Resume Screening & HR Automation India | Skills Graph Matching | Rison AI Tech",
     description:
       "AI-powered resume screening with Skills Graph matching, contextual evaluation, ATS integration, and recruiter review controls. Save 70–80% of first-pass screening time. From ₹35,000.",
     url: "https://risonaitech.com/services/resume-screening",
@@ -32,7 +32,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "AI Resume Screening & HR Automation India | RisonAI Tech",
+    title: "AI Resume Screening & HR Automation India | Rison AI Tech",
     description:
       "Parse resumes, rank candidates, and route recruiter-ready shortlists automatically. 70–80% less first-pass screening time. From ₹35,000.",
     images: ["https://risonaitech.com/opengraph-image"],

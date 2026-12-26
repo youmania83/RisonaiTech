@@ -45,7 +45,7 @@ const faqItems = [
   },
   {
     q: "How can I test whether my schema markup is readable by AI search engines?",
-    a: "First, validate your JSON-LD syntax using Google's Rich Results Test and Schema.org Validator. Second, run your domain through RisonAI Tech's Free AI Search Ranking Audit tool to evaluate whether your structured data passes the entity clarity and factual density thresholds required by Perplexity, Gemini, and ChatGPT.",
+    a: "First, validate your JSON-LD syntax using Google's Rich Results Test and Schema.org Validator. Second, run your domain through Rison AI Tech's Free AI Search Ranking Audit tool to evaluate whether your structured data passes the entity clarity and factual density thresholds required by Perplexity, Gemini, and ChatGPT.",
   },
 ];
 
@@ -97,7 +97,7 @@ export default function SchemaMarkupGeoPost() {
               How LLMs read structured data during retrieval-augmented generation (RAG), how to build a unified entity knowledge graph, and the exact JSON-LD schemas that trigger citations in AI search.
             </p>
             <div className="mt-6 flex items-center gap-4 text-sm text-white/40">
-              <span>By Yogesh Kumar Wadhwa, RisonAI Tech</span>
+              <span>By Yogesh Kumar Wadhwa, Rison AI Tech</span>
               <span>·</span>
               <time dateTime="2026-10-27">27 October 2026</time>
               <span>·</span>
@@ -207,7 +207,7 @@ export default function SchemaMarkupGeoPost() {
     {
       "@type": "Organization",
       "@id": "https://risonaitech.com/#organization",
-      "name": "RisonAI Tech",
+      "name": "Rison AI Tech",
       "url": "https://risonaitech.com",
       "sameAs": [
         "https://www.linkedin.com/company/risonai-tech",

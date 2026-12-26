@@ -5,7 +5,7 @@ import { graph, breadcrumbSchema, articleSchema, faqSchemaFromPairs } from "@/li
 import BlogTopicCluster from "@/components/BlogTopicCluster";
 
 export const metadata: Metadata = {
-  title: { absolute: "How to Use AI for Automation in Your Business (2026 Guide) | RisonAI Tech" },
+  title: { absolute: "How to Use AI for Automation in Your Business (2026 Guide) | Rison AI Tech" },
   description:
     "Step-by-step guide to implementing AI automation in your business — from identifying the right processes to deploying your first AI workflow and measuring ROI.",
   alternates: { canonical: "/blog/how-to-use-ai-for-automation" },
@@ -34,7 +34,7 @@ const faqItems = [
   },
   {
     q: "Do you need a technical team to implement AI automation?",
-    a: "No. Working with an AI automation agency like RisonAI Tech, you provide domain knowledge (your process) and we build the system. Most clients have zero in-house developers. We also provide monitoring dashboards and human-in-the-loop controls so your team can manage the automation without writing code.",
+    a: "No. Working with an AI automation agency like Rison AI Tech, you provide domain knowledge (your process) and we build the system. Most clients have zero in-house developers. We also provide monitoring dashboards and human-in-the-loop controls so your team can manage the automation without writing code.",
   },
   {
     q: "What tools are used to build AI automation workflows?",
@@ -102,7 +102,7 @@ export default function HowToUseAiForAutomationPost() {
               Most businesses know they should be using AI automation but don&apos;t know where to start. This guide walks through every step — from identifying the right process to measuring ROI after deployment.
             </p>
             <div className="mt-6 flex items-center gap-4 text-sm text-white/40">
-              <span>By Yogesh Kumar Wadhwa, RisonAI Tech</span>
+              <span>By Yogesh Kumar Wadhwa, Rison AI Tech</span>
               <span>·</span>
               <time dateTime="2026-06-01">1 June 2026</time>
               <span>·</span>

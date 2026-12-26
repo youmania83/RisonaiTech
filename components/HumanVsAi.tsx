@@ -41,7 +41,7 @@ const comparisonData = [
 
 export default function HumanVsAi() {
   const whatsappMsg = encodeURIComponent(
-    "Hi RisonAI Tech, I read the Human vs AI employee comparison. I want to discuss hiring an AI employee for my business."
+    "Hi Rison AI Tech, I read the Human vs AI employee comparison. I want to discuss hiring an AI employee for my business."
   );
 
   return (

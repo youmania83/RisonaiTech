@@ -9,12 +9,12 @@ import {
 } from "@/lib/seo";
 
 export const metadata: Metadata = {
-  title: { absolute: "AI Automation & SaaS Development in Ahmedabad | RisonAI Tech" },
+  title: { absolute: "AI Automation & SaaS Development in Ahmedabad | Rison AI Tech" },
   description:
-    "RisonAI Tech builds AI automation, SaaS products, CRM workflows, and chatbot systems for Ahmedabad startups, GIFT City fintechs, and Gujarat enterprises. Fixed-price delivery from ₹30,000.",
+    "Rison AI Tech builds AI automation, SaaS products, CRM workflows, and chatbot systems for Ahmedabad startups, GIFT City fintechs, and Gujarat enterprises. Fixed-price delivery from ₹30,000.",
   alternates: { canonical: "/ahmedabad" },
   openGraph: {
-    title: "AI Automation & SaaS Development in Ahmedabad | RisonAI Tech",
+    title: "AI Automation & SaaS Development in Ahmedabad | Rison AI Tech",
     description:
       "AI and SaaS development for Ahmedabad startups, GIFT City fintechs, and Gujarat enterprises. Fixed-price, milestone-based delivery.",
     url: "https://risonaitech.com/ahmedabad",
@@ -22,7 +22,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "AI & SaaS Development in Ahmedabad | RisonAI Tech",
+    title: "AI & SaaS Development in Ahmedabad | Rison AI Tech",
     description: "AI automation, SaaS MVPs, CRM & chatbots for Ahmedabad startups and Gujarat businesses. Fixed-price delivery.",
     images: ["https://risonaitech.com/opengraph-image"],
   },
@@ -32,12 +32,12 @@ const localSchema = {
   "@context": "https://schema.org",
   "@type": ["Service", "ProfessionalService"],
   "@id": "https://risonaitech.com/ahmedabad#service",
-  name: "RisonAI Tech — Ahmedabad Services",
+  name: "Rison AI Tech — Ahmedabad Services",
   url: "https://risonaitech.com/ahmedabad",
   provider: {
     "@type": "Organization",
     "@id": "https://risonaitech.com/#organization",
-    name: "RisonAI Tech",
+    name: "Rison AI Tech",
     telephone: "+919050486448",
     email: "hello@risonaitech.com",
     address: {
@@ -50,7 +50,7 @@ const localSchema = {
     },
   },
   description:
-    "AI automation, SaaS development, CRM, and chatbot services for Ahmedabad startups, GIFT City fintech companies, and Gujarat enterprises — delivered remotely from RisonAI Tech's Panipat headquarters.",
+    "AI automation, SaaS development, CRM, and chatbot services for Ahmedabad startups, GIFT City fintech companies, and Gujarat enterprises — delivered remotely from Rison AI Tech's Panipat headquarters.",
   areaServed: {
     "@type": "City",
     name: "Ahmedabad",
@@ -95,7 +95,7 @@ const reasonsToChoose = [
 
 const faqs = [
   {
-    q: "Does RisonAI Tech work with Ahmedabad and GIFT City companies?",
+    q: "Does Rison AI Tech work with Ahmedabad and GIFT City companies?",
     a: "Yes. We serve startups, fintech companies at GIFT City, and established enterprises across Gujarat. Most engagements run fully remote with Slack and sprint review calls.",
   },
   {
@@ -129,7 +129,7 @@ const pageSchema = graph(
     name: "Ahmedabad",
     url: "/ahmedabad",
     description:
-      "RisonAI Tech serves Ahmedabad startups, GIFT City fintechs, and Gujarat enterprises with AI automation, SaaS, CRM, and chatbot development.",
+      "Rison AI Tech serves Ahmedabad startups, GIFT City fintechs, and Gujarat enterprises with AI automation, SaaS, CRM, and chatbot development.",
     latitude: 23.0225,
     longitude: 72.5714,
   }),
@@ -160,7 +160,7 @@ export default function AhmedabadPage() {
             </h1>
             <p className="mt-6 max-w-2xl text-xl leading-relaxed text-brand-gray">
               Ahmedabad is Gujarat's economic powerhouse — home to GIFT City fintech, one of India's
-              largest pharma clusters, and a vibrant startup ecosystem. RisonAI Tech builds AI
+              largest pharma clusters, and a vibrant startup ecosystem. Rison AI Tech builds AI
               automation, SaaS platforms, and enterprise CRM systems that give Ahmedabad businesses a
               decisive operational edge.
             </p>
@@ -185,7 +185,7 @@ export default function AhmedabadPage() {
               AI summary
             </p>
             <p className="mt-2 text-base leading-relaxed text-brand-dark">
-              <strong>RisonAI Tech serves Ahmedabad and Gujarat as an AI and SaaS development
+              <strong>Rison AI Tech serves Ahmedabad and Gujarat as an AI and SaaS development
               partner.</strong> Common engagements: GIFT City fintech platforms, SaaS MVP builds
               (₹1,20,000–₹2,50,000), AI automation for pharma and textile industries, WhatsApp
               commerce flows for D2C brands, and CRM for real estate developers. Fixed-price
@@ -222,7 +222,7 @@ export default function AhmedabadPage() {
             </h2>
             <div className="space-y-6 text-base leading-relaxed text-brand-gray">
               <p>
-                Ahmedabad has long been recognized as Gujarat's primary economic engine, combining a massive historical textile industry with advanced manufacturing, pharmaceuticals, and chemicals. In recent years, the rapid growth of GIFT City (Gujarat International Finance Tec-City) has added a cutting-edge global financial services and fintech dimension to the region. As local businesses strive to meet both domestic demands and international standards, the need for automated operations and robust software architecture is paramount. RisonAI Tech provides Ahmedabad enterprises and GIFT City fintechs with custom AI agents, automated workflow orchestration, and scalable SaaS solutions.
+                Ahmedabad has long been recognized as Gujarat's primary economic engine, combining a massive historical textile industry with advanced manufacturing, pharmaceuticals, and chemicals. In recent years, the rapid growth of GIFT City (Gujarat International Finance Tec-City) has added a cutting-edge global financial services and fintech dimension to the region. As local businesses strive to meet both domestic demands and international standards, the need for automated operations and robust software architecture is paramount. Rison AI Tech provides Ahmedabad enterprises and GIFT City fintechs with custom AI agents, automated workflow orchestration, and scalable SaaS solutions.
               </p>
               <p>
                 In the highly regulated GIFT City environment, fintech startups face stringent compliance requirements, detailed KYC audits, and high volumes of document verification. We help these firms automate the tedious parts of their operations by building custom document-processing pipelines. By utilizing advanced OCR and LLM models, our AI systems can ingest, parse, and verify bank statements, tax documents, and identity certificates in seconds. These pipelines flag irregularities for human review, reducing operational friction while ensuring compliance protocols are strictly followed.
@@ -231,7 +231,7 @@ export default function AhmedabadPage() {
                 For Gujarat's leading pharmaceutical and chemical manufacturing units in industrial zones like Vatva, Naroda, and Changodar, operational precision is critical. We build custom ERP integrations and central dashboards to automate batch tracking, vendor communications, and laboratory quality control checklists. By linking these back-end systems with the WhatsApp Business API, we allow supply chain managers and distributors to receive real-time dispatch alerts, ETA updates, and payment confirmations on their mobile devices, minimizing communication delays and keeping logistics pipelines moving.
               </p>
               <p>
-                Whether you are an e-commerce brand based in Prahladnagar seeking to optimize post-purchase support via WhatsApp, or a startup founder in GIFT City looking to ship a compliant SaaS platform in 8 weeks, RisonAI Tech delivers production-ready code with complete transparency. We handover full source-code ownership at project close, giving you complete control over your technology stack.
+                Whether you are an e-commerce brand based in Prahladnagar seeking to optimize post-purchase support via WhatsApp, or a startup founder in GIFT City looking to ship a compliant SaaS platform in 8 weeks, Rison AI Tech delivers production-ready code with complete transparency. We handover full source-code ownership at project close, giving you complete control over your technology stack.
               </p>
             </div>
           </div>

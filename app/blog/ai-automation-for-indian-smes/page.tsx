@@ -5,7 +5,7 @@ import { graph, breadcrumbSchema, articleSchema, faqSchemaFromPairs } from "@/li
 import BlogTopicCluster from "@/components/BlogTopicCluster";
 
 export const metadata: Metadata = {
-  title: { absolute: "AI Automation for Indian SMEs: What Works in 2026 | RisonAI Tech" },
+  title: { absolute: "AI Automation for Indian SMEs: What Works in 2026 | Rison AI Tech" },
   description:
     "Most AI automation projects fail because businesses automate the wrong things first. The prioritisation framework we use with 40+ Indian clients to get measurable ROI in under 90 days.",
   alternates: { canonical: "/blog/ai-automation-for-indian-smes" },
@@ -36,7 +36,7 @@ const faqItems = [
     a: "A single well-scoped workflow takes 2–3 weeks to build and deploy. A multi-workflow automation suite takes 4–8 weeks. The discovery and scoping phase (1 week) is the most important step — it determines whether the project succeeds.",
   },
   {
-    q: "What tools does RisonAI Tech use for AI automation?",
+    q: "What tools does Rison AI Tech use for AI automation?",
     a: "We use Python, LangChain, OpenAI and Anthropic APIs, n8n for orchestration, WhatsApp Business API, and native CRM APIs (HubSpot, Zoho). For RPA we use Playwright and custom browser agents. Everything is cloud-deployed on AWS or GCP.",
   },
   {
@@ -103,7 +103,7 @@ export default function AiAutomationSMEPost() {
               right workflows and get measurable ROI in under 90 days.
             </p>
             <div className="mt-6 flex items-center gap-4 text-sm text-white/40">
-              <span>By Yogesh Kumar Wadhwa, RisonAI Tech</span>
+              <span>By Yogesh Kumar Wadhwa, Rison AI Tech</span>
               <span>·</span>
               <time dateTime="2026-05-12">12 May 2026</time>
               <span>·</span>

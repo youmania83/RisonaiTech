@@ -140,10 +140,10 @@ export default function Footer() {
           style={{ borderTop: "1px solid var(--border)" }}
         >
           <p className="text-xs text-slate-400">
-            © {new Date().getFullYear()} RisonAI Tech. All rights reserved.
+            © {new Date().getFullYear()} Rison AI Tech. All rights reserved.
           </p>
           <div className="flex flex-col items-start gap-1 sm:items-end">
-            <p className="text-xs text-slate-400">GSTIN: 06CDBPS8926D2ZE · Legal Entity: RisonAI Tech (Panipat, Haryana / Delhi NCR)</p>
+            <p className="text-xs text-slate-400">GSTIN: 06CDBPS8926D2ZE · Legal Entity: Rison AI Tech (Panipat, Haryana / Delhi NCR)</p>
             <p className="text-xs text-slate-400">{siteConfig.domain}</p>
           </div>
         </div>

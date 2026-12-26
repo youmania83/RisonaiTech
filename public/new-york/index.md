@@ -1,11 +1,11 @@
 ---
-title: "AI Agent & SaaS Development in New York (NYC) — RisonAI Tech"
-description: "RisonAI Tech serves US startups and agencies in New York with AI agent systems, multi-tenant SaaS engineering, and operational automation."
+title: "AI Agent & SaaS Development in New York (NYC) — Rison AI Tech"
+description: "Rison AI Tech serves US startups and agencies in New York with AI agent systems, multi-tenant SaaS engineering, and operational automation."
 url: "https://risonaitech.com/new-york"
 last_updated: "2026-11-18"
 ---
 
-## RisonAI Tech — New York Services
+## Rison AI Tech — New York Services
 
 We partner with NYC-based startups and B2B consultancies looking for high-competence product engineering at competitive offshore economics.
 

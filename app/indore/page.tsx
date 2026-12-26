@@ -9,12 +9,12 @@ import {
 } from "@/lib/seo";
 
 export const metadata: Metadata = {
-  title: { absolute: "AI Automation & SaaS Development in Indore | RisonAI Tech" },
+  title: { absolute: "AI Automation & SaaS Development in Indore | Rison AI Tech" },
   description:
-    "RisonAI Tech builds AI automation, SaaS products, CRM workflows, and chatbot systems for Indore startups and Madhya Pradesh businesses. Fixed-price delivery from ₹30,000.",
+    "Rison AI Tech builds AI automation, SaaS products, CRM workflows, and chatbot systems for Indore startups and Madhya Pradesh businesses. Fixed-price delivery from ₹30,000.",
   alternates: { canonical: "/indore" },
   openGraph: {
-    title: "AI Automation & SaaS Development in Indore | RisonAI Tech",
+    title: "AI Automation & SaaS Development in Indore | Rison AI Tech",
     description:
       "AI and SaaS development for Indore startups and MP businesses — from MVP to production scale. Fixed-price, milestone-based delivery.",
     url: "https://risonaitech.com/indore",
@@ -22,7 +22,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "AI & SaaS Development in Indore | RisonAI Tech",
+    title: "AI & SaaS Development in Indore | Rison AI Tech",
     description: "AI automation, SaaS MVPs, CRM & chatbots for Indore startups and Madhya Pradesh businesses. Fixed-price delivery.",
     images: ["https://risonaitech.com/opengraph-image"],
   },
@@ -32,12 +32,12 @@ const localSchema = {
   "@context": "https://schema.org",
   "@type": ["Service", "ProfessionalService"],
   "@id": "https://risonaitech.com/indore#service",
-  name: "RisonAI Tech — Indore Services",
+  name: "Rison AI Tech — Indore Services",
   url: "https://risonaitech.com/indore",
   provider: {
     "@type": "Organization",
     "@id": "https://risonaitech.com/#organization",
-    name: "RisonAI Tech",
+    name: "Rison AI Tech",
     telephone: "+919050486448",
     email: "hello@risonaitech.com",
     address: {
@@ -50,7 +50,7 @@ const localSchema = {
     },
   },
   description:
-    "AI automation, SaaS development, CRM, and chatbot services for Indore startups and Madhya Pradesh businesses, delivered remotely from RisonAI Tech's Panipat headquarters.",
+    "AI automation, SaaS development, CRM, and chatbot services for Indore startups and Madhya Pradesh businesses, delivered remotely from Rison AI Tech's Panipat headquarters.",
   areaServed: {
     "@type": "City",
     name: "Indore",
@@ -95,7 +95,7 @@ const reasonsToChoose = [
 
 const faqs = [
   {
-    q: "Does RisonAI Tech work with Indore-based businesses?",
+    q: "Does Rison AI Tech work with Indore-based businesses?",
     a: "Yes. We serve startups, SMEs, and growing enterprises in Indore and across Madhya Pradesh. Most engagements run fully remote with Slack collaboration and sprint review calls.",
   },
   {
@@ -129,7 +129,7 @@ const pageSchema = graph(
     name: "Indore",
     url: "/indore",
     description:
-      "RisonAI Tech serves Indore startups and Madhya Pradesh businesses with AI automation, SaaS, CRM, and chatbot development.",
+      "Rison AI Tech serves Indore startups and Madhya Pradesh businesses with AI automation, SaaS, CRM, and chatbot development.",
     latitude: 22.7196,
     longitude: 75.8577,
   }),
@@ -161,7 +161,7 @@ export default function IndorePage() {
             <p className="mt-6 max-w-2xl text-xl leading-relaxed text-brand-gray">
               Indore is India's cleanest city and one of its fastest-growing business hubs — with a
               startup ecosystem, a massive textile and trading base, and an ambitious smart-city
-              agenda. RisonAI Tech builds AI automation, SaaS platforms, and CRM systems that help
+              agenda. Rison AI Tech builds AI automation, SaaS platforms, and CRM systems that help
               Indore businesses scale without proportional headcount growth.
             </p>
             <div className="mt-8 flex flex-wrap gap-3">
@@ -185,7 +185,7 @@ export default function IndorePage() {
               AI summary
             </p>
             <p className="mt-2 text-base leading-relaxed text-brand-dark">
-              <strong>RisonAI Tech serves Indore and Madhya Pradesh as an AI and SaaS development
+              <strong>Rison AI Tech serves Indore and Madhya Pradesh as an AI and SaaS development
               partner.</strong> Common engagements: SaaS MVP builds (₹1,20,000–₹2,50,000), AI
               workflow automation (₹30,000–₹4,00,000), CRM for textile and trading businesses,
               EdTech platforms, WhatsApp automation for distribution networks, and logistics ops
@@ -222,7 +222,7 @@ export default function IndorePage() {
             </h2>
             <div className="space-y-6 text-base leading-relaxed text-brand-gray">
               <p>
-                Indore, recognized nationwide as India's cleanest city, has rapidly transitioned into one of the country's most vibrant startup and technology hubs. With the emergence of dynamic co-working spaces, incubation centers, and a growing pool of technical talent, the city's entrepreneurial spirit is stronger than ever. In parallel, Indore's historical strengths in textiles, wholesale trading, logistics, and FMCG distribution continue to serve as the economic backbone of Madhya Pradesh. RisonAI Tech bridges the gap between these traditional industrial sectors and modern technology by engineering custom AI automation, bespoke CRM systems, and production-grade SaaS solutions.
+                Indore, recognized nationwide as India's cleanest city, has rapidly transitioned into one of the country's most vibrant startup and technology hubs. With the emergence of dynamic co-working spaces, incubation centers, and a growing pool of technical talent, the city's entrepreneurial spirit is stronger than ever. In parallel, Indore's historical strengths in textiles, wholesale trading, logistics, and FMCG distribution continue to serve as the economic backbone of Madhya Pradesh. Rison AI Tech bridges the gap between these traditional industrial sectors and modern technology by engineering custom AI automation, bespoke CRM systems, and production-grade SaaS solutions.
               </p>
               <p>
                 For early-stage startups in Indore looking to raise capital or establish product-market fit, speed to market is critical. Our team builds full-stack, multi-tenant SaaS MVPs in Next.js, integrated with secure user authentication, standard administrative panels, and localized payment gateways like Razorpay or Cashfree. By delivering fully functional products in 6 to 10 weeks, we allow local founders to skip months of development overhead and focus directly on customer acquisition. We provide complete source code handover and deployment documentation at the close of every project, ensuring you have total ownership of your proprietary intellectual property.
@@ -231,7 +231,7 @@ export default function IndorePage() {
                 In the manufacturing and textile sectors, operational efficiency is highly dependent on swift coordination between suppliers, production managers, and distributors. We replace disjointed spreadsheets and manual messaging protocols with integrated workflows and custom web dashboards. By utilizing WhatsApp Business API, we automate inventory alerts, transport dispatch confirmations, and invoice reminders. Our AI agents can process unstructured emails, classify purchase orders, and automatically update internal tracking databases, reducing clerical errors and increasing daily throughput.
               </p>
               <p>
-                Whether you are a logistics provider near the Indore Bypass seeking route optimization software, a coaching institute in Geeta Bhawan automating student registrations, or a SaaS company ready to build its next feature, RisonAI Tech acts as your dedicated engineering arm. Our milestone-based pricing models mean you know exactly what you are paying for, with zero hidden costs or billing surprises.
+                Whether you are a logistics provider near the Indore Bypass seeking route optimization software, a coaching institute in Geeta Bhawan automating student registrations, or a SaaS company ready to build its next feature, Rison AI Tech acts as your dedicated engineering arm. Our milestone-based pricing models mean you know exactly what you are paying for, with zero hidden costs or billing surprises.
               </p>
             </div>
           </div>

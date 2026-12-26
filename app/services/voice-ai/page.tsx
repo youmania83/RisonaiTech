@@ -137,7 +137,7 @@ const faqs = [
   },
   {
     q: "How much does a voice AI agent cost in India?",
-    a: "Voice AI agent projects for Indian businesses typically range from ₹1,50,000 to ₹6,00,000 depending on whether the scope is inbound only, outbound only, or both — and on integration complexity. RisonAI Tech quotes a fixed price after a free 30-minute scoping call.",
+    a: "Voice AI agent projects for Indian businesses typically range from ₹1,50,000 to ₹6,00,000 depending on whether the scope is inbound only, outbound only, or both — and on integration complexity. Rison AI Tech quotes a fixed price after a free 30-minute scoping call.",
   },
   {
     q: "What telephony platform do you use?",
@@ -145,7 +145,7 @@ const faqs = [
   },
   {
     q: "Can the voice agent speak in Hindi?",
-    a: "Yes. RisonAI Tech builds multilingual voice agents that can detect and respond in Hindi, English, or Hinglish. Tamil, Telugu, Marathi, and Bengali are supported on request. Language detection happens automatically at the start of each call.",
+    a: "Yes. Rison AI Tech builds multilingual voice agents that can detect and respond in Hindi, English, or Hinglish. Tamil, Telugu, Marathi, and Bengali are supported on request. Language detection happens automatically at the start of each call.",
   },
   {
     q: "Is this TRAI compliant for outbound calling in India?",
@@ -185,7 +185,7 @@ const pageSchema = graph(
     ],
   }),
   howToSchema({
-    name: "How RisonAI Tech builds a voice AI agent",
+    name: "How Rison AI Tech builds a voice AI agent",
     description: "An eight-stage process from call flow design to production launch for inbound and outbound voice AI agents.",
     totalTime: "P56D",
     steps: processSteps,
@@ -207,7 +207,7 @@ export default function VoiceAIPage() {
               <span className="grad-text">Answer, Qualify, and Convert</span>
             </h1>
             <p className="mt-6 max-w-2xl text-xl leading-relaxed text-white/60">
-              RisonAI Tech builds inbound and outbound voice AI agents on Twilio + LLM stacks —
+              Rison AI Tech builds inbound and outbound voice AI agents on Twilio + LLM stacks —
               AI receptionists, appointment confirmation bots, lead callback agents (such as in our{" "}
               <Link href="/blog/ai-automation-real-estate-india" className="text-indigo-400 hover:underline">
                 real estate lead workflows
@@ -228,7 +228,7 @@ export default function VoiceAIPage() {
           <div className="mx-auto max-w-3xl rounded-2xl border border-white/10 bg-white/[0.03] p-6">
             <p className="text-xs font-semibold uppercase tracking-wider text-[#a78bfa]">AI summary</p>
             <p className="mt-2 text-base leading-relaxed text-white/80">
-              <strong className="text-white">RisonAI Tech builds voice AI agents for Indian businesses</strong> — including AI receptionists for inbound calls, outbound lead callback agents, appointment confirmation bots, and post-purchase NPS callers. All agents are built on Twilio Programmable Voice connected to LLMs (OpenAI / Anthropic), with real-time CRM and calendar integration, graceful human escalation, call transcription, and TRAI-compliant outbound dialing. Voice agents support Hindi and English. Projects start at ₹1,50,000 for a single-flow agent (4–6 weeks); multi-flow systems range ₹3,50,000–₹6,00,000 (8–12 weeks). RisonAI Tech is headquartered in Panipat, Haryana, and serves clients across India and internationally.
+              <strong className="text-white">Rison AI Tech builds voice AI agents for Indian businesses</strong> — including AI receptionists for inbound calls, outbound lead callback agents, appointment confirmation bots, and post-purchase NPS callers. All agents are built on Twilio Programmable Voice connected to LLMs (OpenAI / Anthropic), with real-time CRM and calendar integration, graceful human escalation, call transcription, and TRAI-compliant outbound dialing. Voice agents support Hindi and English. Projects start at ₹1,50,000 for a single-flow agent (4–6 weeks); multi-flow systems range ₹3,50,000–₹6,00,000 (8–12 weeks). Rison AI Tech is headquartered in Panipat, Haryana, and serves clients across India and internationally.
             </p>
           </div>
         </div>
